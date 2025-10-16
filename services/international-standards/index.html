@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدونة نظرة الإبداع | أهمية مكافحة الحرائق في المنشآت العامة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #b10f2e 0%, #8a0b24 100%);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            transition: transform 0.3s ease;
+        }
+
+        .category-btn.active {
+            background-color: #b10f2e;
+            color: white;
+        }
+
+        .article-content h2 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+            border-right: 4px solid #b10f2e;
+            padding-right: 0.75rem;
+        }
+
+        .article-content h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #333;
+        }
+
+        .article-content p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+
+        .article-content ul,
+        .article-content ol {
+            margin-right: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .article-content li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+        }
+
+        .standards-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+
+        .standards-table th,
+        .standards-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: right;
+        }
+
+        .standards-table th {
+            background-color: #f7f7f7;
+            font-weight: 600;
+        }
+
+        .standards-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #b10f2e 0%, #8a0b24 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .info-box {
+            background: #e8f4fd;
+            border-right: 4px solid #3498db;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+        }
+
+        .warning-box {
+            background: #fef9e7;
+            border-right: 4px solid #f1c40f;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+        }
+
+        .conclusion {
+            background: var(--light-bg);
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+
+        .conclusion h2 {
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+    </style>
+</head>
+
+<body class="bg-[#f7f7f7] text-[#1a1a1a]">
+  <!-- شريط التنقل -->
+<nav class="bg-white shadow-lg sticky top-0 z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex justify-between items-center py-4">
+      
+      <!-- الشعار -->
+      <div class="flex items-center">
+        <div class="w-12 h-12 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+          <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+        </div>
+        <div>
+          <h1 class="text-xl font-bold">نظرة الإبداع</h1>
+          <p class="text-xs text-gray-500">أنظمة السلامة ومكافحة الحرائق</p>
+        </div>
+      </div>
+
+      <!-- روابط القائمة للشاشات الكبيرة -->
+      <div class="hidden md:flex space-x-8">
+        <a href="../../index.html" class="text-gray-700 hover:text-[#b10f2e] transition px-4">الرئيسية</a>
+        <a href="../../index.html#about" class="text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+        <a href="../../index.html#features" class="text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+        <a href="../../index.html#fire-safety-projects" class="text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      </div>
+
+      <!-- زر تواصل معنا + أيقونة الهامبرجر -->
+      <div class="flex items-center">
+        <a href="tel:0597212027"
+          class="bg-[#b10f2e] hover:bg-red-800 text-white font-bold py-2 px-6 rounded-lg transition duration-300 hidden md:block">
+          تواصل معنا
+        </a>
+        <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+          <i class="fas fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- القائمة المنسدلة للشاشات الصغيرة -->
+    <div id="mobile-menu" class="hidden flex-col space-y-4 mt-4 pb-4 md:hidden">
+      <a href="../../index.html" class="block text-gray-700 hover:text-[#b10f2e] transition">الرئيسية</a>
+      <a href="../../index.html#about" class="block text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+      <a href="../../index.html#features" class="block text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+      <a href="../../index.html#fire-safety-projects" class="block text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      <a href="tel:0597212027" class="block text-gray-700 hover:text-[#b10f2e] transition">تواصل معنا</a>
+    </div>
+  </div>
+</nav>
+
+<!-- سكربت التحكم في القائمة -->
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuToggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+    <!-- قسم الهيدر الرئيسي -->
+    <header class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">أهمية مكافحة الحرائق في المنشآت العامة</h1>
+            <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto">دليل شامل لحماية الفنادق والشركات والمصانع
+                والمستشفيات من أخطار الحرائق</p>
+
+            <div class="max-w-2xl mx-auto relative text-center">
+                <a href="tel:0597212027"
+                    class="bg-[#b10f2e] hover:bg-red-700 text-white py-4 px-8 rounded-lg text-lg font-bold shadow-lg transition duration-300">
+                    <i class="fas fa-phone ml-2"></i> اتصل بنا الآن
+            </a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- محتوى المدونة الرئيسي -->
+    <main class="py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-8">
+                <!-- المقالات الرئيسية -->
+                <div class="lg:w-8/12">
+                  <!-- قسم المقال المميز -->
+<section class="mb-12">
+    <h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-[#b10f2e] inline-block">
+        المقال المميز
+    </h2>
+
+    <div class="bg-white rounded-xl shadow-lg overflow-hidden blog-card">
+        <div class="md:flex">
+            <!-- صورة المقال -->
+            <div class="md:w-5/12">
+                <img src="../../assets/img/hotel-protection.webp" 
+                     alt="أنظمة مكافحة الحريق في الرياض"
+                     class="w-full h-64 md:h-full object-cover">
+            </div>
+
+            <!-- محتوى المقال -->
+            <div class="md:w-7/12 p-6">
+                <div class="flex items-center mb-4">
+                    <span class="bg-[#b10f2e] text-white text-sm py-1 px-3 rounded-full">
+                        أنظمة مكافحة الحريق
+                    </span>
+                    <span class="text-gray-500 text-sm mr-4">
+                        <i class="far fa-clock ml-1"></i> 28 سبتمبر 2025
+                    </span>
+                </div>
+
+                <h3 class="text-2xl font-bold mb-4">
+                    أنظمة مكافحة الحريق في الرياض: حماية شاملة للمنشآت العامة والخاصة
+                </h3>
+
+                <p class="text-gray-600 mb-4">
+                    تشهد مدينة الرياض توسعاً عمرانياً هائلاً، مما يجعل الحاجة إلى أنظمة مكافحة الحريق أكثر أهمية
+                    من أي وقت مضى.  
+                    تساهم هذه الأنظمة في حماية الأرواح والممتلكات من الأخطار، من خلال
+                    الكشف المبكر عن الحرائق والتعامل معها بفعالية.  
+                    في هذا المقال، نستعرض أبرز التقنيات الحديثة المستخدمة في الرياض، 
+                    وأهم المعايير التي يجب أن تتوافق معها المنشآت وفق متطلبات 
+                    <strong>الدفاع المدني السعودي</strong> والمعايير الدولية.
+                </p>
+
+                <div class="flex items-center">
+                    <!-- صورة الكاتب -->
+                    <div class="w-10 h-10 bg-gray-300 rounded-full mr-3 overflow-hidden">
+                        <img src="../../assets/img/images.png" alt="صورة الكاتب" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="mr-3">
+                        <p class="font-medium">د. خالد السبيعي</p>
+                        <p class="text-sm text-gray-500">خبير في أنظمة السلامة ومكافحة الحريق</p>
+                    </div>
+
+                    <!-- زر اقرأ المزيد -->
+                    <a href="../../blog/index.html" 
+                       class="mr-auto text-[#b10f2e] font-medium flex items-center hover:underline">
+                        اقرأ المزيد
+                        <i class="fas fa-arrow-left mr-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+                    <!-- المقال الرئيسي -->
+                    <article class="bg-white rounded-xl shadow-lg p-6 mb-8">
+                        <div class="flex items-center mb-6">
+                            <span class="bg-[#b10f2e] text-white text-sm py-1 px-3 rounded-full">المنشآت العامة</span>
+                            <span class="text-gray-500 text-sm mr-4"><i class="far fa-clock ml-1"></i> 15 مايو
+                                2023</span>
+                            <span class="text-gray-500 text-sm"><i class="far fa-eye ml-1"></i> 2,158 مشاهدة</span>
+                        </div>
+
+                        <h1 class="text-3xl font-bold mb-6">أهمية مكافحة الحرائق في المنشآت العامة: حماية للأرواح
+                            والممتلكات</h1>
+
+                        <div class="flex items-center mb-8">
+                            <div class="w-12 h-12 bg-gray-300 rounded-full mr-4"></div>
+                            <div>
+                                <p class="font-medium">د. محمد العلي</p>
+                                <p class="text-sm text-gray-500">خبير معتمد في أنظمة السلامة من الحرائق</p>
+                            </div>
+                        </div>
+
+                        <img src="../../assets/img/property-protection.webp"
+                            alt="أنظمة السلامة من الحرائق في المنشآت العامة"
+                            class="w-full h-64 object-cover rounded-lg mb-8">
+
+                        <div class="article-content">
+                            <h2>مقدمة</h2>
+                            <p>
+                                تشكل الحرائق خطراً داهماً على المنشآت العامة بمختلف أنواعها، سواء كانت فنادق، شركات،
+                                مصانع،
+                                مستشفيات، مراكز تجارية، أو مؤسسات تعليمية. لا تقتصر أهمية أنظمة مكافحة الحرائق
+                                على حماية الممتلكات فحسب، بل تمتد إلى حماية الأرواح وضمان استمرارية الأعمال.
+                            </p>
+                            <p>
+                                تشير الدراسات إلى أن استثمار المؤسسات في أنظمة مكافحة الحرائق يساهم في تقليل المخاطر
+                                بنسبة تصل إلى 70%،
+                                ويمنح المؤسسات القدرة على التعافي بسرعة في حال حدوث طارئ، مما يضمن استمرارية الخدمة
+                                والعمليات.
+                            </p>
+
+                            <!-- إحصائيات -->
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8">
+                                <div class="stat-card bg-gray-100 rounded-lg p-4 text-center">
+                                    <div class="text-3xl font-bold text-white mb-2">73%</div>
+                                    <p class="text-sm">من الشركات التي تتعرض لحريق كبير تفلس خلال 3 سنوات</p>
+                                </div>
+                                <div class="stat-card bg-gray-100 rounded-lg p-4 text-center">
+                                    <div class="text-3xl font-bold text-white mb-2">60%</div>
+                                    <p class="text-sm">من حرائق المنشآت التجارية ناتجة عن أعطال كهربائية</p>
+                                </div>
+                                <div class="stat-card bg-gray-100 rounded-lg p-4 text-center">
+                                    <div class="text-3xl font-bold text-white mb-2">85%</div>
+                                    <p class="text-sm">من الوفيات في الحرائق بسبب استنشاق الدخان وليس الحريق نفسه</p>
+                                </div>
+                            </div>
+
+                            <h2>أهمية أنظمة مكافحة الحرائق في المنشآت العامة</h2>
+
+                            <h3>1. حماية الأرواح البشرية</h3>
+                            <p>
+                                تعد حماية الأرواح البشرية الأولوية القصوى في أي منشأة عامة. الأنظمة الحديثة توفر استجابة
+                                سريعة وفعالة،
+                                وتشمل هذه الحماية:
+                            </p>
+                            <ul class="list-disc pr-6">
+                                <li>أنظمة الإنذار المبكر للكشف عن الحرائق في مراحلها الأولى.</li>
+                                <li>أنظمة الإطفاء التلقائية للسيطرة على الحريق قبل انتشاره.</li>
+                                <li>مسارات هروب آمنة ومضاءة بشكل واضح.</li>
+                                <li>لافتات إرشادية مضيئة لمخارج الطوارئ.</li>
+                                <li>أنظمة إدارة الحشود لتجنب الازدحام أثناء الإخلاء.</li>
+                            </ul>
+
+                            <h3>2. حماية الممتلكات والأصول</h3>
+                            <p>
+                                تمثل المنشآت العامة استثمارات ضخمة يمكن أن تتعرض لخسائر فادحة.
+                                تشمل تدابير حماية الممتلكات ما يلي:
+                            </p>
+                            <ul class="list-disc pr-6">
+                                <li>حماية البنية التحتية للمباني والهياكل الإنشائية.</li>
+                                <li>حماية الأجهزة والمعدات الحساسة.</li>
+                                <li>تأمين المستندات والبيانات الحيوية.</li>
+                                <li>الحد من الأضرار الثانوية الناتجة عن مياه الإطفاء أو الدخان.</li>
+                            </ul>
+
+                            <h3>3. استمرارية الأعمال</h3>
+                            <p>
+                                تساهم أنظمة مكافحة الحرائق الحديثة في استمرار العمليات التجارية وتقليل وقت التوقف بعد
+                                الحوادث.
+                            </p>
+                            <ul class="list-disc pr-6">
+                                <li>تقليل الخسائر المالية الناتجة عن توقف الإنتاج.</li>
+                                <li>الحفاظ على سمعة المنشأة وثقة العملاء.</li>
+                                <li>الامتثال لمتطلبات التأمين التي قد تخفض الأقساط التأمينية.</li>
+                            </ul>
+
+                            <h2>أخطاء شائعة يجب تجنبها</h2>
+                            <ul class="list-disc pr-6">
+                                <li>إهمال الصيانة الدورية لأنظمة الإنذار والإطفاء.</li>
+                                <li>عدم تدريب الموظفين على إجراءات الإخلاء والطوارئ.</li>
+                                <li>استخدام طفايات غير مناسبة لأنواع الحرائق المحتملة.</li>
+                                <li>عدم تحديث الأنظمة بما يتوافق مع الكود السعودي الجديد SBC-801.</li>
+                            </ul>
+
+                            <h2>أنظمة مكافحة الحرائق الأساسية</h2>
+                            <table class="standards-table border-collapse border border-gray-200 w-full my-6">
+                                <thead>
+                                    <tr class="bg-gray-100">
+                                        <th class="border border-gray-300 p-3">النظام</th>
+                                        <th class="border border-gray-300 p-3">الوصف</th>
+                                        <th class="border border-gray-300 p-3">التطبيقات</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="border border-gray-300 p-3">أنظمة الإنذار من الحرائق</td>
+                                        <td class="border border-gray-300 p-3">أنظمة للكشف المبكر عن الحرائق وإصدار
+                                            إنذارات مرئية ومسموعة.</td>
+                                        <td class="border border-gray-300 p-3">جميع المنشآت العامة.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="border border-gray-300 p-3">أنظمة رش المياه</td>
+                                        <td class="border border-gray-300 p-3">رشاشات أوتوماتيكية تعمل عند اكتشاف
+                                            الحرارة أو الدخان.</td>
+                                        <td class="border border-gray-300 p-3">الفنادق، المراكز التجارية، المستشفيات.
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="border border-gray-300 p-3">أنظمة الإطفاء بالغازات النظيفة</td>
+                                        <td class="border border-gray-300 p-3">تستخدم غازات خاصة لإطفاء الحريق دون
+                                            الإضرار بالمعدات.</td>
+                                        <td class="border border-gray-300 p-3">غرف السيرفرات، المتاحف، المكتبات.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="border border-gray-300 p-3">معدات الإطفاء اليدوية</td>
+                                        <td class="border border-gray-300 p-3">طفايات حريق وخزانات مياه وخراطيم.</td>
+                                        <td class="border border-gray-300 p-3">جميع المنشآت.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <h3>4. الامتثال للوائح والقوانين</h3>
+                            <p>
+                                تفرض الجهات التنظيمية مثل الدفاع المدني السعودي متطلبات صارمة لأنظمة مكافحة الحرائق في
+                                المنشآت العامة.
+                                الامتثال لهذه المتطلبات ليس فقط واجباً قانونياً، بل ضرورة أخلاقية تجاه حماية الأرواح
+                                والممتلكات.
+                            </p>
+
+                            <div class="info-box">
+                                <h3>معلومة هامة</h3>
+                                <p>الكود السعودي للبناء SBC-801 يحدد متطلبات أنظمة السلامة من الحرائق في المباني، ويجب
+                                    أن تتوافق جميع المنشآت العامة مع هذه المتطلبات للحصول على شهادة السلامة.</p>
+                            </div>
+
+
+                            <h2>أنواع أنظمة مكافحة الحرائق</h2>
+
+                            <h3>1. أنظمة الإنذار من الحرائق</h3>
+                            <p>تشمل هذه الأنظمة كواشف الدخان والحرارة، وأجهزة الإنذار السمعية والبصرية، ولوحات التحكم
+                                المركزية.</p>
+
+                            <h3>2. أنظمة الإطفاء الآلية</h3>
+                            <p>تعمل تلقائياً عند اكتشاف الحريق وتشمل:</p>
+                            <ul>
+                                <li>أنظمة رشاشات المياه (Sprinkler Systems)</li>
+                                <li>أنظمة الإطفاء بالغازات النظيفة (Clean Agent Systems)</li>
+                                <li>أنظمة الإطفاء بالرغوة (Foam Systems)</li>
+                                <li>أنظمة الإطفاء بمسحوق كيميائي (Dry Chemical Systems)</li>
+                            </ul>
+
+                            <h3>3. معدات الإطفاء اليدوية</h3>
+                            <p>تشمل طفايات الحريق بأنواعها المختلفة، خراطيم الحريق، وصنابير الإطفاء.</p>
+
+                            <h3>4. أنظمة إدارة الحريق والتحكم</h3>
+                            <p>تشمل أنظمة التحكم في الدخان، أبواب الحريق، وأنظمة إخلاء الطوارئ.</p>
+
+
+
+
+
+                            <h2>دور التكنولوجيا في تعزيز أنظمة مكافحة الحرائق</h2>
+                            <p>
+                                شهدت أنظمة مكافحة الحرائق تطوراً كبيراً مع التقدم التكنولوجي، مما زاد من فعاليتها
+                                ودقتها:
+                            </p>
+                            <ul>
+                                <li>أنظمة الكشف الذكية التي تستخدم الذكاء الاصطناعي للتمييز بين الحرائق الحقيقية
+                                    والإنذارات الكاذبة</li>
+                                <li>أنظمة المراقبة عن بعد التي تتيح مراقبة أنظمة السلامة من أي مكان</li>
+                                <li>أنظمة الإطفاء الذكية التي تستهدف منطقة الحريق فقط، مما يقلل الأضرار الجانبية</li>
+                                <li>التكامل بين أنظمة السلامة من الحرائق وأنظمة الأمن والمراقبة</li>
+                            </ul>
+
+
+
+                            <h2>خطوات تنفيذ نظام فعال لمكافحة الحرائق</h2>
+                            <ol>
+                                <li>إجراء تقييم شامل للمخاطر في المنشأة</li>
+                                <li>تصميم نظام متكامل يتناسب مع طبيعة المنشأة ومخاطرها</li>
+                                <li>اختيار أنظمة ومعدات معتمدة من الجهات المختصة</li>
+                                <li>تنفيذ النظام من قبل مقاولين معتمدين</li>
+                                <li>اختبار النظام والتأكد من كفاءته</li>
+                                <li>تدريب الموظفين على استخدام النظام وإجراءات الطوارئ</li>
+                                <li>تنفيذ برنامج صيانة دورية مستمر</li>
+                            </ol>
+
+                            <div class="warning-box">
+                                <h3>تحذير هام</h3>
+                                <p>تشير الإحصائيات إلى أن 60% من الشركات التي تتعرض لحريق كبير لا تستطيع الاستمرار في
+                                    العمل بعد 3 سنوات. الاستثمار في أنظمة مكافحة الحرائق ليس تكلفة، بل حماية للاستثمار
+                                    ومستقبل المؤسسة.</p>
+                            </div>
+                            <li>أنظمة تهوية للتحكم في الدخان والغازات السامة</li>
+
+                            <li>حماية المخزون والمواد الخام</li>
+                            <li>تجنب الغرامات القانونية نتيجة عدم الالتزام بمعايير السلامة</li>
+
+
+                            <li>إعاقة مسارات الهروب أو إغلاق مخارج الطوارئ</li>
+                            <li>عدم وجود خطة طوارئ محدثة ومختبرة بانتظام</li>
+
+                            <tr>
+                                <td>أنظمة إدارة الدخان</td>
+                                <td>أنظمة تهوية مصممة للتحكم في انتشار الدخان</td>
+                                <td>المباني الشاهقة، المراكز التجارية الكبيرة</td>
+                            </tr>
+
+
+                            <h2>الخاتمة</h2>
+                            <p>
+                                تعتبر أنظمة مكافحة الحرائق استثماراً استراتيجياً يضمن حماية الأرواح والممتلكات، ويساهم
+                                في استمرارية الأعمال.
+                                ومن خلال الالتزام بالكود السعودي SBC-801 ومعايير NFPA، يمكن لأي منشأة رفع مستوى الأمان
+                                بشكل كبير.
+                            </p>
+                            <p>
+                                في شركة <strong>"نظرة الإبداع"</strong>، نقدم حلولاً متكاملة مصممة خصيصًا لاحتياجات كل
+                                منشأة،
+                                مع التزامنا الكامل بمتطلبات الدفاع المدني السعودي والمعايير الدولية لضمان أفضل مستويات
+                                الحماية.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+
+                <!-- الشريط الجانبي -->
+                <div class="lg:w-4/12">
+                    <div class="sticky top-20 space-y-8"> <!-- أضف sticky هنا -->
+
+                        <!-- عن الشركة -->
+                        <div class="bg-white rounded-xl shadow-lg p-6">
+                            <h3 class="text-xl font-bold mb-4">عن نظرة الإبداع</h3>
+                            <p class="text-gray-600 mb-4">
+                                شركة رائدة في مجال أنظمة السلامة ومكافحة الحرائق، نلتزم بتطبيق أحدث المعايير العالمية
+                                والمحلية لضمان أعلى مستويات الحماية والأمان.
+                            </p>
+                            <a href="#" class="text-[#b10f2e] font-medium flex items-center">
+                                تعرف علينا أكثر
+                                <i class="fas fa-arrow-left mr-1"></i>
+                            </a>
+                        </div>
+
+                        <!-- فئات المدونة -->
+                        <div class="bg-white rounded-xl shadow-lg p-6">
+                            <h3 class="text-xl font-bold mb-4">فئات المدونة</h3>
+                            <div class="space-y-3">
+                                <a href=""
+                                    class="flex items-center justify-between text-gray-700 hover:text-[#b10f2e] transition">
+                                    <span>حماية للأرواح والممتلكات</span>
+                                </a>
+                                <a href=""
+                                    class="flex items-center justify-between text-gray-700 hover:text-[#b10f2e] transition">
+                                    <span> أخطاء شائعة</span>
+                                </a>
+                                <a href=""
+                                    class="flex items-center justify-between text-gray-700 hover:text-[#b10f2e] transition">
+                                    <span> أنظمة مكافحة الحرائق الأساسية</span>
+                                </a>
+                                <a href=""
+                                    class="flex items-center justify-between text-gray-700 hover:text-[#b10f2e] transition">
+                                    <span>  أنواع أنظمة مكافحة الحرائق</span>
+                                </a>
+                                <a href=""
+                                    class="flex items-center justify-between text-gray-700 hover:text-[#b10f2e] transition">
+                                    <span> دور التكنولوجيا في تعزيز أنظمة مكافحة الحرائق</span>
+                                </a>
+                                <a href=""
+                                    class="flex items-center justify-between text-gray-700 hover:text-[#b10f2e] transition">
+                                    <span>  خطوات تنفيذ نظام فعال لمكافحة الحرائق</span>
+                                </a>
+                                <a href=""
+                                    class="flex items-center justify-between text-gray-700 hover:text-[#b10f2e] transition">
+                                    <span> الخاتمة</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- قسم الخدمات -->
+                        <div class="bg-gray-100 py-10 rounded-xl shadow-lg">
+                            <div class="px-4">
+                                <h3 class="text-2xl font-bold text-center mb-8 text-red-700">خدماتنا</h3>
+
+                                <div class="space-y-8">
+                                   <!-- كارد الخدمة: حماية الفنادق -->
+                                    <div class="bg-white rounded-xl shadow-lg overflow-hidden w-full">
+                                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                                            alt="حماية الفنادق من الحرائق"
+                                            class="w-full h-56 object-cover">
+
+                                        <div class="p-6">
+                                            <h4 class="text-xl font-semibold mb-3">حماية الفنادق من أخطار الحرائق</h4>
+                                            <p class="text-gray-600 text-base mb-4">
+                                                نقدم حلولاً متكاملة لحماية الفنادق تشمل أنظمة إنذار مبكر، إطفاء آلي، 
+                                                وخطط إخلاء لضمان سلامة النزلاء وحماية الممتلكات وفق أعلى المعايير العالمية.
+                                            </p>
+                                            <a href="../hotel-protection/index.html"
+                                                class="inline-block bg-red-700 text-white px-5 py-2 rounded-lg text-sm font-medium hover:bg-red-800 transition">
+                                                اعرف المزيد
+                                            </a>
+                                        </div>
+                                    </div>
+
+
+                                 <!-- كارد الخدمة: تركيب وصيانة أجهزة مكافحة الحرائق -->
+                                        <div class="bg-white rounded-xl shadow-lg overflow-hidden w-full">
+                                            <img src="../../assets/img/content/fire(8).webp"
+                                                alt="خدمات تركيب وصيانة أجهزة مكافحة الحرائق" 
+                                                class="w-full h-56 object-cover">
+
+                                            <div class="p-6">
+                                                <h4 class="text-xl font-semibold mb-3">تركيب وصيانة أجهزة مكافحة الحرائق</h4>
+                                                <p class="text-gray-600 text-base mb-4">
+                                                    نقدم خدمات متكاملة تشمل تركيب وصيانة أنظمة وأجهزة مكافحة الحرائق 
+                                                    لضمان كفاءتها العالية واستجابتها السريعة، مع الالتزام بمعايير الدفاع المدني السعودي والمعايير العالمية.
+                                                </p>
+                                                <a href="../installation-and-maintenance/index.html"
+                                                    class="inline-block bg-red-700 text-white px-5 py-2 rounded-lg text-sm font-medium hover:bg-red-800 transition">
+                                                    اعرف المزيد
+                                                </a>
+                                            </div>
+                                        </div>
+
+
+                                  
+                                    <!-- كارد الخدمة: تصميم وتنفيذ خطط الإخلاء -->
+                                    <div class="bg-white rounded-xl shadow-lg overflow-hidden w-full">
+                                        <img src="../../assets/img/evacuation-plans.webp"
+                                            alt="خطط الإخلاء للمنشآت العامة"
+                                            class="w-full h-56 object-cover">
+
+                                        <div class="p-6">
+                                            <h4 class="text-xl font-semibold mb-3">تصميم وتنفيذ خطط الإخلاء</h4>
+                                            <p class="text-gray-600 text-base mb-4">
+                                                نوفر حلولاً متكاملة لتصميم وتنفيذ خطط الإخلاء للمنشآت العامة،
+                                                تشمل المسارات الآمنة، اللافتات الإرشادية، وتدريب العاملين،
+                                                لضمان إخلاء سريع ومنظم في حالات الطوارئ.
+                                            </p>
+                                            <a href="../evacuation-plans/index.html"
+                                                class="inline-block bg-red-700 text-white px-5 py-2 rounded-lg text-sm font-medium hover:bg-red-800 transition">
+                                                اعرف المزيد
+                                            </a>
+                                        </div>
+                                    </div>
+
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- قسم CTA نهائي -->
+    <section class="py-16 px-4 bg-[#1a1a1a] text-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">هل تحتاج إلى استشارة في أنظمة السلامة من الحرائق؟</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">فريقنا من الخبراء المعتمدين جاهز لمساعدتك في تصميم وتنفيذ أنظمة
+                سلامة متكاملة تلبي جميع المعايير المحلية والدولية.</p>
+            <div class="flex flex-col md:flex-row justify-center  space-y-4 md:space-y-0 md:space-x-6">
+                <a href="tel:0597212027"
+                    class="bg-[#b10f2e] hover:bg-red-800 text-white ml-3 font-bold py-4  px-8 rounded-lg text-xl transition duration-300">احجز
+                    استشارتك المجانية الآن</a>
+                <a href="tel:tel:0597212027"
+                    class="bg-transparent border-2  border-white hover:bg-white hover:text-[#1a1a1a] text-white font-bold py-4 px-8 rounded-lg text-xl transition duration-300">اتصل
+                    بنا:  0597212027 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="bg-[#1a1a1a] text-white py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-fire-extinguisher text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">نظرة الإبداع</h3>
+                            <p class="text-xs text-gray-400">أنظمة السلامة ومكافحة الحرائق</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">متخصصون في أنظمة السلامة ومكافحة الحرائق وفقاً لأعلى المعايير العالمية
+                        والمحلية.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">روابط سريعة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الرئيسية</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">من نحن</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المدونة</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الخدمات</a></li>
+                        
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المشاريع</a></li>
+                        <li><a href="tel:0597212027" class="text-gray-400 hover:text-white transition">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">فئات المدونة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#public" class="text-gray-400 hover:text-white transition">المنشآت العامة</a></li>
+                        <li><a href="#alarm" class="text-gray-400 hover:text-white transition">أنظمة الإنذار</a></li>
+                        <li><a href="#fire-system" class="text-gray-400 hover:text-white transition">أنظمة الإطفاء</a>
+                        </li>
+                        <li><a href="#saudi-code" class="text-gray-400 hover:text-white transition">كود البناء
+                                السعودي</a></li>
+                        <li><a href="#training" class="text-gray-400 hover:text-white transition">التدريب والتأهيل</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">تواصل معنا</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt ml-2"></i>
+                            الرياض، المملكة العربية السعودية
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone ml-2"></i>
+                            <a href="tel:0597212027" class="hover:text-white transition">0597212027</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope ml-2"></i>
+                            <a href="mailto:info@nazrat-ibda.com"
+                                class="hover:text-white transition">info@nazrat-ibda.com</a>
+                        </li>
+                    </ul>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition ml-3">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- حقوق النشر -->
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-400 text-sm">
+                <p>© 2025 جميع الحقوق محفوظة لشركة نظرة الإبداع</p>
+                <p class="mt-1">تصميم وتطوير بواسطة <a href="#" class="text-[#b10f2e] hover:underline">فريق الإبداع</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

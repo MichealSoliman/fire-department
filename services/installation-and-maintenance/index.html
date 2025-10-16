@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تركيب وصيانة أجهزة مكافحة الحرائق | نظرة الإبداع</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #b10f2e 0%, #8a0b24 100%);
+        }
+        
+        .article-content h2 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+            border-right: 4px solid #b10f2e;
+            padding-right: 0.75rem;
+        }
+        
+        .article-content h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #333;
+        }
+        
+        .article-content p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+        
+        .article-content ul, .article-content ol {
+            margin-right: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .article-content li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+        }
+        
+        .sidebar-sticky {
+            position: sticky;
+            top: 6rem;
+        }
+        
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            background-color: #b10f2e;
+            color: white;
+            padding-right: 1.5rem;
+        }
+        
+        .section-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: #b10f2e;
+            color: white;
+            border-radius: 50%;
+            margin-left: 10px;
+        }
+        
+        .info-box {
+            background: #e8f4fd;
+            border-right: 4px solid #3498db;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+        }
+        
+        .warning-box {
+            background: #fef9e7;
+            border-right: 4px solid #f1c40f;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+        }
+        
+        .checklist-box {
+            background: #f0f9f0;
+            border-right: 4px solid #2ecc71;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+        }
+        
+        .stat-card {
+            background: linear-gradient(135deg, #b10f2e 0%, #8a0b24 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+  <!-- شريط التنقل -->
+<nav class="bg-white shadow-lg sticky top-0 z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex justify-between items-center py-4">
+      
+      <!-- الشعار -->
+      <div class="flex items-center">
+        <div class="w-12 h-12 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+          <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+        </div>
+        <div>
+          <h1 class="text-xl font-bold">نظرة الإبداع</h1>
+          <p class="text-xs text-gray-500">أنظمة السلامة ومكافحة الحرائق</p>
+        </div>
+      </div>
+
+      <!-- روابط القائمة للشاشات الكبيرة -->
+      <div class="hidden md:flex space-x-8">
+        <a href="#" class="text-gray-700 hover:text-[#b10f2e] transition px-4">الرئيسية</a>
+        <a href="../../index.html#about" class="text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+        <a href="../../index.html#features" class="text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+        <a href="../../index.html#fire-safety-projects" class="text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      </div>
+
+      <!-- زر تواصل معنا + أيقونة الهامبرجر -->
+      <div class="flex items-center">
+        <a href="tel:0597212027"
+          class="bg-[#b10f2e] hover:bg-red-800 text-white font-bold py-2 px-6 rounded-lg transition duration-300 hidden md:block">
+          تواصل معنا
+        </a>
+        <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+          <i class="fas fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- القائمة المنسدلة للشاشات الصغيرة -->
+    <div id="mobile-menu" class="hidden flex-col space-y-4 mt-4 pb-4 md:hidden">
+      <a href="#" class="block text-gray-700 hover:text-[#b10f2e] transition">الرئيسية</a>
+      <a href="../../index.html#about" class="block text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+      <a href="../../index.html#features" class="block text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+      <a href="../../index.html#fire-safety-projects" class="block text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      <a href="tel:0597212027" class="block text-gray-700 hover:text-[#b10f2e] transition">تواصل معنا</a>
+    </div>
+  </div>
+</nav>
+
+<!-- سكربت التحكم في القائمة -->
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuToggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+    <!-- قسم الهيدر الرئيسي -->
+    <header class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">تركيب وصيانة أجهزة مكافحة الحرائق</h1>
+            <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto">حلول متكاملة لتركيب وصيانة أنظمة مكافحة الحرائق وفق أعلى المعايير العالمية</p>
+
+            <div class="max-w-2xl mx-auto relative text-center">
+                <a href="tel:0597212027" class="bg-white hover:bg-gray-100 text-[#b10f2e] py-4 px-8 rounded-lg text-lg font-bold shadow-lg transition duration-300">
+                    <i class="fas fa-phone ml-2"></i> اطلب استشارة مجانية
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- محتوى المدونة الرئيسي -->
+    <main class="py-12 ">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-8">
+                <!-- المحتوى الرئيسي -->
+                <div class="lg:w-8/12">
+                    <section class="mb-12">
+    <h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-[#b10f2e] inline-block">
+        المقال المميز
+    </h2>
+
+    <div class="bg-white rounded-xl shadow-lg overflow-hidden blog-card">
+        <div class="md:flex">
+            <!-- صورة المقال -->
+            <div class="md:w-5/12">
+                <img src="../../assets/img/Artboard3.webp" 
+                     alt="تأثير رؤية 2030 على استثمارات أنظمة مكافحة الحريق في السعودية"
+                     class="w-full h-64 md:h-full object-cover">
+            </div>
+
+            <!-- محتوى المقال -->
+            <div class="md:w-7/12 p-6">
+                <div class="flex items-center mb-4">
+                    <span class="bg-[#b10f2e] text-white text-sm py-1 px-3 rounded-full">
+                        أنظمة مكافحة الحريق
+                    </span>
+                    <span class="text-gray-500 text-sm mr-4">
+                        <i class="far fa-clock ml-1"></i> 28 سبتمبر 2025
+                    </span>
+                </div>
+
+                <h3 class="text-2xl font-bold mb-4 leading-snug">
+                    تأثير رؤية 2030 على استثمارات أنظمة مكافحة الحريق في المملكة العربية السعودية
+                </h3>
+
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    مع انطلاق **رؤية السعودية 2030**، تشهد المملكة طفرة كبيرة في مشاريع البنية التحتية 
+                    والتوسع العمراني والصناعي، مما يزيد من الحاجة إلى **أنظمة متقدمة لمكافحة الحريق**.  
+                    تدفع الرؤية نحو رفع معايير **السلامة العامة** وحماية الأرواح والممتلكات، 
+                    مما جذب استثمارات ضخمة في هذا القطاع.  
+                    في هذا المقال نستعرض كيف ساهمت رؤية 2030 في تحديث التقنيات، 
+                    وتعزيز دور القطاع الخاص، وزيادة الطلب على حلول مبتكرة لمكافحة الحرائق 
+                    تتوافق مع متطلبات <strong>الدفاع المدني السعودي</strong> والمعايير العالمية.
+                </p>
+
+                <div class="flex items-center">
+                    <!-- صورة الكاتب -->
+                    <div class="w-10 h-10 bg-gray-300 rounded-full mr-3 overflow-hidden">
+                        <img src="../../assets/img/images.png" alt="صورة الكاتب" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="mr-3">
+                        <p class="font-medium">م. فهد القحطاني</p>
+                        <p class="text-sm text-gray-500">خبير في أنظمة السلامة والحماية</p>
+                    </div>
+
+                    <!-- زر اقرأ المزيد -->
+                    <a href="../../services/index.html" 
+                       class="mr-auto text-[#b10f2e] font-medium flex items-center hover:underline">
+                        اقرأ المزيد
+                        <i class="fas fa-arrow-left mr-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+                    <article class="bg-white rounded-xl shadow-lg p-6 mb-8">
+                        <div class="flex items-center mb-6">
+                            <span class="bg-[#b10f2e] text-white text-sm py-1 px-3 rounded-full">التركيب والصيانة</span>
+                            <span class="text-gray-500 text-sm mr-4"><i class="far fa-clock ml-1"></i> 25 مايو 2023</span>
+                            <span class="text-gray-500 text-sm"><i class="far fa-eye ml-1"></i> 1,842 مشاهدة</span>
+                        </div>
+
+                        <h1 class="text-3xl font-bold mb-6">تركيب وصيانة أجهزة مكافحة الحرائق: دليل شامل</h1>
+
+                        <div class="flex items-center mb-8">
+                            <div class="w-12 h-12 bg-gray-300 rounded-full mr-4">
+                                <img src="../../assets/img/images.png" alt="" >
+                            </div>
+                            <div class="mr-3">
+                                <p class="font-medium">م. خالد الحربي</p>
+                                <p class="text-sm text-gray-500">مهندس معتمد في أنظمة مكافحة الحرائق</p>
+                            </div>
+                        </div>
+
+                        <img src="../../assets/img/content/fire(8).webp"
+                            alt="تركيب وصيانة أجهزة مكافحة الحرائق"
+                            class="w-full h-64 object-cover rounded-lg mb-8">
+
+                        <div class="article-content">
+                            <!-- مقدمة -->
+                            <h2 id="intro"><span class="section-icon"><i class="fas fa-info-circle"></i></span> مقدمة</h2>
+                            <p>تعتبر أنظمة مكافحة الحرائق خط الدفاع الأول لحماية الأرواح والممتلكات من أخطار الحرائق. لكن فعالية هذه الأنظمة تعتمد بشكل كبير على جودة التركيب وانتظام الصيانة.</p>
+                            <p>التركيب الخاطئ أو الصيانة غير المنتظمة قد تحول نظام السلامة إلى خطر محتمل، حيث تشير الإحصائيات إلى أن 30% من أنظمة مكافحة الحرائق تفشل في العمل عند الحاجة إليها بسبب أخطاء في التركيب أو إهمال الصيانة.</p>
+
+                            <!-- إحصائيات -->
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8">
+                                <div class="stat-card">
+                                    <div class="text-3xl font-bold text-white mb-2">30%</div>
+                                    <p class="text-sm">من أنظمة الإطفاء تفشل عند الحاجة بسبب تركيب خاطئ</p>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="text-3xl font-bold text-white mb-2">65%</div>
+                                    <p class="text-sm">من حرائق المنشآت كانت بسبب أنظمة غير صالحة للعمل</p>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="text-3xl font-bold text-white mb-2">90%</div>
+                                    <p class="text-sm">من الأعطال يمكن اكتشافها بالصيانة الدورية</p>
+                                </div>
+                            </div>
+
+                            <!-- خدمات التركيب -->
+                            <h2 id="installation"><span class="section-icon"><i class="fas fa-tools"></i></span> خدمات تركيب أنظمة مكافحة الحرائق</h2>
+                            
+                            <h3>1. تركيب أنظمة الإنذار من الحرائق</h3>
+                            <p>نقدم خدمات تركيب متكاملة لأنظمة الإنذار من الحرائق وفقاً للمعايير الدولية NFPA والكود السعودي للبناء.</p>
+                            <ul class="list-disc pr-6">
+                                <li>دراسة الموقع وتصميم النظام المناسب</li>
+                                <li>تركيب كواشف الدخان والحرارة في المواقع الاستراتيجية</li>
+                                <li>تركيب لوحات التحكم وأجهزة الإنذار</li>
+                                <li>ربط النظام بغرفة التحكم المركزية</li>
+                            </ul>
+                            
+                            <h3>2. تركيب أنظمة الإطفاء الآلية</h3>
+                            <p>نختار نظام الإطفاء المناسب لطبيعة المنشأة ونوع المواد الموجودة فيها لضمان أعلى مستوى من الحماية.</p>
+                            <ul class="list-disc pr-6">
+                                <li>أنظمة الرشاشات المائية (Sprinkler Systems)</li>
+                                <li>أنظمة الإطفاء بالغازات النظيفة</li>
+                                <li>أنظمة الإطفاء بالرغوة والمساحيق الكيميائية</li>
+                                <li>أنظمة الإطفاء الخاصة بالمطابخ</li>
+                            </ul>
+                            
+                            <h3>3. تركيب معدات الإطفاء اليدوية</h3>
+                            <p>نقوم بتركيب وتوزيع معدات الإطفاء اليدوية في المواقع الاستراتيجية وفقاً للمعايير الدولية.</p>
+                            <ul class="list-disc pr-6">
+                                <li>طفايات حريق بأنواعها المختلفة</li>
+                                <li>خراطيم الحريق وصنابير الإطفاء</li>
+                                <li>أنظمة الإنذار والإطفاء للمواقف والمرائب</li>
+                                <li>معدات الإنقاذ والإسعافات الأولية</li>
+                            </ul>
+
+                            <div class="info-box">
+                                <h3>معلومة هامة</h3>
+                                <p>يجب أن يتم تركيب أنظمة مكافحة الحرائق من قبل فنيين معتمدين وحاصلين على تراخيص من الدفاع المدني السعودي. التركيب غير الاحترافي قد يؤدي إلى عدم فعالية النظام عند الحاجة إليه.</p>
+                            </div>
+
+                            <!-- خدمات الصيانة -->
+                            <h2 id="maintenance"><span class="section-icon"><i class="fas fa-cogs"></i></span> خدمات الصيانة الدورية</h2>
+                            
+                            <h3>1. الصيانة الوقائية والدورية</h3>
+                            <p>نقدم برامج صيانة وقائية شاملة تضمن استمرارية عمل أنظمة مكافحة الحرائق وجاهزيتها الدائمة.</p>
+                            <ul class="list-disc pr-6">
+                                <li>الصيانة الشهرية: فحص مرئي واختبارات أساسية</li>
+                                <li>الصيانة ربع السنوية: فحوصات متوسطة الشمولية</li>
+                                <li>الصيانة السنوية: فحص شامل وتقارير مفصلة</li>
+                                <li>صيانة الطوارئ: تدخل سريع لمعالجة الأعطال</li>
+                            </ul>
+                            
+                            <h3>2. فحص واختبار الأنظمة</h3>
+                            <p>تشمل خدمات الفحص والاختبار جميع مكونات أنظمة مكافحة الحرائق للتأكد من جاهزيتها.</p>
+                            <ul class="list-disc pr-6">
+                                <li>فحص واختبار أنظمة الإنذار والكشف</li>
+                                <li>اختبار أنظمة الرشاشات المائية والضغط</li>
+                                <li>فحص طفايات الحريق وإعادة شحنها</li>
+                                <li>اختبار أنظمة التهوية وإدارة الدخان</li>
+                            </ul>
+                            
+                            <h3>3. التقارير والمتابعة</h3>
+                            <p>نقدم تقارير مفصلة عن حالة الأنظمة وتوصيات للتحسين مع متابعة مستمرة.</p>
+                            <ul class="list-disc pr-6">
+                                <li>تقارير فنية مفصلة بعد كل زيارة صيانة</li>
+                                <li>سجلات صيانة إلكترونية لمتابعة التاريخ الصيانة</li>
+                                <li>تنبيهات تلقائية بمواعيد الصيانة القادمة</li>
+                                <li>تقارير مطابقة معايير الدفاع المدني</li>
+                            </ul>
+
+                            <div class="warning-box">
+                                <h3>تحذير هام</h3>
+                                <p>إهمال الصيانة الدورية لأنظمة مكافحة الحرائق قد يؤدي إلى عواقب قانونية وجزائية وفقاً لأنظمة الدفاع المدني السعودي، بالإضافة إلى إلغاء تغطية التأمين في حالة حدوث حريق.</p>
+                            </div>
+
+                            <!-- أنواع أنظمة الإطفاء -->
+                            <h2 id="systems-types"><span class="section-icon"><i class="fas fa-shield-alt"></i></span> أنواع أنظمة الإطفاء المتوفرة</h2>
+                            
+                            <h3>1. أنظمة الرشاشات المائية</h3>
+                            <p>من أكثر الأنظمة شيوعاً وفعالية في المباني التجارية والسكنية.</p>
+                            <ul class="list-disc pr-6">
+                                <li>مناسبة للمباني العامة والمكاتب</li>
+                                <li>تكلفة منخفضة نسبياً</li>
+                                <li>فعالة في إخماد معظم أنواع الحرائق</li>
+                                <li>تتطلب مصدر مياه دائم</li>
+                            </ul>
+                            
+                            <h3>2. أنظمة الغازات النظيفة</h3>
+                            <p>مثالية للمناطق التي تحتوي على معدات إلكترونية حساسة.</p>
+                            <ul class="list-disc pr-6">
+                                <li>لا تسبب تلفاً للمعدات الإلكترونية</li>
+                                <li>مناسبة لغرف السيرفرات والبيانات</li>
+                                <li>تكلفة عالية نسبياً</li>
+                                <li>تتطلب غرف محكمة الإغلاق</li>
+                            </ul>
+                            
+                            <h3>3. أنظمة الرغوة</h3>
+                            <p>مثالية للمواقف والمستودعات والمناطق الصناعية.</p>
+                            <ul class="list-disc pr-6">
+                                <li>فعالة للحرائق الناتجة عن السوائل القابلة للاشتعال</li>
+                                <li>تشكل طبقة عازلة تمنع إعادة الاشتعال</li>
+                                <li>تتطلب تنظيفاً بعد الاستخدام</li>
+                                <li>مناسبة للمطارات والمصانع</li>
+                            </ul>
+
+                            <!-- قائمة مراجعة الصيانة -->
+                            <h2 id="checklist"><span class="section-icon"><i class="fas fa-clipboard-check"></i></span> قائمة مراجعة الصيانة الدورية</h2>
+                            
+                            <div class="checklist-box">
+                                <h3>الصيانة الشهرية</h3>
+                                <ul class="list-disc pr-6">
+                                    <li>فحص مرئي لجميع معدات الإطفاء</li>
+                                    <li>اختبار أجهزة الإنذار والصوتيات</li>
+                                    <li>فحص ضغط طفايات الحريق</li>
+                                    <li>التأكد من خلو مسارات الهروب من العوائق</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="checklist-box">
+                                <h3>الصيانة ربع السنوية</h3>
+                                <ul class="list-disc pr-6">
+                                    <li>فحص شامل لأنظمة الإنذار</li>
+                                    <li>اختبار أنظمة الرشاشات المائية</li>
+                                    <li>فحص أنظمة الضخ وضغط المياه</li>
+                                    <li>مراجعة سجلات الصيانة السابقة</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="checklist-box">
+                                <h3>الصيانة السنوية</h3>
+                                <ul class="list-disc pr-6">
+                                    <li>فحص وتقني شامل لجميع الأنظمة</li>
+                                    <li>معايرة أجهزة الكشف والإنذار</li>
+                                    <li>اختبار كامل لأنظمة الإطفاء</li>
+                                    <li>إعداد تقرير شامل للدفاع المدني</li>
+                                </ul>
+                            </div>
+
+                            <!-- الخاتمة -->
+                            <div class="bg-gray-100 p-8 rounded-xl mt-8" id="conclusion">
+                                <h2 class="text-2xl font-bold text-[#b10f2e] mb-4"><span class="section-icon"><i class="fas fa-flag"></i></span> الخاتمة</h2>
+                                <p class="mb-4">تركيب وصيانة أنظمة مكافحة الحرائق ليس مجرد خدمة، بل استثمار في الأمان والسلامة. من خلال التركيب الصحيح والصيانة المنتظمة، يمكن ضمان فعالية هذه الأنظمة عند الحاجة إليها.</p>
+                                <p class="mb-4">في <strong>شركة "نظرة الإبداع"</strong>، نقدم حلولاً متكاملة لتركيب وصيانة أنظمة مكافحة الحرائق، مع الالتزام الكامل بمتطلبات الدفاع المدني السعودي والمعايير الدولية.</p>
+                                <p>لا تنتظر حدوث الحريق لتدرك أهمية الصيانة الدورية. اتخذ الخطوة الأولى اليوم لحماية استثمارك وسمعتك.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- الشريط الجانبي -->
+                <div class="lg:w-4/12">
+                    <div class="sidebar-sticky space-y-8">
+                        <!-- التنقل بين الأقسام -->
+                        <div class="bg-white rounded-xl shadow-lg p-6">
+                            <h3 class="text-xl font-bold mb-4">دليل التنقل السريع</h3>
+                            <div class="space-y-2">
+                                <a href="#intro" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-info-circle ml-2"></i> مقدمة
+                                </a>
+                                <a href="#installation" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-tools ml-2"></i> خدمات التركيب
+                                </a>
+                                <a href="#maintenance" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-cogs ml-2"></i> خدمات الصيانة
+                                </a>
+                                <a href="#systems-types" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-shield-alt ml-2"></i> أنواع الأنظمة
+                                </a>
+                                <a href="#checklist" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-clipboard-check ml-2"></i> قائمة المراجعة
+                                </a>
+                                <a href="#conclusion" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-flag ml-2"></i> الخاتمة
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- خدماتنا -->
+                        <div class="bg-white rounded-xl shadow-lg p-6">
+                            <h3 class="text-xl font-bold mb-4">خدمات التركيب والصيانة</h3>
+                            <div class="space-y-4">
+                                <div class="border-r-4 border-[#b10f2e] pr-4">
+                                    <h4 class="font-semibold">تركيب أنظمة الإنذار</h4>
+                                    <p class="text-sm text-gray-600">تركيب متكامل لأنظمة الإنذار من الحرائق</p>
+                                </div>
+                                <div class="border-r-4 border-[#b10f2e] pr-4">
+                                    <h4 class="font-semibold">تركيب أنظمة الإطفاء</h4>
+                                    <p class="text-sm text-gray-600">أنظمة إطفاء آلية بأنواعها المختلفة</p>
+                                </div>
+                                <div class="border-r-4 border-[#b10f2e] pr-4">
+                                    <h4 class="font-semibold">الصيانة الدورية</h4>
+                                    <p class="text-sm text-gray-600">برامج صيانة وقائية شاملة</p>
+                                </div>
+                                <div class="border-r-4 border-[#b10f2e] pr-4">
+                                    <h4 class="font-semibold">الصيانة الإصلاحية</h4>
+                                    <p class="text-sm text-gray-600">إصلاح الأعطال والطوارئ</p>
+                                </div>
+                            </div>
+                            <a href="tel:0597212027" class="block mt-4 text-center bg-[#b10f2e] text-white py-2 px-4 rounded-lg hover:bg-red-800 transition">
+                                اطلب خدمة الآن
+                            </a>
+                        </div>
+
+                        <!-- تحميل الدليل -->
+                        <div class="bg-gradient-to-l from-[#b10f2e] to-[#8a0b24] text-white rounded-xl shadow-lg p-6 text-center">
+                            <i class="fas fa-download text-3xl mb-4"></i>
+                            <h3 class="text-xl font-bold mb-2">اطلب الصيانة الدورية</h3>
+                            <p class="text-sm mb-4">حمّل دليل الصيانة الدورية الشامل لأنظمة مكافحة الحرائق</p>
+                            <a href="tel:0597212027" class="bg-white text-[#b10f2e] py-2 px-6 rounded-lg font-bold hover:bg-gray-100 transition">
+                                اطلب الدليل
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+      <!-- قسم CTA نهائي -->
+    <section class="py-16 px-4 bg-[#1a1a1a] text-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">هل تحتاج إلى استشارة في أنظمة السلامة من الحرائق؟</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">فريقنا من الخبراء المعتمدين جاهز لمساعدتك في تصميم وتنفيذ أنظمة
+                سلامة متكاملة تلبي جميع المعايير المحلية والدولية.</p>
+            <div class="flex flex-col md:flex-row justify-center  space-y-4 md:space-y-0 md:space-x-6">
+                <a href="tel:0597212027"
+                    class="bg-[#b10f2e] hover:bg-red-800 text-white ml-3 font-bold py-4  px-8 rounded-lg text-xl transition duration-300">احجز
+                    استشارتك المجانية الآن</a>
+                <a href="tel:tel:0597212027"
+                    class="bg-transparent border-2  border-white hover:bg-white hover:text-[#1a1a1a] text-white font-bold py-4 px-8 rounded-lg text-xl transition duration-300">اتصل
+                    بنا:  0597212027 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="bg-[#1a1a1a] text-white py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-fire-extinguisher text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">نظرة الإبداع</h3>
+                            <p class="text-xs text-gray-400">أنظمة السلامة ومكافحة الحرائق</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">متخصصون في أنظمة السلامة ومكافحة الحرائق وفقاً لأعلى المعايير العالمية
+                        والمحلية.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">روابط سريعة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الرئيسية</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">من نحن</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المدونة</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الخدمات</a></li>
+                        
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المشاريع</a></li>
+                        <li><a href="tel:0597212027" class="text-gray-400 hover:text-white transition">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">فئات المدونة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#public" class="text-gray-400 hover:text-white transition">المنشآت العامة</a></li>
+                        <li><a href="#alarm" class="text-gray-400 hover:text-white transition">أنظمة الإنذار</a></li>
+                        <li><a href="#fire-system" class="text-gray-400 hover:text-white transition">أنظمة الإطفاء</a>
+                        </li>
+                        <li><a href="#saudi-code" class="text-gray-400 hover:text-white transition">كود البناء
+                                السعودي</a></li>
+                        <li><a href="#training" class="text-gray-400 hover:text-white transition">التدريب والتأهيل</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">تواصل معنا</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt ml-2"></i>
+                            الرياض، المملكة العربية السعودية
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone ml-2"></i>
+                            <a href="tel:0597212027" class="hover:text-white transition">0597212027</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope ml-2"></i>
+                            <a href="mailto:info@nazrat-ibda.com"
+                                class="hover:text-white transition">info@nazrat-ibda.com</a>
+                        </li>
+                    </ul>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition ml-3">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- حقوق النشر -->
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-400 text-sm">
+                <p>© 2025 جميع الحقوق محفوظة لشركة نظرة الإبداع</p>
+                <p class="mt-1">تصميم وتطوير بواسطة <a href="#" class="text-[#b10f2e] hover:underline">فريق الإبداع</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // كود لجعل روابط التنقل تفاعلية
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            // إضافة حدث النقر لجميع روابط التنقل
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // إزالة النشط من جميع الروابط
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    // إضافة النشط للرابط المختار
+                    this.classList.add('active');
+                });
+            });
+            
+            // تحديث الرابط النشط أثناء التمرير
+            window.addEventListener('scroll', function() {
+                const sections = document.querySelectorAll('h2[id]');
+                const navLinks = document.querySelectorAll('.nav-link');
+                
+                let currentSection = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 100;
+                    if (window.scrollY >= sectionTop) {
+                        currentSection = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${currentSection}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

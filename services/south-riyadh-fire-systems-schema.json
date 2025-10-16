@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "أنظمة مكافحة الحريق المتكاملة في جنوب الرياض",
+  "description": "نظم مكافحة الحريق المتكاملة والشاملة في جنوب الرياض - حلول متعددة الطبقات، إدارة المخاطر، والاستجابة السريعة في أحياء النرجس، الربيع، الياسمين، والورود",
+  "provider": {
+    "@type": "Organization",
+    "name": "شركة نظرة الإبداع - مركز الحلول المتكاملة",
+    "url": "https://nazretelebdaa.com",
+    "logo": "https://nazretelebdaa.com/assets/img/logo.webp",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+966597212027",
+      "contactType": "customer service",
+      "availableLanguage": "Arabic"
+    }
+  },
+  "areaServed": [
+    {
+      "@type": "Place",
+      "name": "حي النرجس",
+      "description": "مجمعات سكنية متوسطة - حماية شاملة للعائلات"
+    },
+    {
+      "@type": "Place", 
+      "name": "حي الربيع",
+      "description": "مناطق مختلطة سكنية وتجارية - حلول مرنة متكيفة"
+    },
+    {
+      "@type": "Place",
+      "name": "حي الياسمين", 
+      "description": "مناطق خضراء ومتنزهات - حماية بيئية متطورة"
+    },
+    {
+      "@type": "Place",
+      "name": "حي الورود",
+      "description": "أحياء راقية ومرافق متميزة - حلول VIP متطورة"
+    }
+  ],
+  "serviceType": "أنظمة مكافحة الحريق",
+  "category": "خدمات السلامة والحماية",
+  "offers": {
+    "@type": "Offer",
+    "description": "حلول متكاملة لأنظمة مكافحة الحريق مع 7 طبقات حماية",
+    "priceSpecification": {
+      "@type": "PriceSpecification",
+      "priceCurrency": "SAR",
+      "description": "أسعار تتناسب مع حجم المنشأة ونوع الخدمة المطلوبة"
+    }
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "خدمات أنظمة مكافحة الحريق المتكاملة",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "الطبقة الأولى: الوقاية المتقدمة",
+          "description": "منع نشوب الحرائق من خلال نظم ذكية للمراقبة والتحكم"
+        }
+      },
+      {
+        "@type": "Offer", 
+        "itemOffered": {
+          "@type": "Service",
+          "name": "الطبقة الثانية: الكشف المبكر الذكي",
+          "description": "أنظمة كشف متطورة تستخدم الذكاء الاصطناعي"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service", 
+          "name": "الطبقة الثالثة: الإنذار المتدرج",
+          "description": "نظام إنذار ذكي يتكيف مع مستوى الخطر"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "الطبقة الرابعة: الإطفاء التلقائي المتكيف", 
+          "description": "إطفاء ذكي يتكيف مع نوع الحريق والبيئة المحيطة"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "الطبقة الخامسة: إدارة الإخلاء الذكية",
+          "description": "توجيه ديناميكي للأشخاص نحو أآمن المخارج"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "الطبقة السادسة: الاستجابة المتخصصة",
+          "description": "استجابة فورية من فرق متخصصة مدربة"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "الطبقة السابعة: التعافي والتحليل",
+          "description": "تحليل شامل وخطط تعافي سريع"
+        }
+      }
+    ]
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "150",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "أحمد محمد"
+      },
+      "reviewBody": "خدمة ممتازة وأنظمة متطورة جداً. الفريق متخصص ومحترف"
+    },
+    {
+      "@type": "Review", 
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "فاطمة علي"
+      },
+      "reviewBody": "أنظمة ذكية ومتطورة. أشعر بالأمان التام في منزلي"
+    }
+  ]
+} 

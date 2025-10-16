@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤسسات السلامة بالرياض | مدونة متخصصة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            dark: '#b10f2e',
+                            DEFAULT: '#8a0b24',
+                        }
+                    },
+                    fontFamily: {
+                        'tajawal': ['Tajawal', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #b10f2e 0%, #8a0b24 100%);
+        }
+        
+        .info-box {
+            border-right: 4px solid #3b82f6;
+        }
+        
+        .warning-box {
+            border-right: 4px solid #eab308;
+        }
+        
+        .table-row:nth-child(even) {
+            background-color: #f9fafb;
+        }
+    </style>
+</head>
+<body class="font-tajawal bg-gray-50">
+     <!-- شريط التنقل -->
+<nav class="bg-white shadow-lg sticky top-0 z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex justify-between items-center py-4">
+      
+      <!-- الشعار -->
+      <div class="flex items-center">
+        <div class="w-12 h-12 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+          <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+        </div>
+        <div class="mr-3">
+          <h1 class="text-xl font-bold">نظرة الإبداع</h1>
+          <p class="text-xs text-gray-500">أنظمة السلامة ومكافحة الحرائق</p>
+        </div>
+      </div>
+
+      <!-- روابط القائمة للشاشات الكبيرة -->
+      <div class="hidden md:flex space-x-8">
+        <a href="#" class="text-gray-700 hover:text-[#b10f2e] transition px-4">الرئيسية</a>
+        <a href="../../index.html#about" class="text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+        <a href="../../index.html#features" class="text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+        <a href="../../index.html#fire-safety-projects" class="text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      </div>
+
+      <!-- زر تواصل معنا + أيقونة الهامبرجر -->
+      <div class="flex items-center">
+        <a href="tel:0597212027"
+          class="bg-[#b10f2e] hover:bg-red-800 text-white font-bold py-2 px-6 rounded-lg transition duration-300 hidden md:block">
+          تواصل معنا
+        </a>
+        <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+          <i class="fas fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- القائمة المنسدلة للشاشات الصغيرة -->
+    <div id="mobile-menu" class="hidden flex-col space-y-4 mt-4 pb-4 md:hidden">
+      <a href="#" class="block text-gray-700 hover:text-[#b10f2e] transition">الرئيسية</a>
+      <a href="../../index.html#about" class="block text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+      <a href="../../index.html#features" class="block text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+      <a href="../../index.html#fire-safety-projects" class="block text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      <a href="tel:0597212027" class="block text-gray-700 hover:text-[#b10f2e] transition">تواصل معنا</a>
+    </div>
+  </div>
+</nav>
+
+<!-- سكربت التحكم في القائمة -->
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuToggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+    <!-- قسم الهيرو -->
+    <section class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">مؤسسات السلامة بالرياض: دليلك الشامل</h1>
+            <p class="text-xl max-w-3xl mx-auto mb-10">نقدم لك أحدث المعلومات والمعايير في مجال أنظمة السلامة ومكافحة الحرائق في العاصمة الرياض</p>
+            <a href="#" class="bg-white text-primary px-8 py-3 rounded-lg font-bold inline-flex items-center hover:bg-gray-100 transition duration-300">
+                <i class="fas fa-phone ml-2"></i>
+                اتصل بنا الآن
+            </a>
+        </div>
+    </section>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="container mx-auto px-4 py-12">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- العمود الأيسر (المحتوى الرئيسي) -->
+            <div class="lg:w-2/3">
+              <!-- سكشن أنظمة مكافحة الحريق في شرق الرياض -->
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden mb-10 transition-transform duration-300 hover:-translate-y-1">
+    <div class="md:flex">
+        <div class="md:w-2/5">
+           
+           <div class="w-full h-64 md:h-full relative flex items-center justify-center">
+    <img src="../../assets/img/Artboard4.webp" alt="أنظمة الحريق" class="w-full h-full object-cover">
+</div>
+
+        </div>
+        <div class="md:w-3/5 p-6">
+            <span class="bg-primary text-white text-sm px-3 py-1 rounded-full">الأمان أولاً</span>
+            <h2 class="text-2xl font-bold mt-4 mb-3">أنظمة مكافحة الحريق في شرق الرياض - الحل الأمثل لحمايتك!</h2>
+            <p class="text-gray-600 mb-4">
+                نقدم حلولاً متكاملة للوقاية من الحرائق باستخدام أحدث أنظمة الإنذار والإطفاء المعتمدة من الدفاع المدني،
+                لنضمن لك أقصى درجات الحماية في المنازل، الشركات، والمجمعات التجارية.
+            </p>
+            <div class="flex justify-between items-center mt-6">
+                <div class="flex items-center">
+                    <div class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center">
+                        <i class="fas fa-user text-gray-600"></i>
+                    </div>
+                    <span class="mr-3 text-gray-700">فريق الحماية المتكامل</span>
+                </div>
+                <a href="../../services/east-riyadh-fire-systems.html" class="text-primary font-medium hover:text-primary-dark">
+                    اكتشف المزيد <i class="fas fa-arrow-left mr-1"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+                <!-- المقال الرئيسي -->
+                <article class="bg-white rounded-xl shadow-lg p-6 mb-10">
+                    <h2 class="text-3xl font-bold mb-6">معايير السلامة في المباني التجارية بالرياض</h2>
+                    
+                    <p class="text-gray-700 mb-6">تشهد العاصمة الرياض تطوراً عمرانياً كبيراً، مما يستلزم الالتزام بأعلى معايير السلامة في المباني التجارية. تقدم مؤسسات السلامة بالرياض حلولاً متكاملة لضمان بيئة آمنة.</p>
+                    
+                    <h3 class="text-2xl font-bold mt-8 mb-4">أنظمة السلامة الأساسية المطلوبة</h3>
+                    
+                    <ul class="list-disc pr-6 mb-6 text-gray-700 space-y-2">
+                        <li>أنظمة إنذار الحريق المتطورة</li>
+                        <li>أنظمة الإطفاء الآلي (رشاشات مياه وغاز)</li>
+                        <li>معدات الإطفاء اليدوية (طفايات الحريق)</li>
+                        <li>أنظمة إخلاء الطوارئ وإضاءة مسارات الهروب</li>
+                        <li>أنظمة كشف الدخان والغازات الخطرة</li>
+                    </ul>
+                    
+                    <!-- صندوق المعلومات -->
+                    <div class="info-box bg-blue-50 p-5 rounded-lg my-6">
+                        <h4 class="text-xl font-bold text-blue-800 mb-2"><i class="fas fa-info-circle ml-2"></i>معلومة هامة</h4>
+                        <p class="text-blue-700">يجب أن تكون جميع أنظمة السلامة معتمدة من الدفاع المدني السعودي وتتوافق مع اللوائح المحلية والدولية.</p>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mt-8 mb-4">إحصائيات السلامة في الرياض</h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8">
+                        <div class="bg-primary text-white p-6 rounded-xl text-center">
+                            <div class="text-4xl font-bold mb-2">98%</div>
+                            <p>نسبة الامتثال لمعايير السلامة</p>
+                        </div>
+                        <div class="bg-primary-dark text-white p-6 rounded-xl text-center">
+                            <div class="text-4xl font-bold mb-2">250+</div>
+                            <p>مؤسسة سلامة معتمدة</p>
+                        </div>
+                        <div class="bg-red-800 text-white p-6 rounded-xl text-center">
+                            <div class="text-4xl font-bold mb-2">40%</div>
+                            <p>انخفاض في حوادث الحراق</p>
+                        </div>
+                    </div>
+                    
+                    <!-- صندوق التحذير -->
+                    <div class="warning-box bg-yellow-50 p-5 rounded-lg my-6">
+                        <h4 class="text-xl font-bold text-yellow-800 mb-2"><i class="fas fa-exclamation-triangle ml-2"></i>تنبيه</h4>
+                        <p class="text-yellow-700">يجب صيانة أنظمة السلامة بشكل دوري وفقاً لتعليمات الدفاع المدني لضمان فعاليتها عند الحاجة.</p>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mt-8 mb-4">متطلبات الدفاع المدني للمباني التجارية</h3>
+                    
+                    <div class="overflow-x-auto my-6">
+                        <table class="min-w-full bg-white border border-gray-200 rounded-lg">
+                            <thead>
+                                <tr class="bg-gray-100">
+                                    <th class="py-3 px-4 text-right border-b">النظام</th>
+                                    <th class="py-3 px-4 text-right border-b">المتطلبات</th>
+                                    <th class="py-3 px-4 text-right border-b">التكرار</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="table-row">
+                                    <td class="py-3 px-4 border-b">طفايات الحريق</td>
+                                    <td class="py-3 px-4 border-b">واحدة لكل 200 م²</td>
+                                    <td class="py-3 px-4 border-b">فحص سنوي</td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td class="py-3 px-4 border-b">أنظمة الإنذار</td>
+                                    <td class="py-3 px-4 border-b">تغطية كاملة للمبنى</td>
+                                    <td class="py-3 px-4 border-b">فحص نصف سنوي</td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td class="py-3 px-4 border-b">أنظمة الإطفاء</td>
+                                    <td class="py-3 px-4 border-b">حسب مساحة ونوع المبنى</td>
+                                    <td class="py-3 px-4 border-b">فحص ربع سنوي</td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td class="py-3 px-4 border-b">إجراءات الإخلاء</td>
+                                    <td class="py-3 px-4 border-b">تدريب سنوي للعاملين</td>
+                                    <td class="py-3 px-4 border-b">تدريب سنوي</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- قسم الدراسات الحالة -->
+<section class="bg-white rounded-xl shadow-lg p-6 mb-10">
+    <h2 class="text-3xl font-bold mb-6">دراسات حالة من مشاريعنا</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-5 border rounded-lg hover:shadow-md transition">
+            <h3 class="text-xl font-bold mb-3">برج تجاري بالرياض</h3>
+            <p class="text-gray-600">تنفيذ نظام إنذار وإطفاء كامل في برج مكون من 25 طابق وفق أعلى معايير الدفاع المدني.</p>
+            <a href="#" class="text-primary font-medium hover:text-primary-dark block mt-4">اقرأ المزيد →</a>
+        </div>
+        <div class="p-5 border rounded-lg hover:shadow-md transition">
+            <h3 class="text-xl font-bold mb-3">مستشفى حديث</h3>
+            <p class="text-gray-600">تركيب شبكة إطفاء آلي وأنظمة كشف الدخان في جميع الأقسام بما يتماشى مع متطلبات السلامة.</p>
+            <a href="#" class="text-primary font-medium hover:text-primary-dark block mt-4">اقرأ المزيد →</a>
+        </div>
+        <div class="p-5 border rounded-lg hover:shadow-md transition">
+            <h3 class="text-xl font-bold mb-3">مركز تسوق</h3>
+            <p class="text-gray-600">تنفيذ خطة إخلاء شاملة وتوزيع معدات الإطفاء اليدوية وتدريب العاملين.</p>
+            <a href="#" class="text-primary font-medium hover:text-primary-dark block mt-4">اقرأ المزيد →</a>
+        </div>
+    </div>
+</section>
+
+<!-- قسم الأسئلة الشائعة -->
+<section class="bg-white rounded-xl shadow-lg p-6 mb-10">
+    <h2 class="text-3xl font-bold mb-6">الأسئلة الشائعة</h2>
+    <div class="space-y-4">
+        <div class="border rounded-lg p-4">
+            <h3 class="font-bold text-lg mb-2">ما هي متطلبات الدفاع المدني الأساسية للمباني التجارية؟</h3>
+            <p class="text-gray-600">تشمل أنظمة الإنذار، أنظمة الإطفاء، طفايات الحريق، وأنظمة الإخلاء.</p>
+        </div>
+        <div class="border rounded-lg p-4">
+            <h3 class="font-bold text-lg mb-2">كل كم فترة يجب فحص أنظمة السلامة؟</h3>
+            <p class="text-gray-600">يُنصح بالفحص الدوري كل 6 أشهر على الأقل، مع متابعة الصيانة المستمرة.</p>
+        </div>
+        <div class="border rounded-lg p-4">
+            <h3 class="font-bold text-lg mb-2">هل يمكن تركيب أنظمة الإطفاء في المباني القديمة؟</h3>
+            <p class="text-gray-600">نعم، يمكن التعديل والإضافة وفق دراسة هندسية معتمدة.</p>
+        </div>
+    </div>
+</section>
+
+<!-- قسم نصائح السلامة اليومية -->
+<section class="bg-white rounded-xl shadow-lg p-6 mb-10">
+    <h2 class="text-3xl font-bold mb-6">نصائح يومية للسلامة</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-blue-50 p-4 rounded-lg">
+            <h3 class="font-bold mb-2">تأكد من صلاحية الطفايات</h3>
+            <p class="text-gray-600">افحص مؤشر الضغط وتأكد من عدم وجود تلف أو صدأ.</p>
+        </div>
+        <div class="bg-blue-50 p-4 rounded-lg">
+            <h3 class="font-bold mb-2">احرص على مسارات الطوارئ</h3>
+            <p class="text-gray-600">لا تضع أي عوائق أمام أبواب الطوارئ أو ممرات الإخلاء.</p>
+        </div>
+        <div class="bg-blue-50 p-4 rounded-lg">
+            <h3 class="font-bold mb-2">اختبر أجهزة الإنذار</h3>
+            <p class="text-gray-600">قم بتجربة نظام الإنذار مرة واحدة على الأقل كل 3 أشهر.</p>
+        </div>
+        <div class="bg-blue-50 p-4 rounded-lg">
+            <h3 class="font-bold mb-2">درّب العاملين</h3>
+            <p class="text-gray-600">وفر تدريبات دورية على كيفية استخدام الطفايات وخطط الإخلاء.</p>
+        </div>
+    </div>
+</section>
+
+<!-- قسم قصص النجاح -->
+<section class="bg-white rounded-xl shadow-lg p-6 mb-10">
+    <h2 class="text-3xl font-bold mb-6">قصص نجاح من عملائنا</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-5 border rounded-lg hover:shadow-md transition">
+            <h3 class="text-xl font-bold mb-3">شركة صناعية كبرى</h3>
+            <p class="text-gray-600">تنفيذ نظام رش آلي حديث أدى إلى تقليل حوادث الحريق بنسبة 60% خلال عام واحد.</p>
+        </div>
+        <div class="p-5 border rounded-lg hover:shadow-md transition">
+            <h3 class="text-xl font-bold mb-3">مدرسة أهلية</h3>
+            <p class="text-gray-600">تطبيق خطة إخلاء مدروسة ساهمت في تعزيز السلامة لدى الطلاب والمعلمين.</p>
+        </div>
+        <div class="p-5 border rounded-lg hover:shadow-md transition">
+            <h3 class="text-xl font-bold mb-3">مستودع لوجستي</h3>
+            <p class="text-gray-600">تزويد المستودع بأنظمة إنذار مبكر خفّض من خسائر الحريق المحتملة بنسبة كبيرة.</p>
+        </div>
+    </div>
+</section>
+
+<!-- قسم المعلومات السريعة -->
+<section class="bg-white rounded-xl shadow-lg p-6 mb-10">
+    <h2 class="text-3xl font-bold mb-6">معلومات سريعة</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-green-50 p-4 rounded-lg">
+            <h3 class="font-bold mb-2">مدة صلاحية الطفايات</h3>
+            <p class="text-gray-600">تتراوح من 3 إلى 5 سنوات حسب النوع وظروف التخزين.</p>
+        </div>
+        <div class="bg-green-50 p-4 rounded-lg">
+            <h3 class="font-bold mb-2">زمن استجابة الإنذار</h3>
+            <p class="text-gray-600">عادة أقل من 10 ثوانٍ لاكتشاف الدخان وإطلاق التنبيه.</p>
+        </div>
+        <div class="bg-green-50 p-4 rounded-lg">
+            <h3 class="font-bold mb-2">عدد التدريبات السنوية</h3>
+            <p class="text-gray-600">ينصح بإجراء تدريب إخلاء مرتين سنوياً على الأقل.</p>
+        </div>
+        <div class="bg-green-50 p-4 rounded-lg">
+            <h3 class="font-bold mb-2">إضاءة الطوارئ</h3>
+            <p class="text-gray-600">يجب أن تستمر في العمل لمدة لا تقل عن 90 دقيقة بعد انقطاع الكهرباء.</p>
+        </div>
+    </div>
+</section>
+
+<!-- قسم التوصيات المهنية -->
+<section class="bg-white rounded-xl shadow-lg p-6 mb-10">
+    <h2 class="text-3xl font-bold mb-6">توصيات مهنية للسلامة</h2>
+    <div class="space-y-4">
+        <div class="border rounded-lg p-4">
+            <h3 class="font-bold text-lg mb-2">تصميم المخارج</h3>
+            <p class="text-gray-600">يجب أن تكون المخارج موزعة بشكل يتيح إخلاء جميع الأفراد خلال دقيقتين.</p>
+        </div>
+        <div class="border rounded-lg p-4">
+            <h3 class="font-bold text-lg mb-2">توزيع الطفايات</h3>
+            <p class="text-gray-600">يفضل وضع طفاية واحدة كل 200 متر مربع لضمان سرعة الوصول إليها.</p>
+        </div>
+        <div class="border rounded-lg p-4">
+            <h3 class="font-bold text-lg mb-2">صيانة دورية</h3>
+            <p class="text-gray-600">الصيانة نصف السنوية تساعد في تقليل احتمالية الأعطال وقت الطوارئ.</p>
+        </div>
+    </div>
+</section>
+
+
+                </article>
+            </div>
+            
+            <!-- الشريط الجانبي -->
+            <div class="lg:w-1/3 sticky top-6 self-start h-fit pt-[30px]">
+                <!-- عن الشركة -->
+                <div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+                    <h3 class="text-xl font-bold mb-4 border-b pb-2">عن الشركة</h3>
+                    <p class="text-gray-700 mb-4">نحن مؤسسة رائدة في مجال توفير حلول السلامة ومكافحة الحراق في الرياض، نقدم خدمات استشارية وتركيبية لأنظمة السلامة المعتمدة.</p>
+                    <a href="../../index.html" class="text-primary font-medium hover:text-primary-dark">المزيد عنا <i class="fas fa-arrow-left mr-1"></i></a>
+                </div>
+                
+                <!-- فئات المدونة -->
+                <div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+                    <h3 class="text-xl font-bold mb-4 border-b pb-2">فئات المدونة</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>أنظمة الإنذار</span> </a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>أنظمة الإطفاء</span> </a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>متطلبات الدفاع المدني</span></a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>تدريبات السلامة</span> </a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>أخبار وتحديثات</span> </a></li>
+                    </ul>
+                </div>
+                
+                <!-- خدماتنا -->
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h3 class="text-xl font-bold mb-4 border-b pb-2">خدماتنا</h3>
+                    <div class="space-y-6">
+                        <div class="transition-transform duration-300 hover:-translate-y-1">
+    <div class="h-40 rounded-lg mb-3 overflow-hidden relative flex items-center justify-center">
+    <img src="../../assets/img/content/fire(6).webp" alt="عروض الخدمات" class="w-full h-full object-cover">
+</div>
+
+    <h4 class="font-bold text-lg mb-2">عروض شركات النظافة والمكيفات وأنظمة الحريق والأمان</h4>
+    <p class="text-gray-600 text-sm mb-3">
+        اكتشف أفضل العروض الشاملة التي تجمع بين خدمات النظافة الدورية، صيانة المكيفات، 
+        وتركيب أنظمة الحريق والأمان لحماية منزلك أو منشأتك بأعلى جودة.
+    </p>
+    <a href="../../services/gifts/index.html" class="text-primary text-sm font-medium hover:text-primary-dark">
+        تعرف أكثر <i class="fas fa-arrow-left mr-1"></i>
+    </a>
+</div>
+
+                        
+                      <div class="transition-transform duration-300 hover:-translate-y-1">
+   <div class="h-40 rounded-lg mb-3 overflow-hidden relative flex items-center justify-center">
+    <img src="../../assets/img/Artboard7.webp" alt="نظرة الإبداع" class="w-full h-full object-cover">
+</div>
+
+    <h4 class="font-bold text-lg mb-2">شركة نظرة الإبداع لطفايات الحريق</h4>
+    <p class="text-gray-600 text-sm mb-3">
+        تقدم شركة نظرة الإبداع حلولاً متكاملة في مجال طفايات الحريق المعتمدة، 
+        وتشمل البيع، التركيب، والفحص الدوري لضمان أقصى درجات الأمان.
+    </p>
+    <a href="../../services/saftey_fire/index.html" class="text-primary text-sm font-medium hover:text-primary-dark">
+        تعرف أكثر <i class="fas fa-arrow-left mr-1"></i>
+    </a>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+     <!-- قسم CTA نهائي -->
+    <section class="py-16 px-4 bg-[#1a1a1a] text-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">هل تحتاج إلى استشارة في أنظمة السلامة من الحرائق؟</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">فريقنا من الخبراء المعتمدين جاهز لمساعدتك في تصميم وتنفيذ أنظمة
+                سلامة متكاملة تلبي جميع المعايير المحلية والدولية.</p>
+            <div class="flex flex-col md:flex-row justify-center  space-y-4 md:space-y-0 md:space-x-6">
+                <a href="tel:0597212027"
+                    class="bg-[#b10f2e] hover:bg-red-800 text-white ml-3 font-bold py-4  px-8 rounded-lg text-xl transition duration-300">احجز
+                    استشارتك المجانية الآن</a>
+                <a href="tel:tel:0597212027"
+                    class="bg-transparent border-2  border-white hover:bg-white hover:text-[#1a1a1a] text-white font-bold py-4 px-8 rounded-lg text-xl transition duration-300">اتصل
+                    بنا:  0597212027 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="bg-[#1a1a1a] text-white py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-fire-extinguisher text-white"></i>
+                        </div>
+                        <div class="mr-3">
+                            <h3 class="text-xl font-bold">نظرة الإبداع</h3>
+                            <p class="text-xs text-gray-400">أنظمة السلامة ومكافحة الحرائق</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">متخصصون في أنظمة السلامة ومكافحة الحرائق وفقاً لأعلى المعايير العالمية
+                        والمحلية.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">روابط سريعة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الرئيسية</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">من نحن</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المدونة</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الخدمات</a></li>
+                        
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المشاريع</a></li>
+                        <li><a href="tel:0597212027" class="text-gray-400 hover:text-white transition">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">فئات المدونة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#public" class="text-gray-400 hover:text-white transition">المنشآت العامة</a></li>
+                        <li><a href="#alarm" class="text-gray-400 hover:text-white transition">أنظمة الإنذار</a></li>
+                        <li><a href="#fire-system" class="text-gray-400 hover:text-white transition">أنظمة الإطفاء</a>
+                        </li>
+                        <li><a href="#saudi-code" class="text-gray-400 hover:text-white transition">كود البناء
+                                السعودي</a></li>
+                        <li><a href="#training" class="text-gray-400 hover:text-white transition">التدريب والتأهيل</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">تواصل معنا</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt ml-2"></i>
+                            الرياض، المملكة العربية السعودية
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone ml-2"></i>
+                            <a href="tel:0597212027" class="hover:text-white transition">0597212027</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope ml-2"></i>
+                            <a href="mailto:info@nazrat-ibda.com"
+                                class="hover:text-white transition">info@nazrat-ibda.com</a>
+                        </li>
+                    </ul>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition ml-3">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- حقوق النشر -->
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-400 text-sm">
+                <p>© 2025 جميع الحقوق محفوظة لشركة نظرة الإبداع</p>
+                <p class="mt-1">تصميم وتطوير بواسطة <a href="#" class="text-[#b10f2e] hover:underline">فريق الإبداع</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // القائمة المنسدلة للجوال
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

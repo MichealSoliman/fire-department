@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤسسات السلامة المعتمدة بالرياض | دليل شامل</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            dark: '#b10f2e',
+                            DEFAULT: '#8a0b24',
+                        }
+                    },
+                    fontFamily: {
+                        'tajawal': ['Tajawal', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #b10f2e 0%, #8a0b24 100%);
+        }
+        
+        .info-box {
+            border-right: 4px solid #3b82f6;
+        }
+        
+        .warning-box {
+            border-right: 4px solid #eab308;
+        }
+        
+        .table-row:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        
+        .company-card {
+            transition: all 0.3s ease;
+        }
+        
+        .company-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="font-tajawal bg-gray-50">
+     <!-- شريط التنقل -->
+<nav class="bg-white shadow-lg sticky top-0 z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex justify-between items-center py-4">
+      
+      <!-- الشعار -->
+      <div class="flex items-center">
+        <div class="w-12 h-12 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+          <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+        </div>
+        <div class="mr-3">
+          <h1 class="text-xl font-bold">نظرة الإبداع</h1>
+          <p class="text-xs text-gray-500">أنظمة السلامة ومكافحة الحرائق</p>
+        </div>
+      </div>
+
+      <!-- روابط القائمة للشاشات الكبيرة -->
+      <div class="hidden md:flex space-x-8">
+        <a href="#" class="text-gray-700 hover:text-[#b10f2e] transition px-4">الرئيسية</a>
+        <a href="../../index.html#about" class="text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+        <a href="../../index.html#features" class="text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+        <a href="../../index.html#fire-safety-projects" class="text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      </div>
+
+      <!-- زر تواصل معنا + أيقونة الهامبرجر -->
+      <div class="flex items-center">
+        <a href="tel:0597212027"
+          class="bg-[#b10f2e] hover:bg-red-800 text-white font-bold py-2 px-6 rounded-lg transition duration-300 hidden md:block">
+          تواصل معنا
+        </a>
+        <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+          <i class="fas fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- القائمة المنسدلة للشاشات الصغيرة -->
+    <div id="mobile-menu" class="hidden flex-col space-y-4 mt-4 pb-4 md:hidden">
+      <a href="#" class="block text-gray-700 hover:text-[#b10f2e] transition">الرئيسية</a>
+      <a href="../../index.html#about" class="block text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+      <a href="../../index.html#features" class="block text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+      <a href="../../index.html#fire-safety-projects" class="block text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      <a href="tel:0597212027" class="block text-gray-700 hover:text-[#b10f2e] transition">تواصل معنا</a>
+    </div>
+  </div>
+</nav>
+
+<!-- سكربت التحكم في القائمة -->
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuToggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+    <!-- قسم الهيرو -->
+    <section class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">دليل مؤسسات السلامة المعتمدة بالرياض</h1>
+            <p class="text-xl max-w-3xl mx-auto mb-10">اكتشف قائمة شاملة بمؤسسات السلامة ومكافحة الحرائق المعتمدة من الدفاع المدني في العاصمة الرياض</p>
+            <a href="tel:0597212027" class="bg-white text-primary px-8 py-3 rounded-lg font-bold inline-flex items-center hover:bg-gray-100 transition duration-300">
+                <i class="fas fa-search ml-2"></i>
+                ابحث عن مؤسسة
+            </a>
+        </div>
+    </section>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="container mx-auto px-4 py-12">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- العمود الأيسر (المحتوى الرئيسي) -->
+            <div class="lg:w-2/3">
+             <div
+  class="bg-white rounded-xl shadow-lg overflow-hidden mb-10 transition-transform duration-300 hover:-translate-y-1"
+>
+  <div class="md:flex">
+    <!-- صورة -->
+    <div class="md:w-2/5">
+      <img
+        src="../../assets/img/content/fire(10).webp"
+        alt="نظام NOVEC 1230"
+        class="w-full h-64 md:h-full object-cover"
+      />
+    </div>
+
+    <!-- النص -->
+    <div class="md:w-3/5 p-6">
+      <span class="bg-primary text-white text-sm px-3 py-1 rounded-full"
+        >أنظمة الإطفاء الحديثة</span
+      >
+
+      <h2 class="text-2xl font-bold mt-4 mb-3">ما هو نظام NOVEC 1230؟</h2>
+
+      <p class="text-gray-600 mb-4">
+        نظام NOVEC 1230 يُعتبر من أحدث أنظمة إطفاء الحرائق المعتمدة عالميًا،
+        حيث يتميز بفاعليته العالية في إخماد الحرائق دون الإضرار بالأجهزة
+        الإلكترونية أو التأثير على صحة الأفراد. كما أنه صديق للبيئة ولا يسبب
+        أي أضرار بطبقة الأوزون.
+      </p>
+
+      <div class="flex justify-between items-center mt-6">
+        <div class="flex items-center">
+          <div
+            class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center"
+          >
+            <i class="fas fa-fire-extinguisher text-gray-600"></i>
+          </div>
+          <span class="mr-3 text-gray-700">قسم السلامة</span>
+        </div>
+
+        <a
+          href="../../services/novec/index.html"
+          class="text-primary font-medium hover:text-primary-dark"
+          >اقرأ المزيد <i class="fas fa-arrow-left mr-1"></i
+        ></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+                <!-- المقال الرئيسي -->
+                <article class="bg-white rounded-xl shadow-lg p-6 mb-10">
+                    <h2 class="text-3xl font-bold mb-6">دليل شامل لمؤسسات السلامة المعتمدة بالرياض</h2>
+                    
+                    <p class="text-gray-700 mb-6">تضم العاصمة الرياض العشرات من مؤسسات السلامة المعتمدة التي تقدم خدمات متكاملة في مجال أنظمة الإنذار والإطفاء ومعدات السلامة. في هذا الدليل، نستعرض أبرز هذه المؤسسات وشروط اعتمادها.</p>
+                    
+                    <h3 class="text-2xl font-bold mt-8 mb-4">أبرز مؤسسات السلامة المعتمدة</h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-8">
+                        <!-- مؤسسة 1 -->
+                        <div class="company-card bg-white border border-gray-200 rounded-lg p-5">
+                            <div class="flex items-start mb-4">
+                                <div class="w-16 h-16 rounded-lg bg-gray-200 overflow-hidden ml-4 flex-shrink-0">
+                                    <img src="https://wataniaa.com/wp-content/uploads/2024/10/cropped-%D8%A7%D9%8A%D9%82%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9.jpg" alt="الشركة الوطنية للسلامة" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg">الشركة الوطنية للسلامة</h4>
+                                    <div class="flex text-yellow-400 text-sm mt-1">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 text-sm mb-4">متخصصون في توريد وتركيب أنظمة الإنذار والإطفاء الآلي للمباني التجارية والسكنية.</p>
+                            <div class="flex justify-between items-center">
+                                
+                                <a href="https://wataniaa.com/" class="text-primary text-sm font-medium hover:text-primary-dark">تفاصيل <i class="fas fa-arrow-left mr-1"></i></a>
+                            </div>
+                        </div>
+
+                      
+                    </div>
+                    
+                    <!-- صندوق المعلومات -->
+                    <div class="info-box bg-blue-50 p-5 rounded-lg my-6">
+                        <h4 class="text-xl font-bold text-blue-800 mb-2"><i class="fas fa-info-circle ml-2"></i>معلومة هامة</h4>
+                        <p class="text-blue-700">يجب أن تكون جميع مؤسسات السلامة معتمدة من الدفاع المدني السعودي وتتوافق مع اللوائح المحلية والدولية لممارسة نشاطها.</p>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mt-8 mb-4">إحصائيات مؤسسات السلامة بالرياض</h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8">
+                        <div class="bg-primary text-white p-6 rounded-xl text-center">
+                            <div class="text-4xl font-bold mb-2">128</div>
+                            <p>مؤسسة معتمدة</p>
+                        </div>
+                        <div class="bg-primary-dark text-white p-6 rounded-xl text-center">
+                            <div class="text-4xl font-bold mb-2">24</div>
+                            <p>في انتظار الاعتماد</p>
+                        </div>
+                        <div class="bg-red-800 text-white p-6 rounded-xl text-center">
+                            <div class="text-4xl font-bold mb-2">95%</div>
+                            <p>نسبة الرضا عن الخدمات</p>
+                        </div>
+                    </div>
+                    
+                    <!-- صندوق التحذير -->
+                    <div class="warning-box bg-yellow-50 p-5 rounded-lg my-6">
+                        <h4 class="text-xl font-bold text-yellow-800 mb-2"><i class="fas fa-exclamation-triangle ml-2"></i>تنبيه</h4>
+                        <p class="text-yellow-700">تأكد من أن مؤسسة السلامة التي تتعامل معها معتمدة من الدفاع المدني السعودي قبل التعاقد معها.</p>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mt-8 mb-4">شروط اعتماد مؤسسات السلامة</h3>
+                    
+                    <div class="overflow-x-auto my-6">
+                        <table class="min-w-full bg-white border border-gray-200 rounded-lg">
+                            <thead>
+                                <tr class="bg-gray-100">
+                                    <th class="py-3 px-4 text-right border-b">المتطلب</th>
+                                    <th class="py-3 px-4 text-right border-b">الشرح</th>
+                                    <th class="py-3 px-4 text-right border-b">الأهمية</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="table-row">
+                                    <td class="py-3 px-4 border-b">ترخيص الدفاع المدني</td>
+                                    <td class="py-3 px-4 border-b">شهادة اعتماد سارية المفعول</td>
+                                    <td class="py-3 px-4 border-b"><span class="bg-red-100 text-red-800 px-2 py-1 rounded-full text-xs">إلزامي</span></td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td class="py-3 px-4 border-b">كوادر فنية مؤهلة</td>
+                                    <td class="py-3 px-4 border-b">فنيون معتمدون في مجال السلامة</td>
+                                    <td class="py-3 px-4 border-b"><span class="bg-red-100 text-red-800 px-2 py-1 rounded-full text-xs">إلزامي</span></td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td class="py-3 px-4 border-b">معدات معتمدة</td>
+                                    <td class="py-3 px-4 border-b">أجهزة ومعدات مطابقة للمواصفات</td>
+                                    <td class="py-3 px-4 border-b"><span class="bg-red-100 text-red-800 px-2 py-1 rounded-full text-xs">إلزامي</span></td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td class="py-3 px-4 border-b">خدمة صيانة دورية</td>
+                                    <td class="py-3 px-4 border-b">توفير عقود صيانة دورية للأنظمة</td>
+                                    <td class="py-3 px-4 border-b"><span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs">مفضل</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+
+                    <section class="mb-10">
+  <h3 class="text-2xl font-bold mb-4">الخدمات المتخصصة التي تقدمها المؤسسات المعتمدة</h3>
+  <div class="space-y-6 text-gray-700">
+    <div>
+      <h4 class="font-semibold text-xl mb-2">تركيب وصيانة أنظمة الإنذار</h4>
+      <p>
+        من أول الخطوة تحليل المخاطر في المبنى، إلى اختيار أجهزة الإنذار المناسبة ككواشف الدخان أو الحرارة، وصولًا إلى الصيانة الدورية. هذه الخدمة تحمي المبنى من التهديدات في بدايتها.
+      </p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-xl mb-2">أنظمة الإطفاء التلقائي (غاز أو رش)</h4>
+      <p>
+        المؤسسات المعتمدة تنفذ أنظمة إطفاء متكاملة مثل رشّ المياه والتحكّم الآلي، أو أنظمة غاز صديق للبيئة مثل NOVEC 1230 أو CO₂. هذه الأنظمة تُشغَّل تلقائيًا عند حدوث الحريق، وتُعد مثالية للمباني الحساسة مثل مراكز البيانات والمختبرات.
+      </p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-xl mb-2">معدات السلامة والوقاية الشخصية</h4>
+      <p>
+        توفير طفايات يدوية، خوذ، بدلات مقاومة للحريق، وأجهزة إنقاذ. المؤسسات المعتمدة تضمن أن هذه المعدات مطابقة للمواصفات ومعتمدة رسميًا، وأنها تُجري فحوصات دورية لضمان الكفاءة.
+      </p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-xl mb-2">التدريب والتأهيل المستمر</h4>
+      <p>
+        تقدم دورات معتمدة للعاملين، تُعلّم كيفية التصرف في حالة الطوارئ، إخلاء المباني، استخدام طفايات الحريق، وإجراءات الإنقاذ. التدريب مهم لضمان أن الاستجابة تكون فورية وفعالة.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section class="mb-12">
+  <h3 class="text-2xl font-bold mb-6">خدمات تقدمها مؤسسات السلامة المعتمدة بالرياض</h3>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <!-- كارت 1 -->
+    <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
+      <h4 class="font-bold text-lg mb-3">أنظمة الإنذار المبكر</h4>
+      <p class="text-gray-600 text-sm">
+        توفير أحدث أنظمة إنذار الحريق المعتمدة، والتي تساعد على اكتشاف الحرائق في بدايتها وتقليل الخسائر المحتملة.
+      </p>
+    </div>
+
+    <!-- كارت 2 -->
+    <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
+      <h4 class="font-bold text-lg mb-3">أنظمة الإطفاء المتكاملة</h4>
+      <p class="text-gray-600 text-sm">
+        تركيب وتشغيل أنظمة إطفاء مختلفة مثل الرش الآلي، الغازي، وأنظمة NOVEC 1230 التي تتميز بالفعالية وسلامة البيئة.
+      </p>
+    </div>
+
+    <!-- كارت 3 -->
+    <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
+      <h4 class="font-bold text-lg mb-3">خدمات الصيانة الدورية</h4>
+      <p class="text-gray-600 text-sm">
+        تقدم المؤسسات المعتمدة خطط صيانة منتظمة للأنظمة لضمان جاهزيتها على مدار الساعة، وتفادي أي أعطال مفاجئة.
+      </p>
+    </div>
+
+    <!-- كارت 4 -->
+    <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
+      <h4 class="font-bold text-lg mb-3">التدريب والتأهيل</h4>
+      <p class="text-gray-600 text-sm">
+        تنظيم برامج تدريبية معتمدة لرفع كفاءة العاملين في المنشآت على التعامل مع أنظمة الإنذار والإطفاء بفعالية.
+      </p>
+    </div>
+
+    <!-- كارت 5 -->
+    <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
+      <h4 class="font-bold text-lg mb-3">استشارات السلامة</h4>
+      <p class="text-gray-600 text-sm">
+        تقديم دراسات واستشارات هندسية متخصصة لتصميم أنظمة السلامة وفق متطلبات الدفاع المدني والمعايير الدولية.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="mb-10">
+  <h3 class="text-2xl font-bold mb-4">التحديات التي تواجه المؤسسات المعتمدة في الرياض</h3>
+  <div class="space-y-6 text-gray-700">
+    <div>
+      <h4 class="font-semibold text-xl mb-2">الامتثال بالمعايير والتشريعات</h4>
+      <p>
+        المؤسسات تحتاج لمتابعة دائمة لتطبيق لوائح الدفاع المدني السعودية والمعايير الدولية مثل NFPA، ISO. عدم الالتزام قد يؤدي إلى إلغاء الاعتماد أو فرض غرامات.
+      </p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-xl mb-2">تكلفة الأجهزة الحديثة</h4>
+      <p>
+        بعض الأنظمة المتطورة (كـ NOVEC 1230) مكلفة نسبيًا، مما يجعل بعض العملاء يفضلون حلولًا أقل تكلفة ربما بأداء أقل. المؤسسات تواجه صعوبة في موازنة الجودة والسعر.
+      </p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-xl mb-2">نقص الكوادر الفنية الماهرة</h4>
+      <p>
+        تحتاج المؤسسات فنيين مؤهلين ومعتمدين. لكن المنافسة على الكوادر الجيدة كبيرة، والتدريب المستمر ضروري لضمان الجودة والسلامة.
+      </p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-xl mb-2">الوعي والتثقيف العام</h4>
+      <p>
+        كثير من أصحاب المباني أو المشروعات الصغيرة لا يعلمون أهمية التعامل مع مؤسسة معتمدة. هذا يتطلب جهود تسويقية وتوعوية من المؤسسات لكسب ثقة العملاء.
+      </p>
+    </div>
+  </div>
+
+
+</section>
+<section class="mb-10">
+  <h3 class="text-2xl font-bold mb-4">نصائح لاختيار مؤسسة السلامة المعتمدة</h3>
+  <div class="space-y-6 text-gray-700">
+    <div>
+      <h4 class="font-semibold text-xl mb-2">تحقق من الاعتماد الرسمي</h4>
+      <p>
+        تأكد من أن المؤسسة معتمدة من الدفاع المدني السعودي، واطلب نسخة من الشهادة السارية. الشركات المعتمدة تثبت جودة خدماتها وهذا ضمان لك.
+      </p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-xl mb-2">راجع المشاريع السابقة والسمعة</h4>
+      <p>
+        أطلب من المؤسسة عروضًا لمشاريع سابقة أو شهادات عملائها. الشركات التي لديها مشاريع ناجحة تعطيك ثقة أكبر في قدرتها على التنفيذ.
+      </p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-xl mb-2">اطلب ضمانات الصيانة والدعم</h4>
+      <p>
+        يجب أن توفر المؤسسة عقد صيانة دورية وخدمة طوارئ 24/7. لأن النظام لا يُعد نفّذته وانتهى الأمر؛ الصيانة المستمرة هي ما يضمن الفعالية على المدى الطويل.
+      </p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-xl mb-2">قارن بين الأسعار — لكن اجعل الجودة أولوية</h4>
+      <p>
+        لا تدع السعر الأرخص يكون العامل الوحيد في الاختيار. أحيانًا التكلفة المنخفضة ترافقها أجهزة ضعيفة أو خدمة ردئية. اختر مؤسسات تقدم توازن بين السعر والخدمة.
+      </p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-xl mb-2">اطلب استشارة ميدانية</h4>
+      <p>
+        قبل توقيع العقد، اطلب زيارة ميدانية من فريق المؤسسة لتقييم المبنى ومقترح النظام الأنسب. هذا سيوفر عليك خطأ في التصميم أو شراء نظام غير مناسب.
+      </p>
+    </div>
+  </div>
+</section>
+
+                </article>
+            </div>
+            
+            <!-- الشريط الجانبي -->
+            <div class="lg:w-1/3 sticky top-6 self-start h-fit pt-[30px]">
+                <!-- معايير الاعتماد -->
+                <div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+                    <h3 class="text-xl font-bold mb-4 border-b pb-2">معايير الاعتماد</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>الترخيص الرسمي</span> <span class="bg-gray-100 text-gray-600 text-xs px-2 py-1 rounded-full">إلزامي</span></a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>الكوادر الفنية</span> <span class="bg-gray-100 text-gray-600 text-xs px-2 py-1 rounded-full">إلزامي</span></a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>جودة المعدات</span> <span class="bg-gray-100 text-gray-600 text-xs px-2 py-1 rounded-full">إلزامي</span></a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>خدمات الصيانة</span> <span class="bg-gray-100 text-gray-600 text-xs px-2 py-1 rounded-full">اختياري</span></a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>التدريب والتأهيل</span> <span class="bg-gray-100 text-gray-600 text-xs px-2 py-1 rounded-full">اختياري</span></a></li>
+                    </ul>
+                </div>
+                
+                <!-- فئات المؤسسات -->
+                <div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+                    <h3 class="text-xl font-bold mb-4 border-b pb-2">فئات المؤسسات</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>أنظمة الإنذار</span> </a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>أنظمة الإطفاء</span> </a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>معدات الوقاية</span> </a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>الاستشارات</span> </li>
+                        <li><a href="#" class="text-gray-700 hover:text-primary flex justify-between"><span>التدريب</span> </a></li>
+                    </ul>
+                </div>
+                
+                <!-- خدماتنا -->
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h3 class="text-xl font-bold mb-4 border-b pb-2">التقديم للاعتماد</h3>
+                    <div class="space-y-6">
+                       <div class="transition-transform duration-300 hover:-translate-y-1">
+                        <div class="h-40 bg-gray-200 rounded-lg mb-3 overflow-hidden">
+                            <img src="../../assets/img/content/fire(6).webp" 
+                                alt="تقنية VESDA" class="w-full h-full object-cover">
+                        </div>
+                        <h4 class="font-bold text-lg mb-2">تقنية VESDA للكشف المبكر بالليزر</h4>
+                        <p class="text-gray-600 text-sm mb-3">
+                            تقنية VESDA تعتبر من أكثر أنظمة الكشف دقة، حيث تعتمد على الليزر لاكتشاف أدق جسيمات الدخان قبل تطور الحريق،
+                            مما يمنح وقتًا مبكرًا للتدخل واتخاذ الإجراءات الوقائية.
+                        </p>
+                            <a href="../../services/vesda/index.html" class="text-primary text-sm font-medium hover:text-primary-dark">تعرف أكثر <i class="fas fa-arrow-left mr-1"></i></a>
+                        </div>
+
+                        
+                       <div class="transition-transform duration-300 hover:-translate-y-1">
+                            <div class="h-40 bg-gray-200 rounded-lg mb-3 overflow-hidden">
+                                <img src="../../assets/img/content/fire(7).webp" 
+                                    alt="حماية الفنادق من الحرائق" class="w-full h-full object-cover">
+                            </div>
+                            <h4 class="font-bold text-lg mb-2">كيف تحمي فندقك من أخطار الحرائق: دليل شامل</h4>
+                            <p class="text-gray-600 text-sm mb-3">
+                                الفنادق من أكثر المنشآت عرضة لمخاطر الحرائق نظرًا لكثافة النزلاء وتعدد المرافق. 
+                                يوضح هذا الدليل أهم أنظمة الإنذار والإطفاء التي يجب تركيبها، وأهمية التدريب المستمر للعاملين 
+                                لضمان التدخل السريع والفعال عند الطوارئ.
+                            </p>
+                             <a href="../../services/hotel-protection/index.html" class="text-primary text-sm font-medium hover:text-primary-dark">تعرف أكثر <i class="fas fa-arrow-left mr-1"></i></a>
+                            </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+   <!-- قسم CTA نهائي -->
+    <section class="py-16 px-4 bg-[#1a1a1a] text-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">هل تحتاج إلى استشارة في أنظمة السلامة من الحرائق؟</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">فريقنا من الخبراء المعتمدين جاهز لمساعدتك في تصميم وتنفيذ أنظمة
+                سلامة متكاملة تلبي جميع المعايير المحلية والدولية.</p>
+            <div class="flex flex-col md:flex-row justify-center  space-y-4 md:space-y-0 md:space-x-6">
+                <a href="tel:0597212027"
+                    class="bg-[#b10f2e] hover:bg-red-800 text-white ml-3 font-bold py-4  px-8 rounded-lg text-xl transition duration-300">احجز
+                    استشارتك المجانية الآن</a>
+                <a href="tel:tel:0597212027"
+                    class="bg-transparent border-2  border-white hover:bg-white hover:text-[#1a1a1a] text-white font-bold py-4 px-8 rounded-lg text-xl transition duration-300">اتصل
+                    بنا:  0597212027 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="bg-[#1a1a1a] text-white py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-fire-extinguisher text-white"></i>
+                        </div>
+                        <div class="mr-3">
+                            <h3 class="text-xl font-bold">نظرة الإبداع</h3>
+                            <p class="text-xs text-gray-400">أنظمة السلامة ومكافحة الحرائق</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">متخصصون في أنظمة السلامة ومكافحة الحرائق وفقاً لأعلى المعايير العالمية
+                        والمحلية.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">روابط سريعة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الرئيسية</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">من نحن</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المدونة</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الخدمات</a></li>
+                        
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المشاريع</a></li>
+                        <li><a href="tel:0597212027" class="text-gray-400 hover:text-white transition">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">فئات المدونة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#public" class="text-gray-400 hover:text-white transition">المنشآت العامة</a></li>
+                        <li><a href="#alarm" class="text-gray-400 hover:text-white transition">أنظمة الإنذار</a></li>
+                        <li><a href="#fire-system" class="text-gray-400 hover:text-white transition">أنظمة الإطفاء</a>
+                        </li>
+                        <li><a href="#saudi-code" class="text-gray-400 hover:text-white transition">كود البناء
+                                السعودي</a></li>
+                        <li><a href="#training" class="text-gray-400 hover:text-white transition">التدريب والتأهيل</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">تواصل معنا</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt ml-2"></i>
+                            الرياض، المملكة العربية السعودية
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone ml-2"></i>
+                            <a href="tel:0597212027" class="hover:text-white transition">0597212027</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope ml-2"></i>
+                            <a href="mailto:info@nazrat-ibda.com"
+                                class="hover:text-white transition">info@nazrat-ibda.com</a>
+                        </li>
+                    </ul>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition ml-3">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- حقوق النشر -->
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-400 text-sm">
+                <p>© 2025 جميع الحقوق محفوظة لشركة نظرة الإبداع</p>
+                <p class="mt-1">تصميم وتطوير بواسطة <a href="#" class="text-[#b10f2e] hover:underline">فريق الإبداع</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // القائمة المنسدلة للجوال
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

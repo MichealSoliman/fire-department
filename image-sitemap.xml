@@ -53,6 +53,7 @@
 
     <!-- معارض الصور -->
     <url>
+        <loc>https://nazretelebdaa.com/</loc>
  
         <image:image>
             <image:loc>https://nazretelebdaa.com/assets/img/Artboard1.webp</image:loc>
@@ -87,9 +88,11 @@
             <image:title>خلفية التذييل</image:title>
         </image:image>
     </url>
+    
 
     <!-- معرض أعمال مكافحة الحرائق -->
     <url>
+        <loc>https://nazretelebdaa.com/</loc>
         <image:image>
             <image:loc>https://nazretelebdaa.com/assets/img/content/fire(1).webp</image:loc>
             <image:title>نظام مكافحة حريق 1</image:title>
@@ -148,33 +151,6 @@
         </image:image>
     </url>
 
-    <!-- آراء العملاء -->
-    <url>
-   
-        <image:image>
-            <image:loc>https://nazretelebdaa.com/assets/img/testimonials/testimonials-1.webp</image:loc>
-            <image:title>رأي العميل 1</image:title>
-        </image:image>
-        <image:image>
-            <image:loc>https://nazretelebdaa.com/assets/img/testimonials/testimonials-4.webp</image:loc>
-            <image:title>رأي العميل 4</image:title>
-        </image:image>
-        <image:image>
-            <image:loc>https://nazretelebdaa.com/assets/img/testimonials/testimonials-5.webp</image:loc>
-            <image:title>رأي العميل 5</image:title>
-        </image:image>
-        <image:image>
-            <image:loc>https://nazretelebdaa.com/assets/img/testimonials/download.jpeg</image:loc>
-            <image:title>صورة العميل 1</image:title>
-        </image:image>
-        <image:image>
-            <image:loc>https://nazretelebdaa.com/assets/img/testimonials/download (1).jpeg</image:loc>
-            <image:title>صورة العميل 2</image:title>
-        </image:image>
-        <image:image>
-            <image:loc>https://nazretelebdaa.com/assets/img/testimonials/download (2).jpeg</image:loc>
-            <image:title>صورة العميل 3</image:title>
-        </image:image>
-    </url>
+
 
 </urlset>

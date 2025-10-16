@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طرق استخدام طفاية الحريق البودرة - الدليل الشامل | نظرة الإبداع</title>
+    <meta name="description" content="دليل شامل لطرق استخدام طفاية الحريق البودرة بشكل صحيح وآمن. تعرف على أنواع الحرائق المناسبة للبودرة، تقنيات الإطفاء الفعالة، ونصائح السلامة الهامة.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        .section-title {
+            position: relative;
+            padding-right: 20px;
+        }
+        .section-title:before {
+            content: "";
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 8px;
+            height: 90%;
+            background-color: #065f46;
+            border-radius: 2px;
+        }
+        .article-list li {
+            position: relative;
+            padding-right: 25px;
+            margin-bottom: 10px;
+        }
+        .article-list li:before {
+            content: "\f058";
+            font-family: 'Font Awesome 5 Free';
+            font-weight: 900;
+            position: absolute;
+            right: 0;
+            color: #10b981;
+        }
+        .warning-list li {
+            position: relative;
+            padding-right: 25px;
+            margin-bottom: 10px;
+        }
+        .warning-list li:before {
+            content: "\f071";
+            font-family: 'Font Awesome 5 Free';
+            font-weight: 900;
+            position: absolute;
+            right: 0;
+            color: #dc2626;
+        }
+        .step-list li {
+            position: relative;
+            padding-right: 25px;
+            margin-bottom: 10px;
+        }
+        .step-list li:before {
+            content: "\f192";
+            font-family: 'Font Awesome 5 Free';
+            font-weight: 900;
+            position: absolute;
+            right: 0;
+            color: #3b82f6;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+<nav class="bg-white shadow-md py-4 px-4 sm:px-6 lg:px-8 sticky top-0 z-50">
+    <div class="container mx-auto">
+        <div class="flex justify-between items-center">
+            <!-- Logo and Site Name -->
+            <a href="/index.html" class="flex items-center" aria-label="Go to Home" title="Go to Home" >
+                <img src="../assets/img/icon.webp" alt="logo" class="h-10 w-10 ml-2">
+                <span class="text-xl font-bold text-gray-800">شركة نظرة الإبداع لأنظمة السلامة</span>
+            </a>
+            
+            <!-- Navigation Links -->
+            <div class="hidden md:flex space-x-8 space-x-reverse">
+                <a href="https://nazretelebdaa.com/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Home" title="Go to Home">الرئيسية</a>
+                <a href="https://nazretelebdaa.com/index.html#about" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to About" title="Go to About">من نحن</a>
+                <a href="https://nazretelebdaa.com/services/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Services" title="Go to Services">خدماتنا</a>
+                <a href="https://nazretelebdaa.com/consultation/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Consultation" title="Go to Consultation">ارشادات</a>
+                <!-- Blog Dropdown (Desktop) -->
+                <div class="relative" x-data="{ open: false }" @keydown.escape="open = false">
+                    <button @click="open = !open" class="flex items-center text-gray-700 hover:text-red-600 font-medium focus:outline-none" :class="{ 'text-red-600': open }" aria-label="Open Blog Menu" title="Open Blog Menu" :aria-expanded="open">
+                        <span>المدونة</span>
+                        <svg class="w-4 h-4 mr-1 transition-transform duration-200" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div x-show="open" 
+                         x-transition:enter="transition ease-out duration-100" 
+                         x-transition:enter-start="opacity-0 scale-95" 
+                         x-transition:enter-end="opacity-100 scale-100" 
+                         x-transition:leave="transition ease-in duration-75" 
+                         x-transition:leave-start="opacity-100 scale-100" 
+                         x-transition:leave-end="opacity-0 scale-95"
+                         class="absolute right-0 mt-2 w-72 origin-top-right bg-white rounded-md shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none z-50 max-h-96 overflow-y-auto"
+                         @click.away="open = false"
+                         x-ref="dropdown">
+                        <div class="py-1 text-right" role="menu" aria-orientation="vertical" aria-labelledby="blog-menu-button">
+                            <a href="https://nazretelebdaa.com/blog/index.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Blog Main Page" aria-label="Go to Blog Main Page">صفحة المدونة الرئيسية</a>
+                            <a href="https://nazretelebdaa.com/blog/civil_defense_requirements_article.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Civil Defense Requirements Article" aria-label="Go to Civil Defense Requirements Article">متطلبات الدفاع المدني</a>
+                            <a href="https://nazretelebdaa.com/blog/smart_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Smart System" aria-label="Go to Smart System">أنظمة الذكية</a>
+                            <a href="https://nazretelebdaa.com/blog/how_to_chose_fire_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to How To Choose Fire System" aria-label="Go to How To Choose Fire System">كيفية اختيار نظام مكافحة الحريق</a>
+                            
+                            <a href="https://nazretelebdaa.com/blog/enhanced_fire_safety_page.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Enhanced Fire Safety Page" aria-label="Go to Enhanced Fire Safety Page">تعزيز السلامة من الحرائق</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_blog/article_1.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Article 1" aria-label="Go to Article 1">مقالة المدونة 1</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_blog/article_2.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Article 2" aria-label="Go to Article 2">مقالة المدونة 2</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_code.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Fire Code" aria-label="Go to Fire Code">كود الحريق السعودي</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_extinguishing_systems_article.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Fire Extinguishing Systems Article" aria-label="Go to Fire Extinguishing Systems Article">أنظمة إطفاء الحريق</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_updates.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Fire Updates" aria-label="Go to Fire Updates">آخر تحديثات السلامة</a>
+                            <a href="https://nazretelebdaa.com/blog/how-to-supervise-fire-protection-systems.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to How To Supervise Fire Protection Systems" aria-label="Go to How To Supervise Fire Protection Systems">الإشراف على أنظمة الحماية</a>
+                            <a href="https://nazretelebdaa.com/blog/what-is-a-fire-safety-plan.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to What Is A Fire Safety Plan" aria-label="Go to What Is A Fire Safety Plan">ما هي خطة السلامة من الحرائق؟</a>
+                            <a href="https://nazretelebdaa.com/blog/analtics_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Statistics for Fire Fighting Systems" aria-label="Go to Statistics for Fire Fighting Systems">إحصائيات أنظمة مكافحة الحريق</a>
+                            <a href="https://nazretelebdaa.com/blog/updated_fire_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Advanced Early Warning Systems" aria-label="Go to Advanced Early Warning Systems">تقنيات الإنذار المبكر</a>
+                            <a href="https://nazretelebdaa.com/blog/gholf_saftey_report.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">تقرير السلامة في الخليج</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://nazretelebdaa.com/companies/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Companies" title="Go to Companies">الشركات</a>
+                <a href="https://nazretelebdaa.com/services/gifts/" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Gifts" title="Go to Gifts">الهدايا</a>
+                <a href="https://nazretelebdaa.com/services/articles" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Articles" title="Go to Articles">خدمات عامة</a>
+            </div>
+            
+            <!-- Contact Button -->
+            <a href="https://api.whatsapp.com/send/?phone=966597212027&text&type=phone_number&app_absent=0" class="hidden md:block bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded-lg transition" aria-label="Go to Contact" title="Go to Contact">
+                <i class="fas fa-phone-alt ml-1"></i>اتصل بنا
+            </a>
+            
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-700 hover:text-red-600 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 bg-gray-50 rounded-lg p-4">
+            <div class="flex flex-col space-y-3">
+                <a href="https://nazretelebdaa.com/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Home" title="Go to Home">الرئيسية</a>
+                <a href="https://nazretelebdaa.com/index.html#about" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to About" title="Go to About">من نحن</a>
+                <a href="https://nazretelebdaa.com/services/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Services" title="Go to Services">خدماتنا</a>
+                <a href="https://nazretelebdaa.com/consultation/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Consultation" title="Go to Consultation">ارشادات</a>
+                <!-- Mobile Blog Dropdown -->
+                <div class="w-full" x-data="{ open: false }" @keydown.escape="open = false">
+                    <button @click="open = !open" class="w-full text-gray-700 hover:text-red-600 font-medium flex justify-between items-center py-2" aria-label="Open Blog Menu" title="Open Blog Menu" :aria-expanded="open">
+                        <span>المدونة</span>
+                        <svg class="ml-1 h-5 w-5 transform transition-transform duration-200" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div x-show="open" 
+                         x-transition:enter="transition ease-out duration-100" 
+                         x-transition:enter-start="opacity-0 scale-95" 
+                         x-transition:enter-end="opacity-100 scale-100" 
+                         x-transition:leave="transition ease-in duration-75" 
+                         x-transition:leave-start="opacity-100 scale-100" 
+                         x-transition:leave-end="opacity-0 scale-95"
+                         class="mt-1 space-y-1 pl-4 text-right"
+                         @click.away="open = false"
+                         x-ref="dropdown">
+                        <a href="https://nazretelebdaa.com/blog/index.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Blog Main Page">صفحة المدونة الرئيسية</a>
+                        <a href="https://nazretelebdaa.com/blog/civil_defense_requirements_article.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Civil Defense Requirements Article">متطلبات الدفاع المدني</a>
+                        <a href="https://nazretelebdaa.com/blog/enhanced_fire_safety_page.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Enhanced Fire Safety Page" aria-label="Go to Enhanced Fire Safety Page">تعزيز السلامة من الحرائق</a>
+                        <a href="https://nazretelebdaa.com/blog/fire_blog/article_1.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Article 1" aria-label="Go to Article 1">مقالة المدونة 1</a>
+                        <a href="https://nazretelebdaa.com/blog/fire_blog/article_2.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Article 2" aria-label="Go to Article 2">مقالة المدونة 2</a>
+                        <!-- <a href="/blog/fire_code.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Fire Code" aria-label="Go to Fire Code">كود الحريق السعودي</a> -->
+                        
+                        <a href="https://nazretelebdaa.com/blog/smart_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Smart System" aria-label="Go to Smart System">أنظمة الذكية</a>
+                        <a href="https://nazretelebdaa.com/blog/how_to_chose_fire_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to How To Choose Fire System" aria-label="Go to How To Choose Fire System">كيفية اختيار نظام مكافحة الحريق</a>
+                        <a href="https://nazretelebdaa.com/blog/fire_extinguishing_systems_article.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Fire Extinguishing Systems Article" aria-label="Go to Fire Extinguishing Systems Article">أنظمة إطفاء الحريق</a>
+                        <a href="https://nazretelebdaa.com/blog/fire_updates.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Fire Updates" aria-label="Go to Fire Updates">آخر تحديثات السلامة</a>
+                        <a href="https://nazretelebdaa.com/blog/how-to-supervise-fire-protection-systems.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to How To Supervise Fire Protection Systems" aria-label="Go to How To Supervise Fire Protection Systems">الإشراف على أنظمة الحماية</a>
+                        <a href="https://nazretelebdaa.com/blog/what-is-a-fire-safety-plan.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to What Is A Fire Safety Plan" aria-label="Go to What Is A Fire Safety Plan">ما هي خطة السلامة من الحرائق؟</a>
+                        <a href="https://nazretelebdaa.com/blog/analtics_system.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Statistics for Fire Fighting Systems" aria-label="Go to Statistics for Fire Fighting Systems">إحصائيات أنظمة مكافحة الحريق</a>
+                        <a href="https://nazretelebdaa.com/blog/updated_fire_system.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Advanced Early Warning Systems" aria-label="Go to Advanced Early Warning Systems">تقنيات الإنذار المبكر</a>
+                        <a href="https://nazretelebdaa.com/blog/gholf_saftey_report.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">تقرير السلامة في الخليج</a>
+                    </div>
+                </div>
+                <a href="https://nazretelebdaa.com/companies/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Companies" title="Go to Companies" >الشركات</a>
+                <a href="https://nazretelebdaa.com/services/gifts/" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Gifts" title="Go to Gifts">الهدايا</a>
+                <a href="https://nazretelebdaa.com/services/articles" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Articles" title="Go to Articles">خدمات عامة</a>
+                <a href="https://api.whatsapp.com/send/?phone=966597212027&text&type=phone_number&app_absent=0" class="bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded-lg transition text-center" aria-label="Go to Contact" title="Go to Contact">
+                 <i class="fas fa-phone-alt ml-1"></i>اتصل بنا
+                </a>
+            </div>
+        </div>
+    </div>
+<!-- Alpine.js -->
+<script src="https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.8.2/dist/alpine.min.js" defer></script>
+
+<script src="../js/navbar.js"></script>
+</nav>
+
+    <!-- الرأس -->
+    <header class="bg-red-800 text-white py-12 shadow-lg">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-5xl font-bold text-center mb-4">طرق استخدام طفاية الحريق البودرة - الدليل الشامل</h1>
+            <h2 class="text-2xl md:text-3xl text-center text-emerald-200">إرشادات عملية للاستخدام الآمن والفعال</h2>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="container mx-auto px-4 py-10">
+        <!-- المقدمة -->
+        <section class="mb-16 bg-white rounded-lg shadow-md p-6 md:p-8">
+            <div class="mb-10">
+                <h2 class="text-3xl font-bold text-emerald-800 mb-6">مقدمة عن طفايات الحريق البودرة</h2>
+                
+                <p class="text-lg mb-4 leading-relaxed">تعتبر طفايات الحريق البودرة من أكثر أنواع الطفايات شيوعاً وفعالية في مكافحة مختلف أنواع الحرائق. تتميز بقدرتها على إخماد الحرائق بسرعة وفعالية، مما يجعلها خياراً مثالياً للعديد من المنشآت والمباني.</p>
+                
+                <p class="text-lg mb-4 leading-relaxed">تحتوي طفايات البودرة على مسحوق كيميائي جاف يعمل على عزل الأكسجين عن المواد المشتعلة، مما يؤدي إلى إخماد الحريق. تتنوع أنواع البودرة حسب التركيب الكيميائي، ولكل نوع خصائصه واستخداماته المحددة.</p>
+                
+                <div class="bg-emerald-50 p-6 rounded-lg border-r-4 border-emerald-600 mt-8">
+                    <h3 class="text-xl font-bold text-emerald-800 mb-3">مميزات طفايات البودرة</h3>
+                    <ul class="article-list space-y-2 text-lg">
+                        <li>فعالة في إخماد多种 أنواع الحرائق (A, B, C)</li>
+                        <li>سريعة المفعول في السيطرة على الحريق</li>
+                        <li>غير موصلة للكهرباء، مما يجعلها آمنة للاستخدام على المعدات الكهربائية</li>
+                        <li>غير سامة ولكن يجب تجنب استنشاق البودرة</li>
+                        <li>تخزن لفترات طويلة دون فقدان الفعالية</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16 bg-white rounded-lg shadow-md p-6 md:p-8">
+  <h2 class="text-3xl font-bold text-emerald-800 mb-8 section-title">
+    شركة أمن وسلامة بالرياض
+  </h2>
+
+  <div class="grid md:grid-cols-2 gap-8">
+    <div class="bg-gray-50 p-6 rounded-lg">
+      <h3 class="text-xl font-bold text-emerald-700 mb-4">
+        <i class="fas fa-shield-alt ml-2"></i> من نحن
+      </h3>
+      <p class="text-lg leading-relaxed mb-3">
+        نحن شركة متخصصة في أنظمة الأمن والسلامة بالرياض، نقدم حلولاً متكاملة
+        لحماية المنشآت والممتلكات وفقاً لأحدث المعايير السعودية والدولية.
+      </p>
+      <ul class="article-list text-lg">
+        <li>توريد وتركيب أنظمة إنذار الحريق والإطفاء التلقائي</li>
+        <li>صيانة وتجهيز طفايات الحريق</li>
+        <li>أنظمة المراقبة بالكاميرات (CCTV)</li>
+        <li>خدمات الأمن الصناعي والسلامة المهنية</li>
+      </ul>
+      <div class="mt-4 bg-blue-50 p-4 rounded-lg">
+        <p class="text-blue-800 font-bold">
+          <i class="fas fa-info-circle ml-1"></i>
+          نحرص على تقديم حلول أمنية متكاملة تلائم كل أنواع المنشآت التجارية
+          والصناعية والسكنية.
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-gray-50 p-6 rounded-lg">
+      <h3 class="text-xl font-bold text-emerald-700 mb-4">
+        <i class="fas fa-tools ml-2"></i> خدماتنا
+      </h3>
+      <p class="text-lg mb-2 leading-relaxed">
+        نقدم مجموعة شاملة من الخدمات الأمنية والسلامة بإشراف فنيين معتمدين من
+        الدفاع المدني:
+      </p>
+      <ul class="article-list mt-2 text-lg">
+        <li>تركيب أنظمة مكافحة الحريق والإنذار المبكر</li>
+        <li>صيانة دورية للمعدات والأنظمة الأمنية</li>
+        <li>تجهيز المباني بأنظمة الأمن والسلامة وفق الاشتراطات الرسمية</li>
+        <li>استشارات فنية وتدريب للعاملين على إجراءات الطوارئ</li>
+      </ul>
+      <div class="mt-4 bg-amber-50 p-4 rounded-lg">
+        <p class="text-amber-800 font-bold">
+          <i class="fas fa-exclamation-triangle ml-1"></i>
+          نلتزم بأعلى معايير الجودة والسلامة في كل مراحل التنفيذ والتركيب.
+        </p>
+      </div>
+    </div>
+
+    <div class="bg-gray-50 p-6 rounded-lg md:col-span-2">
+      <h3 class="text-xl font-bold text-emerald-700 mb-4">
+        <i class="fas fa-user-shield ml-2"></i> لماذا تختارنا؟
+      </h3>
+      <p class="text-lg mb-4 leading-relaxed">
+        بفضل خبرتنا الطويلة وفريقنا المتخصص، أصبحت شركتنا من أبرز الشركات
+        الرائدة في مجال الأمن والسلامة بمدينة الرياض.
+      </p>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div>
+          <h4 class="text-lg font-bold text-emerald-600 mb-2">
+            مميزاتنا:
+          </h4>
+          <ul class="article-list text-lg">
+            <li>كوادر معتمدة من الدفاع المدني</li>
+            <li>منتجات وأنظمة معتمدة دولياً</li>
+            <li>خدمة عملاء على مدار الساعة</li>
+            <li>خطة صيانة وضمان شامل</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold text-emerald-600 mb-2">
+            قطاعات نعمل بها:
+          </h4>
+          <ul class="article-list text-lg">
+            <li>المنشآت الحكومية والخاصة</li>
+            <li>المدارس والمستشفيات والمصانع</li>
+            <li>الفلل والمجمعات السكنية</li>
+            <li>المنشآت التجارية والمولات</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="bg-green-50 p-4 rounded-lg mt-6 border-r-4 border-green-500">
+        <h4 class="text-lg font-bold text-green-600 mb-2">
+          <i class="fas fa-check-circle ml-1"></i> التزامنا:
+        </h4>
+        <ul class="warning-list text-lg">
+          <li>العمل وفق اشتراطات الدفاع المدني السعودي</li>
+          <li>تقديم تقارير فحص وصيانة معتمدة</li>
+          <li>توفير حلول مخصصة تناسب احتياجات كل عميل</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+        <!-- القسم 1: أنواع طفايات البودرة -->
+        <section class="mb-16 bg-white rounded-lg shadow-md p-6 md:p-8">
+            <h2 class="text-3xl font-bold text-emerald-800 mb-8 section-title">1. أنواع طفايات البودرة واستخداماتها</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-fire-extinguisher ml-2"></i> البودرة متعددة الأغراض (ABC)</h3>
+                    <p class="text-lg mb-2 leading-relaxed">هي الأكثر شيوعاً وتستخدم لمكافحة ثلاثة أنواع رئيسية من الحرائق:</p>
+                    <ul class="article-list mt-2 text-lg">
+                        <li><strong>حرائق الفئة A:</strong> المواد الصلبة مثل الخشب، الورق، القماش</li>
+                        <li><strong>حرائق الفئة B:</strong> السوائل القابلة للاشتعال مثل البنزين، الزيوت</li>
+                        <li><strong>حرائق الفئة C:</strong> المعدات الكهربائية المشتعلة</li>
+                    </ul>
+                    <div class="mt-4 bg-blue-50 p-4 rounded-lg">
+                        <p class="text-blue-800 font-bold"><i class="fas fa-info-circle ml-1"></i> ملاحظة: تترك البودرة متعددة الأغراض بقايا قد تكون صعبة التنظيف وتسبب تلفاً للمعدات الإلكترونية الحساسة.</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-bolt ml-2"></i> البودرة العادية (BC)</h3>
+                    <p class="text-lg mb-2 leading-relaxed">تستخدم بشكل أساسي لمكافحة حرائق السوائل والمعدات الكهربائية:</p>
+                    <ul class="article-list mt-2 text-lg">
+                        <li><strong>حرائق الفئة B:</strong> السوائل والغازات القابلة للاشتعال</li>
+                        <li><strong>حرائق الفئة C:</strong> المعدات والأجهزة الكهربائية</li>
+                        <li>غير مناسبة لحرائق المواد الصلبة (الفئة A)</li>
+                    </ul>
+                    <div class="mt-4 bg-amber-50 p-4 rounded-lg">
+                        <p class="text-amber-800 font-bold"><i class="fas fa-exclamation-triangle ml-1"></i> تحذير: لا تستخدم البودرة العادية لحرائق المواد الصلبة حيث لا تكون فعالة وقد تسمح باستمرار الاشتعال.</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg md:col-span-2">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-industry ml-2"></i> البودرة الخاصة (D)</h3>
+                    <p class="text-lg mb-4 leading-relaxed">مصممة خصيصاً لمكافحة حرائق المعادن القابلة للاشتعال:</p>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="text-lg font-bold text-emerald-600 mb-2">أنواع المعادن التي تطفئها:</h4>
+                            <ul class="article-list text-lg">
+                                <li>المغنيسيوم</li>
+                                <li>الصوديوم</li>
+                                <li>البوتاسيوم</li>
+                                <li>التيتانيوم</li>
+                                <li>الزركونيوم</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-emerald-600 mb-2">مجالات الاستخدام:</h4>
+                            <ul class="article-list text-lg">
+                                <li>المختبرات الكيميائية</li>
+                                <li>مصانع المعادن</li>
+                                <li>منشآت البحث والتطوير</li>
+                                <li>العمليات الصناعية المتخصصة</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-red-50 p-4 rounded-lg mt-6 border-r-4 border-red-500">
+                        <h4 class="text-lg font-bold text-red-600 mb-2"><i class="fas fa-exclamation-triangle ml-1"></i> تحذيرات هامة:</h4>
+                        <ul class="warning-list text-lg">
+                            <li>لا تستخدم ماء أو طفايات عادية على حرائق المعادن</li>
+                            <li>تتطلب حرائق المعادن تقنيات إطفاء خاصة</li>
+                            <li>استشر المتخصصين للتعامل مع حرائق المعادن</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- القسم 2: خطوات استخدام طفاية البودرة -->
+        <section class="mb-16 bg-white rounded-lg shadow-md p-6 md:p-8">
+            <h2 class="text-3xl font-bold text-emerald-800 mb-8 section-title">2. خطوات استخدام طفاية البودرة بشكل صحيح</h2>
+            
+            <div class="mb-8">
+                <p class="text-lg mb-6 leading-relaxed">يجب اتباع الخطوات الصحيحة لاستخدام طفاية البودرة لضمان فعالية الإطفاء وسلامة المستخدم. تذكر دائماً اختصار (P.A.S.S) لتسهيل تذكر الخطوات الأساسية.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-10">
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-sync-alt ml-2"></i> الخطوات الأساسية (P.A.S.S)</h3>
+                    <ul class="step-list text-lg">
+                        <li><strong>P - Pull (اسحب):</strong> اسحب مسمار الأمان أو الدبوس الموجود في مقبض التشغيل</li>
+                        <li><strong>A - Aim (وجه):</strong> وجه فوهة الطفاية نحو قاعدة النار، وليس towards اللهب</li>
+                        <li><strong>S - Squeeze (اضغط):</strong> اضغط على المقبض لتفريغ مادة الإطفاء</li>
+                        <li><strong>S - Sweep (امسح):</strong> امسح الفوهة يميناً ويساراً عند قاعدة النار</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-user-shield ml-2"></i> الاستعداد والموقف الآمن</h3>
+                    <ul class="article-list text-lg">
+                        <li>قف على مسافة 2-3 متر من الحريق</li>
+                        <li>تأكد من وجود مخرج خلفك للتراجع إذا لزم الأمر</li>
+                        <li>احمل الطفاية بشكل عمودي مع توجيه الفوهة نحو الأسفل</li>
+                        <li>استخدم كلتا اليدين للسيطرة على الطفاية</li>
+                        <li>تأكد من أن الريح خلفك وليس في وجهك</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-fire ml-2"></i> تقنيات الإطفاء الفعال</h3>
+                    <ul class="article-list text-lg">
+                        <li>ابدأ الإطفاء من أقرب نقطة إليك وتقدم نحو أبعد نقطة</li>
+                        <li>ركز على قاعدة النار حيث يحدث الاشتعال</li>
+                        <li>استخدم حركة مسح جانبية لتغطية كامل منطقة الحريق</li>
+                        <li>لا توقف الإطفاء فجأة، استمر حتى التأكد من انطفاء الحريق تماماً</li>
+                        <li>راقب المنطقة بعد الإطفاء للتأكد من عدم عودة الاشتعال</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-exclamation-circle ml-2"></i> ما بعد الإطفاء</h3>
+                    <ul class="article-list text-lg">
+                        <li>لا تلمس المواد المحترقة مباشرة بعد الإطفاء فقد تكون ساخنة</li>
+                        <li>أبلغ المسؤولين عن الحريق حتى لو تم إخماده</li>
+                        <li>استبدل الطفاية المستخدمة فوراً</li>
+                        <li>قم بتنظيف بقايا البودرة لمنع تلف المعدات</li>
+                        <li>قم بتوثيق الحادث والإجراءات المتخذة</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-blue-50 p-6 rounded-lg border-r-4 border-blue-500">
+                <h3 class="text-xl font-bold text-blue-800 mb-4"><i class="fas fa-lightbulb ml-2"></i> نصائح عملية للاستخدام الفعال</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <ul class="article-list text-lg">
+                        <li>تدرب على استخدام الطفاية قبل الحاجة الفعلية لها</li>
+                        <li>تعرف على موقع أقرب طفاية في مكان عملك أو منزلك</li>
+                        <li>افحص الطفاية بانتظام للتأكد من صلاحيتها</li>
+                        <li>لا تستخدم طفاية البودرة في أماكن مغلقة وصغيرة</li>
+                    </ul>
+                    <ul class="article-list text-lg">
+                        <li>استخدم القناع الواقي إذا أمكن لتجنب استنشاق البودرة</li>
+                        <li>لا تحاول إطفاء حريق كبير بمفردك</li>
+                        <li>أبلغ الدفاع المدني فوراً في حالة الحريق</li>
+                        <li>اطلب المساعدة إذا شعرت أن الحريق خارج عن السيطرة</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- القسم 3: إجراءات السلامة والتحذيرات -->
+        <section class="mb-16 bg-white rounded-lg shadow-md p-6 md:p-8">
+            <h2 class="text-3xl font-bold text-emerald-800 mb-8 section-title">3. إجراءات السلامة والتحذيرات الهامة</h2>
+            
+            <p class="text-lg mb-6 leading-relaxed">يجب الالتزام بإجراءات السلامة عند استخدام طفايات البودرة لتجنب المخاطر المحتملة والحفاظ على سلامتك وسلامة الآخرين.</p>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-10">
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-lungs ml-2"></i> مخاطر الاستنشاق</h3>
+                    <p class="text-lg mb-4">يمكن أن تسبب بودرة الإطفاء تهيجاً في الجهاز التنفسي، خاصة في الأماكن المغلقة:</p>
+                    <ul class="article-list text-lg">
+                        <li>تجنب استنشاق البودرة مباشرة</li>
+                        <li>استخدم كمامة واقية إذا أمكن</li>
+                        <li>تهوية المكان جيداً بعد الاستخدام</li>
+                        <li>اغسل وجهك ويديك جيداً بعد الاستخدام</li>
+                        <li>اطلب العناية الطبية إذا شعرت بصعوبة في التنفس</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-eye ml-2"></i> حماية العينين والجلد</h3>
+                    <p class="text-lg mb-4">قد تسبب البودرة تهيجاً للعيون والجلد:</p>
+                    <ul class="article-list text-lg">
+                        <li>ارتداء نظارات واقية للعيون</li>
+                        <li>استخدام القفازات عند التعامل مع الطفاية</li>
+                        <li>ارتداء ملابس تغطي الذراعين والساقين</li>
+                        <li>اغسل المنطقة المصابة فوراً بالماء الجاري</li>
+                        <li>استشر الطبيب إذا استمر التهيج</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-microchip ml-2"></i> تأثير البودرة على المعدات</h3>
+                    <p class="text-lg mb-4">تترك البودرة بقايا قد تضر بالمعدات الحساسة:</p>
+                    <ul class="article-list text-lg">
+                        <li>تجنب استخدام البودرة بالقرب من المعدات الإلكترونية الحساسة</li>
+                        <li>قم بتنظيف البقايا فوراً بعد الإطفاء</li>
+                        <li>استخدم مكنسة مخصصة لشفط البودرة</li>
+                        <li>لا تستخدم الماء لتنظيف البودرة من المعدات الكهربائية</li>
+                        <li>استشر الفني المختص لتنظيف المعدات المتأثرة</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-compress-arrows-alt ml-2"></i> مخاطر الضغط العالي</h3>
+                    <p class="text-lg mb-4">تعمل طفايات البودرة بضغط عالي مما يتطلب التعامل بحذر:</p>
+                    <ul class="article-list text-lg">
+                        <li>لا تعبث بالطفاية أو تحاول فكها</li>
+                        <li>تأكد من سلامة مؤشر الضغط</li>
+                        <li>لا تعرض الطفاية لدرجات حرارة عالية</li>
+                        <li>خزن الطفاية في مكان بارد وجاف</li>
+                        <li>أبعد الطفاية عن متناول الأطفال</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-amber-50 p-6 rounded-lg border-r-4 border-amber-500">
+                <h3 class="text-xl font-bold text-amber-800 mb-4"><i class="fas fa-exclamation-circle ml-2"></i> متى لا تستخدم طفاية البودرة</h3>
+                <p class="text-lg mb-4">هناك حالات لا ينصح فيها باستخدام طفايات البودرة:</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="text-lg font-bold text-amber-700 mb-2">المواقف التي تتطلب طفايات خاصة:</h4>
+                        <ul class="warning-list text-lg">
+                            <li>حرائق الزيوت والدهون في المطابخ (الفئة K)</li>
+                            <li>حرائق المعادن القابلة للاشتعال (الفئة D)</li>
+                            <li>المواد الكيميائية التي تتفاعل مع البودرة</li>
+                            <li>المناطق ذات التهوية السيئة</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-amber-700 mb-2">بدائل مناسبة:</h4>
+                        <ul class="article-list text-lg">
+                            <li>استخدم طفايات ثاني أكسيد الكربون للمعدات الإلكترونية</li>
+                            <li>استخدم طفايات الرغوة لحرائق السوائل</li>
+                            <li>استخدم طفايات الماء لحرائق المواد الصلبة</li>
+                            <li>استخدم طفايات خاصة لحرائق المطابخ</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- القسم 4: الصيانة والتخزين -->
+        <section class="mb-16 bg-white rounded-lg shadow-md p-6 md:p-8">
+            <h2 class="text-3xl font-bold text-emerald-800 mb-8 section-title">4. صيانة وتخزين طفايات البودرة</h2>
+            
+            <p class="text-lg mb-6 leading-relaxed">الصيانة الدورية والتخزين الصحيح لطفايات البودرة يضمن فعاليتها عند الحاجة ويطيل عمرها الافتراضي.</p>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-10">
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-calendar-check ml-2"></i> الفحوصات الدورية</h3>
+                    <ul class="article-list text-lg">
+                        <li>افحص مؤشر الضغط شهرياً للتأكد من أنه في المنطقة الخضراء</li>
+                        <li>تأكد من خلو الطفاية من الصدأ أو التلف الظاهر</li>
+                        <li>افحص خرطوم الطفاية للتأكد من عدم وجود تشققات</li>
+                        <li>تأكد من وجود دبوس الأمان وسهولة سحبه</li>
+                        <li>افحص تاريخ الصلاحية وخطط لإعادة الشحن أو الاستبدال</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-tools ml-2"></i> الصيانة الدورية</h3>
+                    <ul class="article-list text-lg">
+                        <li>أعد شحن الطفاية فوراً بعد أي استخدام</li>
+                        <li>قم بإجراء صيانة كاملة كل 6 سنوات للطفايات المحمولة</li>
+                        <li>استبدل الطفاية إذا كانت تالفة أو منتهية الصلاحية</li>
+                        <li>سجل جميع عمليات الصيانة في سجل خاص</li>
+                        <li>استخدم خدمات شركات الصيانة المعتمدة</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-box ml-2"></i> شروط التخزين المثالية</h3>
+                    <ul class="article-list text-lg">
+                        <li>خزن الطفاية في مكان واضح وسهل الوصول</li>
+                        <li>تأكد من أن الطفاية معلقة على الحائط على ارتفاع مناسب</li>
+                        <li>ابتعد عن تخزين الطفاية في أماكن شديدة الحرارة أو البرودة</li>
+                        <li>احمِ الطفاية من التعرض المباشر لأشعة الشمس</li>
+                        <li>تجنب تخزين الطفاية في الأماكن الرطبة</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-4"><i class="fas fa-map-marker-alt ml-2"></i> التوزيع الأمثل في المنشآت</h3>
+                    <ul class="article-list text-lg">
+                        <li>وزع الطفايات بحيث لا تزيد المسافة بينها عن 15 متر</li>
+                        <li>ضع طفاية بالقرب من مخارج الطوارئ</li>
+                        <li>زود المناطق عالية الخطورة بعدد إضافي من الطفايات</li>
+                        <li>ضع لافتات إرشادية واضحة تشير إلى مواقع الطفايات</li>
+                        <li>درّب الموظفين على مواقع وأساليب استخدام الطفايات</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-blue-50 p-6 rounded-lg border-r-4 border-blue-500">
+                <h3 class="text-xl font-bold text-blue-800 mb-4"><i class="fas fa-clipboard-list ml-2"></i> سجل الصيانة والتفتيش</h3>
+                <p class="text-lg mb-4">يجب الاحتفاظ بسجل دقيق لجميع عمليات التفتيش والصيانة:</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="text-lg font-bold text-blue-600 mb-2">بيانات السجل:</h4>
+                        <ul class="article-list text-lg">
+                            <li>رقم تسجيل الطفاية وموقعها</li>
+                            <li>تاريخ الشراء وتاريخ انتهاء الصلاحية</li>
+                            <li>تواريخ الفحوصات الدورية ونتائجها</li>
+                            <li>تواريخ الصيانة والإصلاحات</li>
+                            <li>تواريخ إعادة الشحن أو الاستبدال</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-blue-600 mb-2">فترات الاحتفاظ بالسجلات:</h4>
+                        <ul class="article-list text-lg">
+                            <li>سجلات الفحص الشهري: 3 سنوات</li>
+                            <li>سجلات الصيانة السنوية: 6 سنوات</li>
+                            <li>سجلات إعادة الشحن: 6 سنوات</li>
+                            <li>سجلات الاستبدال: مدة صلاحية الطفاية الجديدة</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="bg-gradient-to-br from-emerald-50 to-white py-16 px-6 md:px-12 rounded-lg shadow-md mb-16">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-emerald-800 mb-6">
+      شركة أمن وسلامة معتمدة من الدفاع المدني
+    </h2>
+    <p class="text-lg md:text-xl text-gray-700 mb-10 leading-relaxed">
+      شركة <span class="font-bold text-emerald-700">نظرة الإبداع</span> تعتبر من الشركات الرائدة في مجال 
+      <strong>الأمن والسلامة</strong> المعتمدة رسميًا من الدفاع المدني السعودي، وتقدم خدمات احترافية لحماية الأرواح والممتلكات
+      بأعلى معايير الجودة والأمان.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-8 text-right">
+      <div class="bg-white rounded-xl shadow p-6 hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <i class="fas fa-fire-extinguisher text-emerald-600 text-3xl ml-3"></i>
+          <h3 class="text-xl font-bold text-emerald-700">أنظمة مكافحة الحريق</h3>
+        </div>
+        <p class="text-gray-700 leading-relaxed">
+          تركيب وصيانة أنظمة إنذار وإطفاء الحريق التلقائي باستخدام تقنيات حديثة ومعتمدة من الدفاع المدني لضمان أقصى درجات الحماية.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-6 hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <i class="fas fa-video text-emerald-600 text-3xl ml-3"></i>
+          <h3 class="text-xl font-bold text-emerald-700">أنظمة المراقبة الأمنية</h3>
+        </div>
+        <p class="text-gray-700 leading-relaxed">
+          توريد وتركيب أنظمة كاميرات مراقبة حديثة (CCTV) للمنازل والمنشآت التجارية والصناعية، مع إمكانية المراقبة عن بُعد.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-6 hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <i class="fas fa-hard-hat text-emerald-600 text-3xl ml-3"></i>
+          <h3 class="text-xl font-bold text-emerald-700">خدمات الأمن الصناعي</h3>
+        </div>
+        <p class="text-gray-700 leading-relaxed">
+          نوفر كوادر مؤهلة ومدربة في مجال السلامة المهنية والإخلاء والطوارئ، بما يضمن الالتزام الكامل باشتراطات الدفاع المدني.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-12 bg-emerald-100 border-r-4 border-emerald-600 p-6 rounded-lg text-right">
+      <h4 class="text-2xl font-bold text-emerald-800 mb-3">
+        لماذا تختار شركة نظرة الإبداع؟
+      </h4>
+      <ul class="text-lg text-gray-700 space-y-2">
+        <li><i class="fas fa-check text-emerald-600 ml-2"></i> معتمدة من الدفاع المدني السعودي</li>
+        <li><i class="fas fa-check text-emerald-600 ml-2"></i> فريق فني هندسي بخبرة طويلة في مجال الأمن والسلامة</li>
+        <li><i class="fas fa-check text-emerald-600 ml-2"></i> التزام تام بالمعايير والاشتراطات الرسمية في كل مشروع</li>
+        <li><i class="fas fa-check text-emerald-600 ml-2"></i> أسعار تنافسية وخدمة عملاء على مدار الساعة</li>
+      </ul>
+    </div>
+
+   
+  </div>
+</section>
+
+        <!-- الخاتمة والتوصيات -->
+        <section class="mb-16 bg-white rounded-lg shadow-md p-6 md:p-8">
+            <h2 class="text-3xl font-bold text-emerald-800 mb-8 section-title">الخاتمة والتوصيات</h2>
+            
+            <div class="mb-10">
+                <p class="text-lg mb-6 leading-relaxed">إن المعرفة الصحيحة بطرق استخدام طفاية الحريق البودرة يمكن أن تنقذ الأرواح وتحمي الممتلكات. إن الاستخدام الفعال للطفاية يتطلب ليس فقط المعرفة النظرية ولكن أيضاً الممارسة العملية والثقة في التعامل مع معدات الإطفاء.</p>
+                
+                <p class="text-lg mb-6 leading-relaxed">يجب أن يكون التدريب على استخدام الطفايات جزءاً أساسياً من برامج السلامة في جميع المنشآت، وأن يشمل جميع العاملين بغض النظر عن مناصبهم أو تخصصاتهم.</p>
+
+                <p class="text-lg mb-6 leading-relaxed">تذكر دائماً أن السلامة مسؤولية جماعية، وأن الوقاية خير من العلاج. الاستعداد الجيد والتدريب المنتظم هما أفضل وسيلة لمواجهة حالات الطوارئ بثقة وكفاءة.</p>
+            </div>
+
+            <div class="bg-emerald-50 p-6 rounded-lg border-r-4 border-emerald-600">
+                <h3 class="text-xl font-bold text-emerald-800 mb-4"><i class="fas fa-check-circle ml-2"></i> التوصيات الرئيسية</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="text-lg font-bold text-emerald-700 mb-2">للمنشآت والمؤسسات:</h4>
+                        <ul class="article-list text-lg">
+                            <li>توفير عدد كافٍ من طفايات البودرة في مواقع استراتيجية</li>
+                            <li>تنفيذ برامج تدريبية منتظمة لجميع العاملين</li>
+                            <li>الالتزام بجدول الصيانة الدورية للطفايات</li>
+                            <li>توثيق جميع عمليات التدريب والصيانة</li>
+                            <li>التعاون مع الجهات المختصة للتدقيق على أنظمة السلامة</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-emerald-700 mb-2">للموظفين والأفراد:</h4>
+                        <ul class="article-list text-lg">
+                            <li>الالتزام بالتدريبات والمشاركة الفعالة فيها</li>
+                            <li>الإبلاغ الفوري عن أي تلف في معدات السلامة</li>
+                            <li>معرفة مواقع الطفايات وأقصر الطرق إليها</li>
+                            <li>الحفاظ على هدوء الأعصاب في حالات الطوارئ</li>
+                            <li>طلب المساعدة عندما يتجاوز الحريق القدرات الشخصية</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container mx-auto px-6 py-6">
+            <div class="flex justify-center">
+                <a href="https://nazretelebdaa.com/" target="_blank" class="text-gray-600 hover:text-gray-800 transition-colors duration-200" aria-label="Go to Nazretelebdaa" title="Go to Nazretelebdaa">
+                    <img src="https://nazretelebdaa.com/assets/img/logo.webp" alt="nazretelebdaa" class="w-100 h-60" aria-label="Nazretelebdaa Logo" title="Nazretelebdaa Logo">
+                </a>
+            </div>
+      
+        </div>
+    </footer>
+        <!-- Footer Container -->
+        <div id="footer-container"></div>
+
+        <!-- Include Components Script -->
+        <script src="../components/include-components.js" ></script>
+</body>
+</html>

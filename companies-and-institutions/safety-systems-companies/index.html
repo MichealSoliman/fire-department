@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل شركات أنظمة السلامة | الشامل والمتكامل</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            dark: '#b10f2e',
+                            DEFAULT: '#8a0b24',
+                        },
+                        safety: {
+                            blue: '#1e40af',
+                            green: '#059669',
+                            orange: '#ea580c',
+                            yellow: '#ca8a04'
+                        }
+                    },
+                    fontFamily: {
+                        'tajawal': ['Tajawal', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #b10f2e 0%, #8a0b24 100%);
+        }
+        
+        .safety-gradient {
+            background: linear-gradient(135deg, #1e40af 0%, #059669 100%);
+        }
+        
+        .info-box {
+            border-right: 4px solid #3b82f6;
+        }
+        
+        .warning-box {
+            border-right: 4px solid #eab308;
+        }
+        
+        .success-box {
+            border-right: 4px solid #10b981;
+        }
+        
+        .table-row:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        
+        .company-card {
+            transition: all 0.3s ease;
+        }
+        
+        .company-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .certified-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: #10b981;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+        
+        .section-indicator {
+            position: fixed;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: white;
+            border-radius: 25px;
+            padding: 15px 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            z-index: 40;
+        }
+        
+        .indicator-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin: 12px 6px;
+            background: #cbd5e1;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .indicator-dot.active {
+            background: #8a0b24;
+            transform: scale(1.3);
+        }
+        
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 4px;
+            background: #e5e7eb;
+            z-index: 50;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: #8a0b24;
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-tajawal bg-gray-50">
+     <!-- شريط التنقل -->
+<nav class="bg-white shadow-lg sticky top-0 z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex justify-between items-center py-4">
+      
+      <!-- الشعار -->
+      <div class="flex items-center">
+        <div class="w-12 h-12 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+          <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+        </div>
+        <div class="mr-3">
+          <h1 class="text-xl font-bold">نظرة الإبداع</h1>
+          <p class="text-xs text-gray-500">أنظمة السلامة ومكافحة الحرائق</p>
+        </div>
+      </div>
+
+      <!-- روابط القائمة للشاشات الكبيرة -->
+      <div class="hidden md:flex space-x-8">
+        <a href="#" class="text-gray-700 hover:text-[#b10f2e] transition px-4">الرئيسية</a>
+        <a href="../../index.html#about" class="text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+        <a href="../../index.html#features" class="text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+        <a href="../../index.html#fire-safety-projects" class="text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      </div>
+
+      <!-- زر تواصل معنا + أيقونة الهامبرجر -->
+      <div class="flex items-center">
+        <a href="tel:0597212027"
+          class="bg-[#b10f2e] hover:bg-red-800 text-white font-bold py-2 px-6 rounded-lg transition duration-300 hidden md:block">
+          تواصل معنا
+        </a>
+        <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+          <i class="fas fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- القائمة المنسدلة للشاشات الصغيرة -->
+    <div id="mobile-menu" class="hidden flex-col space-y-4 mt-4 pb-4 md:hidden">
+      <a href="#" class="block text-gray-700 hover:text-[#b10f2e] transition">الرئيسية</a>
+      <a href="../../index.html#about" class="block text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+      <a href="../../index.html#features" class="block text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+      <a href="../../index.html#fire-safety-projects" class="block text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      <a href="tel:0597212027" class="block text-gray-700 hover:text-[#b10f2e] transition">تواصل معنا</a>
+    </div>
+  </div>
+</nav>
+
+<!-- سكربت التحكم في القائمة -->
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuToggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+    <!-- قسم الهيرو -->
+    <section id="hero" class="gradient-bg  text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">الدليل الشامل لشركات أنظمة السلامة</h1>
+            <p class="text-xl md:text-2xl max-w-4xl mx-auto mb-10">أكبر قاعدة بيانات للشركات والمؤسسات المعتمدة في مجال أنظمة السلامة والوقاية من الحرائق والأمن الصناعي في المملكة العربية السعودية</p>
+          <div class="flex flex-col sm:flex-row justify-center gap-4">
+    <a href="tel:0597212027" class="gradient-bg  text-white px-8 py-4 rounded-lg font-bold inline-flex items-center justify-center hover:bg-orange-600 transition duration-300 text-lg">
+        <i class="fas fa-phone ml-2"></i>
+        اتصال
+    </a>
+</div>
+
+        </div>
+    </section>
+
+    <!-- الإحصائيات السريعة -->
+    <section class="bg-white py-8 border-b">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-6 gap-6 text-center">
+                <div>
+                    <div class="text-2xl md:text-3xl font-bold text-primary mb-2">385</div>
+                    <div class="text-gray-600 text-sm">شركة معتمدة</div>
+                </div>
+                <div>
+                    <div class="text-2xl md:text-3xl font-bold text-safety-blue mb-2">1,850+</div>
+                    <div class="text-gray-600 text-sm">فني معتمد</div>
+                </div>
+                <div>
+                    <div class="text-2xl md:text-3xl font-bold text-safety-green mb-2">15+</div>
+                    <div class="text-gray-600 text-sm">سنوات خبرة</div>
+                </div>
+                <div>
+                    <div class="text-2xl md:text-3xl font-bold text-safety-orange mb-2">24/7</div>
+                    <div class="text-gray-600 text-sm">خدمة طوارئ</div>
+                </div>
+                <div>
+                    <div class="text-2xl md:text-3xl font-bold text-safety-yellow mb-2">2,500+</div>
+                    <div class="text-gray-600 text-sm">مشروع منفذ</div>
+                </div>
+                <div>
+                    <div class="text-2xl md:text-3xl font-bold text-green-600 mb-2">98.5%</div>
+                    <div class="text-gray-600 text-sm">رضا العملاء</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="container mx-auto px-4 py-12">
+        <!-- نظرة عامة -->
+        <section id="overview" class="mb-16">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">نظرة شاملة على أنظمة السلامة</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">أنظمة السلامة تشمل مجموعة متكاملة من الحلول والتقنيات المصممة لحماية الأرواح والممتلكات من المخاطر المختلفة</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                    <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-fire-extinguisher text-safety-blue text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">السلامة من الحرائق</h3>
+                    <p class="text-gray-600">أنظمة الإنذار والإطفاء الآلي واليدوي لمكافحة الحرائق والوقاية منها</p>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user-shield text-safety-green text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">السلامة الصناعية</h3>
+                    <p class="text-gray-600">أنظمة حماية العاملين والمعدات في المنشآت الصناعية والانتاجية</p>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                    <div class="w-20 h-20 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-camera text-safety-orange text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">أنظمة الأمن والمراقبة</h3>
+                    <p class="text-gray-600">أنظمة المراقبة والأمن الإلكتروني والتحكم في الدخول</p>
+                </div>
+            </div>
+        </section>
+
+       <!-- قسم السلامة من الحرائق -->
+
+<section id="fire-safety" class="mb-16">
+    <div class="flex items-center mb-8">
+        <div class="w-2 h-12 bg-red-600 ml-4 rounded"></div>
+        <div>
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800">شركات أنظمة السلامة من الحرائق</h2>
+            <p class="text-gray-600 mt-2">
+                تشهد المملكة العربية السعودية حضوراً بارزاً لعدد من الشركات المتخصصة في تصميم وتركيب وصيانة أنظمة السلامة من الحرائق. 
+                هذه الشركات أسهمت بشكل فعّال في رفع مستوى الأمان في المباني والمنشآت، سواء كانت سكنية أو تجارية أو صناعية، من خلال تقديم حلول متكاملة لحماية الأرواح والممتلكات.
+            </p>
+        </div>
+    </div>
+
+```
+<!-- الشركة الرئيسية -->
+<div class="company-card bg-white rounded-xl shadow-lg overflow-hidden mb-8 relative p-6">
+    <div class="certified-badge mb-4">
+        <i class="fas fa-award ml-1"></i> رائد في القطاع
+    </div>
+    <h3 class="text-2xl md:text-3xl font-bold mb-4">الشركة الوطنية للسلامة من الحرائق</h3>
+    <p class="text-gray-600 mb-6 text-lg">
+        منذ تأسيسها عام 2005، تمكنت الشركة الوطنية من أن تصبح واحدة من أبرز الشركات في قطاع أنظمة الحماية من الحرائق. 
+        تقدم الشركة مجموعة واسعة من الخدمات تشمل تصميم الأنظمة، تركيبها، صيانتها بشكل دوري، بالإضافة إلى تدريب الفرق على كيفية التعامل مع أنظمة الإنذار والإطفاء. 
+        بفضل خبرتها الطويلة، أصبحت شريكاً رئيسياً لعدد كبير من الجهات الحكومية والخاصة، مما عزز من مكانتها كشركة موثوقة في المملكة.
+    </p>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="text-center p-3 bg-gray-50 rounded-lg">
+            <div class="text-primary font-bold text-xl">500+</div>
+            <div class="text-gray-600 text-sm">مشروع منفذ</div>
+        </div>
+        <div class="text-center p-3 bg-gray-50 rounded-lg">
+            <div class="text-primary font-bold text-xl">24/7</div>
+            <div class="text-gray-600 text-sm">خدمة طوارئ</div>
+        </div>
+        <div class="text-center p-3 bg-gray-50 rounded-lg">
+            <div class="text-primary font-bold text-xl">15+</div>
+            <div class="text-gray-600 text-sm">سنوات خبرة</div>
+        </div>
+        <div class="text-center p-3 bg-gray-50 rounded-lg">
+            <div class="text-primary font-bold text-xl">98%</div>
+            <div class="text-gray-600 text-sm">رضا العملاء</div>
+        </div>
+    </div>
+</div>
+
+<!-- شركات إضافية -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+    <!-- شركة 1 -->
+    <div class="company-card bg-white rounded-xl shadow-lg p-6">
+        <h4 class="font-bold text-lg mb-2">شركة الأمان للإنذار</h4>
+        <p class="text-gray-600 text-sm">
+            من الشركات المتخصصة في أنظمة إنذار الحريق الذكية والمعنونة، حيث تقدم حلولاً متطورة للكشف المبكر عن الحرائق. 
+            وتساهم بشكل فعّال في حماية المباني السكنية والتجارية من خلال أنظمة موثوقة وسهلة الاستخدام.
+        </p>
+    </div>
+
+    <!-- شركة 2 -->
+    <div class="company-card bg-white rounded-xl shadow-lg p-6">
+        <h4 class="font-bold text-lg mb-2">شركة الإطفاء المتقدم</h4>
+        <p class="text-gray-600 text-sm">
+            تركز هذه الشركة على أنظمة الإطفاء الآلي باستخدام الغاز والرغوة، 
+            وتخدم شريحة واسعة من المراكز التجارية والمستودعات الحساسة التي تتطلب حلولاً متوافقة مع أعلى معايير الدفاع المدني.
+        </p>
+    </div>
+
+    <!-- شركة 3 -->
+    <div class="company-card bg-white rounded-xl shadow-lg p-6">
+        <h4 class="font-bold text-lg mb-2">الشركة التقنية للسلامة</h4>
+        <p class="text-gray-600 text-sm">
+            تعتمد على التكنولوجيا الحديثة والذكاء الاصطناعي في تطوير أنظمة الحماية من الحرائق. 
+            وتقدم حلولاً متكاملة تناسب مختلف أنواع المباني والمنشآت، بما يضمن أعلى مستويات الأمان والسلامة.
+        </p>
+    </div>
+</div>
+```
+
+</section>
+
+
+
+        <!-- قسم أنظمة الأمن والمراقبة -->
+        <section id="security-systems" class="mb-16">
+            <div class="flex items-center mb-8">
+                <div class="w-2 h-12 bg-safety-blue ml-4 rounded"></div>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">شركات أنظمة الأمن والمراقبة</h2>
+                    <p class="text-gray-600 mt-2">الشركات المتخصصة في أنظمة المراقبة والأمن الإلكتروني والتحكم في الدخول</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                <!-- نظام المراقبة -->
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center ml-4">
+                            <i class="fas fa-video text-safety-blue text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">أنظمة المراقبة بالفيديو</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">أنظمة كاميرات المراقبة الحديثة بدقة 4K و 8MP مع تقنيات الذكاء الاصطناعي للكشف التلقائي عن الحركة والوجوه.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> كاميرات مراقبة بدقة عالية</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> أنظمة تسجيل رقمية (DVR/NVR)</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> مراقبة عن بعد عبر الهاتف</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> تخزين سحابي للبيانات</li>
+                    </ul>
+                </div>
+
+                <!-- نظام التحكم في الدخول -->
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center ml-4">
+                            <i class="fas fa-fingerprint text-safety-green text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">أنظمة التحكم في الدخول</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">أنظمة متطورة للتحكم في الدخول باستخدام البطاقات الذكية، البصمة، التعرف على الوجه، أو كلمات المرور.</p>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> أنظمة تحكم بالبصمة والوجه</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> البطاقات الذكية والمغناطيسية</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> تحكم زمني في الصلاحيات</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> سجلات دخول وخروج مفصلة</li>
+                    </ul>
+                </div>
+            </div>
+
+          <!-- شركات الأمن -->
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+<!-- شركة أمن 1 -->
+<div class="company-card bg-white rounded-xl shadow-lg p-6">
+    <h4 class="font-bold text-lg mb-2">شركة الأمن المتكامل</h4>
+    <p class="text-gray-600 text-sm mb-4">
+        تعتبر من الشركات الرائدة في مجال أنظمة المراقبة والأمن الإلكتروني المتكاملة. 
+        تقدم الشركة حلولاً شاملة للقطاعات التجارية والسكنية، تشمل أنظمة المراقبة بالكاميرات والتحكم في الدخول لضمان أعلى مستويات الحماية.
+    </p>
+    <p class="text-gray-600 text-sm">الخدمات: مراقبة بالفيديو، أنظمة تحكم في الدخول.</p>
+</div>
+
+<!-- شركة أمن 2 -->
+<div class="company-card bg-white rounded-xl shadow-lg p-6">
+    <h4 class="font-bold text-lg mb-2">الشركة الذكية للأمن</h4>
+    <p class="text-gray-600 text-sm mb-4">
+        تقدم أنظمة أمن حديثة تعتمد على تقنيات الذكاء الاصطناعي، 
+        وتتميز بقدرتها على الكشف التلقائي عن التهديدات والسلوكيات غير الطبيعية. 
+        بفضل هذه التقنيات، تساهم الشركة في رفع كفاءة الحماية للمباني والمنشآت.
+    </p>
+    <p class="text-gray-600 text-sm">الخدمات: أنظمة ذكاء اصطناعي، تحليل سلوكي متقدم.</p>
+</div>
+
+<!-- شركة أمن 3 -->
+<div class="company-card bg-white rounded-xl shadow-lg p-6">
+    <h4 class="font-bold text-lg mb-2">شركة التقنيات الأمنية</h4>
+    <p class="text-gray-600 text-sm mb-4">
+        متخصصة في أنظمة التحكم في الدخول المتطورة، وتوفر حلولاً تعتمد على البصمة والوجه والبطاقات الذكية. 
+        تعمل الشركة على توفير تقنيات حديثة تساعد المؤسسات على تعزيز مستوى الأمان وضبط عمليات الدخول والخروج بدقة.
+    </p>
+    <p class="text-gray-600 text-sm">الخدمات: بصمة ووجه، بطاقات ذكية.</p>
+</div>
+```
+
+</div>
+
+        </section>
+
+        <!-- قسم السلامة الصناعية -->
+        <section id="industrial-safety" class="mb-16">
+            <div class="flex items-center mb-8">
+                <div class="w-2 h-12 bg-safety-green ml-4 rounded"></div>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">شركات السلامة الصناعية</h2>
+                    <p class="text-gray-600 mt-2">الشركات المتخصصة في أنظمة السلامة للمنشآت الصناعية والانتاجية</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+                <h3 class="text-xl font-bold mb-4">أنظمة السلامة الصناعية الأساسية</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="text-center p-4 bg-green-50 rounded-lg">
+                        <i class="fas fa-hard-hat text-safety-green text-3xl mb-3"></i>
+                        <h4 class="font-bold text-gray-800 mb-2">معدات الوقاية الشخصية</h4>
+                        <p class="text-gray-600 text-sm">خوذات، نظارات، أحذية، وقفازات السلامة</p>
+                    </div>
+                    
+                    <div class="text-center p-4 bg-blue-50 rounded-lg">
+                        <i class="fas fa-wind text-safety-blue text-3xl mb-3"></i>
+                        <h4 class="font-bold text-gray-800 mb-2">أنظمة التهوية</h4>
+                        <p class="text-gray-600 text-sm">أنظمة شفط الغازات والتهوية الصناعية</p>
+                    </div>
+                    
+                    <div class="text-center p-4 bg-orange-50 rounded-lg">
+                        <i class="fas fa-exclamation-triangle text-safety-orange text-3xl mb-3"></i>
+                        <h4 class="font-bold text-gray-800 mb-2">إشارات التحذير</h4>
+                        <p class="text-gray-600 text-sm">لوحات إرشادية وإشارات تحذيرية</p>
+                    </div>
+                    
+                    <div class="text-center p-4 bg-yellow-50 rounded-lg">
+                        <i class="fas fa-tint text-safety-yellow text-3xl mb-3"></i>
+                        <h4 class="font-bold text-gray-800 mb-2">أنظمة الطوارئ</h4>
+                        <p class="text-gray-600 text-sm">دشات الطوارئ وغسيل العيون</p>
+                    </div>
+                </div>
+            </div>
+
+          <!-- شركات السلامة الصناعية -->
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+
+<!-- شركة 1 -->
+<div class="company-card bg-white rounded-xl shadow-lg p-6">
+    <h4 class="font-bold text-lg mb-2">الشركة الصناعية للسلامة</h4>
+    <p class="text-gray-600 text-sm mb-4">
+        تُعد من أبرز الشركات المتخصصة في مجال أنظمة السلامة الصناعية، حيث تقدم حلولاً متكاملة للمصانع والمنشآت الإنتاجية. 
+        تشمل خدماتها توريد وتركيب أنظمة الحماية المختلفة، مثل معدات الوقاية الشخصية، أنظمة التهوية الصناعية، والإشارات التحذيرية. 
+        تساهم الشركة بشكل مباشر في توفير بيئة عمل آمنة ومطابقة للمعايير المحلية والدولية.
+    </p>
+    <p class="text-gray-600 text-sm">الخدمات: معدات وقاية، أنظمة تهوية، إشارات تحذير.</p>
+</div>
+
+<!-- شركة 2 -->
+<div class="company-card bg-white rounded-xl shadow-lg p-6">
+    <h4 class="font-bold text-lg mb-2">مؤسسة وقاية العاملين</h4>
+    <p class="text-gray-600 text-sm mb-4">
+        مؤسسة متخصصة في توفير معدات الوقاية الشخصية وملابس السلامة للعاملين في مختلف القطاعات الصناعية. 
+        تتميز منتجاتها بجودة عالية وتوافق كامل مع المواصفات القياسية، مما يعزز من حماية العاملين ويقلل من مخاطر بيئة العمل. 
+        تشمل خدماتها توريد الملابس الوقائية، الأحذية المعتمدة، والنظارات الواقية.
+    </p>
+    <p class="text-gray-600 text-sm">الخدمات: ملابس وقائية، أحذية سلامة، نظارات واقية.</p>
+</div>
+
+
+</div>
+
+        </section>
+
+        <!-- قسم الطوارئ -->
+        <section id="emergency" class="mb-16">
+            <div class="flex items-center mb-8">
+                <div class="w-2 h-12 bg-red-600 ml-4 rounded"></div>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">خدمات الطوارئ والاستجابة السريعة</h2>
+                    <p class="text-gray-600 mt-2">شركات خدمات الطوارئ والاستجابة السريعة للحوادث والكوارث</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                <div class="bg-red-600 text-white rounded-xl shadow-lg p-6 text-center">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-phone-alt text-red-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">الطوارئ العامة</h3>
+                    <div class="text-4xl font-bold mb-4">998</div>
+                    <p class="text-red-100">رقم الدفاع المدني للطوارئ</p>
+                </div>
+                
+                <div class="bg-red-600 text-white rounded-xl shadow-lg p-6 text-center">
+                    <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-phone text-red-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">الطوارئ الموحدة</h3>
+                    <div class="text-4xl font-bold mb-4">911</div>
+                    <p class="text-red-100">رقم الطوارئ الموحد في المملكة</p>
+                </div>
+            </div>
+
+            <!-- صندوق التحذير -->
+            <div class="warning-box bg-yellow-50 p-5 rounded-lg my-6">
+                <h4 class="text-xl font-bold text-yellow-800 mb-2"><i class="fas fa-exclamation-triangle ml-2"></i>تنبيه هام</h4>
+                <p class="text-yellow-700">في حالة اكتشاف حريق أو أي حالة طوارئ، اتصل فوراً برقم الطوارئ 998 أو 911. لا تحاول مكافحة الحريق بنفسك إذا كان كبيراً أو إذا لم تكن مدرباً على استخدام معدات الإطفاء.</p>
+            </div>
+        </section>
+
+        <!-- قسم التدريب -->
+      <section id="training" class="mb-16">
+    <div class="flex items-center mb-8">
+        <div class="w-2 h-12 bg-safety-orange ml-4 rounded"></div>
+        <div>
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800">مراكز التدريب على السلامة</h2>
+            <p class="text-gray-600 mt-2">تُسهم مراكز التدريب في تطوير مهارات الأفراد والفرق من خلال برامج متخصصة في إجراءات السلامة ومكافحة الحرائق، وتزويدهم بالمعرفة اللازمة للتعامل مع الحالات الطارئة.</p>
+        </div>
+    </div>
+
+```
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <!-- مركز تدريب 1 -->
+    <div class="company-card bg-white rounded-xl shadow-lg p-6">
+        <h4 class="font-bold text-lg mb-2">مركز الأمان للتدريب</h4>
+        <p class="text-gray-600 text-sm mb-4">
+            يقدم دورات تدريبية متخصصة في مجال السلامة ومكافحة الحرائق، مع شهادات معتمدة من الدفاع المدني والجهات الرسمية. 
+            يتميز المركز بالتركيز على الجانب العملي بالإضافة إلى النظري، بما يضمن إعداد المتدربين لمواجهة المواقف الحقيقية بكفاءة عالية.
+        </p>
+        <p class="text-gray-600 text-sm">الخدمات: تدريب عملي، شهادات معتمدة، مدربون معتمدون.</p>
+    </div>
+
+    <!-- مركز تدريب 2 -->
+    <div class="company-card bg-white rounded-xl shadow-lg p-6">
+        <h4 class="font-bold text-lg mb-2">أكاديمية السلامة</h4>
+        <p class="text-gray-600 text-sm mb-4">
+            أكاديمية متخصصة في تدريب فرق الطوارئ والسلامة، حيث تقدم برامج تدريبية مكثفة تشمل الجانب النظري والتطبيقي. 
+            كما تعتمد الأكاديمية على تقنيات المحاكاة الواقعية لتأهيل المتدربين على التعامل مع الحرائق والحوادث في بيئة تحاكي الواقع.
+        </p>
+        <p class="text-gray-600 text-sm">الخدمات: تدريب فرق الطوارئ، برامج مكثفة، محاكاة واقعية.</p>
+    </div>
+</div>
+```
+
+</section>
+
+
+        <!-- قسم الاعتماد والشهادات -->
+        <section id="certification" class="mb-16">
+            <div class="flex items-center mb-8">
+                <div class="w-2 h-12 bg-safety-yellow ml-4 rounded"></div>
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">الاعتماد والشهادات</h2>
+                    <p class="text-gray-600 mt-2">الشهادات والاعتمادات المطلوبة للشركات العاملة في مجال أنظمة السلامة</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="text-center p-4 border border-gray-200 rounded-lg">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-file-certificate text-safety-blue text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-800 mb-2">شهادة الدفاع المدني</h4>
+                        <p class="text-gray-600 text-sm">إلزامية لمزاولة نشاط أنظمة السلامة</p>
+                    </div>
+                    
+                    <div class="text-center p-4 border border-gray-200 rounded-lg">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-award text-safety-green text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-800 mb-2">ISO 9001</h4>
+                        <p class="text-gray-600 text-sm">نظام إدارة الجودة</p>
+                    </div>
+                    
+                    <div class="text-center p-4 border border-gray-200 rounded-lg">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-shield-alt text-safety-orange text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-800 mb-2">ISO 45001</h4>
+                        <p class="text-gray-600 text-sm">نظام إدارة السلامة والصحة المهنية</p>
+                    </div>
+                    
+                    <div class="text-center p-4 border border-gray-200 rounded-lg">
+                        <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-fire-extinguisher text-safety-yellow text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-800 mb-2">NFPA</h4>
+                        <p class="text-gray-600 text-sm">معايير الجمعية الوطنية للحماية من الحرائق</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   <!-- قسم CTA نهائي -->
+    <section class="py-16 px-4 bg-[#1a1a1a] text-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">هل تحتاج إلى استشارة في أنظمة السلامة من الحرائق؟</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">فريقنا من الخبراء المعتمدين جاهز لمساعدتك في تصميم وتنفيذ أنظمة
+                سلامة متكاملة تلبي جميع المعايير المحلية والدولية.</p>
+            <div class="flex flex-col md:flex-row justify-center  space-y-4 md:space-y-0 md:space-x-6">
+                <a href="tel:0597212027"
+                    class="bg-[#b10f2e] hover:bg-red-800 text-white ml-3 font-bold py-4  px-8 rounded-lg text-xl transition duration-300">احجز
+                    استشارتك المجانية الآن</a>
+                <a href="tel:tel:0597212027"
+                    class="bg-transparent border-2  border-white hover:bg-white hover:text-[#1a1a1a] text-white font-bold py-4 px-8 rounded-lg text-xl transition duration-300">اتصل
+                    بنا:  0597212027 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="bg-[#1a1a1a] text-white py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-fire-extinguisher text-white"></i>
+                        </div>
+                        <div class="mr-3">
+                            <h3 class="text-xl font-bold">نظرة الإبداع</h3>
+                            <p class="text-xs text-gray-400">أنظمة السلامة ومكافحة الحرائق</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">متخصصون في أنظمة السلامة ومكافحة الحرائق وفقاً لأعلى المعايير العالمية
+                        والمحلية.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">روابط سريعة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الرئيسية</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">من نحن</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المدونة</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الخدمات</a></li>
+                        
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المشاريع</a></li>
+                        <li><a href="tel:0597212027" class="text-gray-400 hover:text-white transition">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">فئات المدونة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#public" class="text-gray-400 hover:text-white transition">المنشآت العامة</a></li>
+                        <li><a href="#alarm" class="text-gray-400 hover:text-white transition">أنظمة الإنذار</a></li>
+                        <li><a href="#fire-system" class="text-gray-400 hover:text-white transition">أنظمة الإطفاء</a>
+                        </li>
+                        <li><a href="#saudi-code" class="text-gray-400 hover:text-white transition">كود البناء
+                                السعودي</a></li>
+                        <li><a href="#training" class="text-gray-400 hover:text-white transition">التدريب والتأهيل</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">تواصل معنا</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt ml-2"></i>
+                            الرياض، المملكة العربية السعودية
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone ml-2"></i>
+                            <a href="tel:0597212027" class="hover:text-white transition">0597212027</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope ml-2"></i>
+                            <a href="mailto:info@nazrat-ibda.com"
+                                class="hover:text-white transition">info@nazrat-ibda.com</a>
+                        </li>
+                    </ul>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition ml-3">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- حقوق النشر -->
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-400 text-sm">
+                <p>© 2025 جميع الحقوق محفوظة لشركة نظرة الإبداع</p>
+                <p class="mt-1">تصميم وتطوير بواسطة <a href="#" class="text-[#b10f2e] hover:underline">فريق الإبداع</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // القائمة المنسدلة للجوال
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // تتبع التمرير وشريط التقدم
+        window.addEventListener('scroll', function() {
+            const winHeight = window.innerHeight;
+            const docHeight = document.documentElement.scrollHeight;
+            const scrollTop = window.pageYOffset;
+            const trackLength = docHeight - winHeight;
+            const progress = Math.floor(scrollTop / trackLength * 100);
+            
+            document.getElementById('progress-fill').style.width = progress + '%';
+            
+            // تحديث مؤشر الأقسام
+            const sections = document.querySelectorAll('section[id]');
+            const indicatorDots = document.querySelectorAll('.indicator-dot');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.clientHeight;
+                if(scrollTop >= sectionTop && scrollTop < sectionTop + sectionHeight) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            indicatorDots.forEach(dot => {
+                dot.classList.remove('active');
+                if(dot.getAttribute('data-section') === currentSection) {
+                    dot.classList.add('active');
+                }
+            });
+        });
+
+        // التنقل عبر مؤشر الأقسام
+        document.querySelectorAll('.indicator-dot').forEach(dot => {
+            dot.addEventListener('click', function() {
+                const sectionId = this.getAttribute('data-section');
+                const section = document.getElementById(sectionId);
+                if(section) {
+                    window.scrollTo({
+                        top: section.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

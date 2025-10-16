@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أنظمة إطفاء الحريق المعتمدة في الرياض - خدمات شاملة للسلامة والحماية من الحرائق</title>
+    <meta name="description" content="شركة رائدة في تركيب وصيانة أنظمة إطفاء الحريق المعتمدة في الرياض. نوفر حلول متكاملة لأنظمة الإنذار، طفايات الحريق، شبكات الرش الآلي، وأنظمة الغازات وفق معايير الدفاع المدني السعودي">
+    <meta name="keywords" content="أنظمة إطفاء الحريق الرياض, تركيب أنظمة إنذار الحريق الرياض, صيانة طفايات الحريق الرياض, شهادة الدفاع المدني الرياض, أنظمة السلامة الرياض, شبكات الإطفاء الرياض, أنظمة الرش الآلي الرياض, أنظمة الغازات الرياض">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="شركة أنظمة إطفاء الحريق الرياض">
+    <link rel="canonical" href="https://nazretelebdaa.com/fire-extinguishers/index.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="أنظمة إطفاء الحريق المعتمدة في الرياض - حماية شاملة للمنشآت">
+    <meta property="og:description" content="خدمات متكاملة لتركيب وصيانة أنظمة إطفاء الحريق وأنظمة الإنذار في الرياض وفق معايير الدفاع المدني">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_SA">
+    
+    <!-- Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts Arabic -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            line-height: 1.8;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #ff4757 0%, #be0c1b 100%);
+        }
+        .fire-gradient {
+            background: linear-gradient(135deg, #ff6b6b 0%, #be0c1b 50%, #ff4757 100%);
+        }
+        .safety-gradient {
+            background: linear-gradient(135deg, #44a08d 0%, #4ecdc4 100%);
+        }
+        .service-card {
+            transition: all 0.3s ease;
+            border: 1px solid #e2e8f0;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .icon-bounce {
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 53%, 80%, 100% {
+                transform: translate3d(0,0,0);
+            }
+            40%, 43% {
+                transform: translate3d(0,-8px,0);
+            }
+            70% {
+                transform: translate3d(0,-4px,0);
+            }
+            90% {
+                transform: translate3d(0,-2px,0);
+            }
+        }
+        .section-divider {
+            background: linear-gradient(90deg, transparent, #e2e8f0, transparent);
+            height: 1px;
+            margin: 3rem 0;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <!-- Navbar Container -->
+    <nav class="bg-white shadow-md py-4 px-4 sm:px-6 lg:px-8 sticky top-0 z-50">
+      <div class="container mx-auto">
+          <div class="flex justify-between items-center">
+              <!-- Logo and Site Name -->
+              <a href="https://nazretelebdaa.com/index.html" class="flex items-center" aria-label="Go to Home" title="Go to Home" >
+                  <img src="https://nazretelebdaa.com/assets/img/icon.webp" alt="logo" class="h-10 w-10 ml-2" >
+                  <span class="text-xl font-bold text-gray-800" >شركة نظرة الإبداع لأنظمة السلامة</span>
+              </a>
+              
+              <!-- Navigation Links -->
+              <div class="hidden md:flex space-x-8 space-x-reverse">
+                  <a href="https://nazretelebdaa.com/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Home" title="Go to Home">الرئيسية</a>
+                  <a href="https://nazretelebdaa.com/index.html#about" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to About" title="Go to About">من نحن</a>
+                  <a href="https://nazretelebdaa.com/services/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Services" title="Go to Services">خدماتنا</a>
+                  <a href="https://nazretelebdaa.com/consultation/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Consultation" title="Go to Consultation">ارشادات</a>
+                  <!-- Blog Dropdown (Desktop) -->
+                  <div class="relative" x-data="{ open: false }" @keydown.escape="open = false">
+                      <button @click="open = !open" class="flex items-center text-gray-700 hover:text-red-600 font-medium focus:outline-none" :class="{ 'text-red-600': open }" aria-label="Open Blog Menu" title="Open Blog Menu" :aria-expanded="open">
+                          <span>المدونة</span>
+                          <svg class="w-4 h-4 mr-1 transition-transform duration-200" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                          </svg>
+                      </button>
+                      <div x-show="open" 
+                           x-transition:enter="transition ease-out duration-100" 
+                           x-transition:enter-start="opacity-0 scale-95" 
+                           x-transition:enter-end="opacity-100 scale-100" 
+                           x-transition:leave="transition ease-in duration-75" 
+                           x-transition:leave-start="opacity-100 scale-100" 
+                           x-transition:leave-end="opacity-0 scale-95"
+                           class="absolute right-0 mt-2 w-72 origin-top-right bg-white rounded-md shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none z-50 max-h-96 overflow-y-auto"
+                           @click.away="open = false"
+                           x-ref="dropdown">
+                          <div class="py-1 text-right" role="menu" aria-orientation="vertical" aria-labelledby="blog-menu-button">
+                              <a href="https://nazretelebdaa.com/blog/index.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Blog Main Page" aria-label="Go to Blog Main Page">صفحة المدونة الرئيسية</a>
+                              <a href="https://nazretelebdaa.com/blog/civil_defense_requirements_article.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Civil Defense Requirements Article" aria-label="Go to Civil Defense Requirements Article">متطلبات الدفاع المدني</a>
+                              <a href="https://nazretelebdaa.com/blog/enhanced_fire_safety_page.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Enhanced Fire Safety Page" aria-label="Go to Enhanced Fire Safety Page">تعزيز السلامة من الحرائق</a>
+                              <a href="https://nazretelebdaa.com/blog/fire_blog/article_1.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Article 1" aria-label="Go to Article 1">مقالة المدونة 1</a>
+                              <a href="https://nazretelebdaa.com/blog/fire_blog/article_2.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Article 2" aria-label="Go to Article 2">مقالة المدونة 2</a>
+                              <a href="https://nazretelebdaa.com/blog/fire_code.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Fire Code" aria-label="Go to Fire Code">كود الحريق السعودي</a>
+                              <a href="https://nazretelebdaa.com/blog/fire_extinguishing_systems_article.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Fire Extinguishing Systems Article" aria-label="Go to Fire Extinguishing Systems Article">أنظمة إطفاء الحريق</a>
+                              <!-- <a href="https://nazretelebdaa.com/blog/fire_updates.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Fire Updates" aria-label="Go to Fire Updates">آخر تحديثات السلامة</a> -->
+                              <a href="https://nazretelebdaa.com/blog/how-to-supervise-fire-protection-systems.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to How To Supervise Fire Protection Systems" aria-label="Go to How To Supervise Fire Protection Systems">الإشراف على أنظمة الحماية</a>
+                              <a href="https://nazretelebdaa.com/blog/what-is-a-fire-safety-plan.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to What Is A Fire Safety Plan" aria-label="Go to What Is A Fire Safety Plan">ما هي خطة السلامة من الحرائق؟</a>
+                              <a href="https://nazretelebdaa.com/blog/analtics_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Statistics for Fire Fighting Systems" aria-label="Go to Statistics for Fire Fighting Systems">إحصائيات أنظمة مكافحة الحريق</a>
+                              <a href="https://nazretelebdaa.com/blog/updated_fire_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Advanced Early Warning Systems" aria-label="Go to Advanced Early Warning Systems">تقنيات الإنذار المبكر</a>
+                              <a href="https://nazretelebdaa.com/blog/gholf_saftey_report.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">تقرير السلامة في الخليج</a>
+                          </div>
+                      </div>
+                  </div>
+                  <a href="https://nazretelebdaa.com/companies/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Companies" title="Go to Companies">الشركات</a>
+                  <a href="https://nazretelebdaa.com/services/gifts/" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Gifts" title="Go to Gifts">الهدايا</a>
+                  <a href="/articles" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Articles" title="Go to Articles">خدمات عامة</a>
+              </div>
+              
+              <!-- Contact Button -->
+              <a href="https://api.whatsapp.com/send/?phone=966597212027&text&type=phone_number&app_absent=0" class="hidden md:block bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded-lg transition" aria-label="Go to Contact" title="Go to Contact">
+                  <i class="fas fa-phone-alt ml-1"></i>اتصل بنا
+              </a>
+              
+              <!-- Mobile Menu Button -->
+              <div class="md:hidden">
+                  <button id="mobile-menu-button" class="text-gray-700 hover:text-red-600 focus:outline-none">
+                      <i class="fas fa-bars text-2xl"></i>
+                  </button>
+              </div>
+          </div>
+          
+          <!-- Mobile Menu (Hidden by default) -->
+          <div id="mobile-menu" class="hidden md:hidden mt-4 bg-gray-50 rounded-lg p-4">
+              <div class="flex flex-col space-y-3">
+                  <a href="https://nazretelebdaa.com/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Home" title="Go to Home">الرئيسية</a>
+                  <a href="https://nazretelebdaa.com/index.html#about" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to About" title="Go to About">من نحن</a>
+                  <a href="https://nazretelebdaa.com/services/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Services" title="Go to Services">خدماتنا</a>
+                  <a href="https://nazretelebdaa.com/consultation/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Consultation" title="Go to Consultation">ارشادات</a>
+                  <!-- Mobile Blog Dropdown -->
+                  <div class="w-full" x-data="{ open: false }" @keydown.escape="open = false">
+                      <button @click="open = !open" class="w-full text-gray-700 hover:text-red-600 font-medium flex justify-between items-center py-2" aria-label="Open Blog Menu" title="Open Blog Menu" :aria-expanded="open">
+                          <span>المدونة</span>
+                          <svg class="ml-1 h-5 w-5 transform transition-transform duration-200" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                          </svg>
+                      </button>
+                      <div x-show="open" 
+                           x-transition:enter="transition ease-out duration-100" 
+                           x-transition:enter-start="opacity-0 scale-95" 
+                           x-transition:enter-end="opacity-100 scale-100" 
+                           x-transition:leave="transition ease-in duration-75" 
+                           x-transition:leave-start="opacity-100 scale-100" 
+                           x-transition:leave-end="opacity-0 scale-95"
+                           class="mt-1 space-y-1 pl-4 text-right"
+                           @click.away="open = false"
+                           x-ref="dropdown">
+                          <a href="https://nazretelebdaa.com/blog/index.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Blog Main Page" aria-label="Go to Blog Main Page">صفحة المدونة الرئيسية</a>
+                          <a href="https://nazretelebdaa.com/blog/civil_defense_requirements_article.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Civil Defense Requirements Article" aria-label="Go to Civil Defense Requirements Article">متطلبات الدفاع المدني</a>
+                          <a href="https://nazretelebdaa.com/blog/enhanced_fire_safety_page.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Enhanced Fire Safety Page" aria-label="Go to Enhanced Fire Safety Page">تعزيز السلامة من الحرائق</a>
+                          <a href="https://nazretelebdaa.com/blog/fire_blog/article_1.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Article 1" aria-label="Go to Article 1">مقالة المدونة 1</a>
+                          <a href="https://nazretelebdaa.com/blog/fire_blog/article_2.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Article 2" aria-label="Go to Article 2">مقالة المدونة 2</a>
+                          <a href="https://nazretelebdaa.com/blog/fire_code.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Fire Code" aria-label="Go to Fire Code">كود الحريق السعودي</a>
+                          <a href="https://nazretelebdaa.com/blog/fire_extinguishing_systems_article.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Fire Extinguishing Systems Article" aria-label="Go to Fire Extinguishing Systems Article">أنظمة إطفاء الحريق</a>
+                          <!-- <a href="/blog/fire_updates.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Fire Updates">آخر تحديثات السلامة</a> -->
+                          <a href="https://nazretelebdaa.com/blog/how-to-supervise-fire-protection-systems.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to How To Supervise Fire Protection Systems" aria-label="Go to How To Supervise Fire Protection Systems">الإشراف على أنظمة الحماية</a>
+                          <a href="https://nazretelebdaa.com/blog/what-is-a-fire-safety-plan.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to What Is A Fire Safety Plan" aria-label="Go to What Is A Fire Safety Plan">ما هي خطة السلامة من الحرائق؟</a>
+                          <a href="https://nazretelebdaa.com/blog/analtics_system.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Statistics for Fire Fighting Systems" aria-label="Go to Statistics for Fire Fighting Systems">إحصائيات أنظمة مكافحة الحريق</a>
+                          <a href="https://nazretelebdaa.com/blog/updated_fire_system.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Advanced Early Warning Systems" aria-label="Go to Advanced Early Warning Systems">تقنيات الإنذار المبكر</a>
+                          <a href="https://nazretelebdaa.com/blog/gholf_saftey_report.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">تقرير السلامة في الخليج</a>
+                      </div>
+                  </div>
+                  <a href="https://nazretelebdaa.com/companies/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Companies" title="Go to Companies">الشركات</a>
+                  <a href="https://nazretelebdaa.com/services/gifts/" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Gifts" title="Go to Gifts">الهدايا</a>
+                  <a href="https://nazretelebdaa.com/services/articles" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Articles" title="Go to Articles">خدمات عامة</a>
+              </div>
+          </div>
+      </div>
+  <!-- Alpine.js -->
+  <script src="https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.8.2/dist/alpine.min.js" defer></script>
+  
+  <script src="../js/navbar.js"></script>
+  </nav>
+    <!-- Header Section -->
+    <header class="gradient-bg text-white py-16 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                أنظمة إطفاء الحريق المعتمدة في الرياض
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-4xl mx-auto leading-relaxed">
+                شركة متخصصة في توفير حلول متكاملة لأنظمة السلامة وإطفاء الحريق المعتمدة وفق معايير الدفاع المدني السعودي لحماية منشأتك بأعلى مستويات الجودة والأمان
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto mt-12">
+                <div class="bg-white bg-opacity-20 rounded-lg p-6 backdrop-blur-sm">
+                    <i class="fas fa-fire-extinguisher text-4xl mb-4 icon-bounce"></i>
+                    <h3 class="text-xl font-bold mb-2">معتمدة من الدفاع المدني</h3>
+                    <p>جميع أنظمتنا معتمدة وتلتزم بمعايير السلامة السعودية</p>
+                </div>
+                <div class="bg-white bg-opacity-20 rounded-lg p-6 backdrop-blur-sm">
+                    <i class="fas fa-shield-alt text-4xl mb-4 icon-bounce"></i>
+                    <h3 class="text-xl font-bold mb-2">حماية شاملة</h3>
+                    <p>حلول متكاملة لجميع أنواع المنشآت والمباني</p>
+                </div>
+                <div class="bg-white bg-opacity-20 rounded-lg p-6 backdrop-blur-sm">
+                    <i class="fas fa-tools text-4xl mb-4 icon-bounce"></i>
+                    <h3 class="text-xl font-bold mb-2">خدمة متكاملة</h3>
+                    <p>من التصميم والتركيب إلى الصيانة والدعم الفني</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 py-16">
+
+        <!-- Services Overview -->
+        <section class="mb-20">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-6 text-gray-800">خدماتنا الشاملة لأنظمة الحماية من الحرائق</h2>
+                <p class="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+                    نقدم مجموعة واسعة من الخدمات المتخصصة في أنظمة إطفاء الحريق والسلامة، مصممة لتلبية احتياجات جميع أنواع المنشآت في الرياض
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="service-card bg-white rounded-xl p-8 shadow-lg">
+                    <div class="fire-gradient w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-fire-extinguisher text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center text-gray-800">أنظمة إطفاء الحريق المعتمدة</h3>
+                    <p class="text-gray-700 text-center mb-4 leading-relaxed">
+                        تركيب وصيانة أنظمة إطفاء الحريق المعتمدة من الدفاع المدني السعودي لضمان أعلى مستويات الحماية والسلامة
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>تصميم مخصص حسب نوع المبنى</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>مواد عالية الجودة ومقاومة للحريق</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>اختبارات دورية للأداء</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>ضمان شامل وخدمة ما بعد البيع</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card bg-white rounded-xl p-8 shadow-lg">
+                    <div class="safety-gradient w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-bell text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center text-gray-800">تركيب أنظمة إنذار الحريق</h3>
+                    <p class="text-gray-700 text-center mb-4 leading-relaxed">
+                        أنظمة إنذار ذكية وحديثة للكشف المبكر عن الحرائق مع إنذارات صوتية ومرئية فورية
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>كاشفات دخان وحرارة متطورة</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>لوحات تحكم ذكية</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>ربط مع غرفة العمليات</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>أجهزة إنذار يدوية</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card bg-white rounded-xl p-8 shadow-lg">
+                    <div class="gradient-bg w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-wrench text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center text-gray-800">صيانة طفايات الحريق</h3>
+                    <p class="text-gray-700 text-center mb-4 leading-relaxed">
+                        خدمات صيانة دورية وشاملة لطفايات الحريق لضمان جاهزيتها الكاملة في حالات الطوارئ
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>فحص دوري شهري وسنوي</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>اختبار الضغط والمواد</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>استبدال المواد المنتهية الصلاحية</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>تقارير فنية مفصلة</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card bg-white rounded-xl p-8 shadow-lg">
+                    <div class="fire-gradient w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-truck-loading text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center text-gray-800">توريد وتركيب أنظمة السلامة</h3>
+                    <p class="text-gray-700 text-center mb-4 leading-relaxed">
+                        توريد وتركيب أحدث أنظمة السلامة والإطفاء للمباني والشركات والمطاعم مع التوافق التام لمعايير الدفاع المدني
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>أنظمة إطفاء متنوعة</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>معدات سلامة شاملة</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>لافتات وعلامات السلامة</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>مخارج الطوارئ والإضاءة</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card bg-white rounded-xl p-8 shadow-lg">
+                    <div class="safety-gradient w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-certificate text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center text-gray-800">شهادة الدفاع المدني</h3>
+                    <p class="text-gray-700 text-center mb-4 leading-relaxed">
+                        نوفر جميع متطلبات الدفاع المدني من أنظمة الإطفاء والإنذار حتى إصدار الشهادات بسرعة وسهولة
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>استشارة فنية مجانية</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>تجهيز الوثائق المطلوبة</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>متابعة إجراءات الاعتماد</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>تسليم الشهادة في الموعد</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card bg-white rounded-xl p-8 shadow-lg">
+                    <div class="gradient-bg w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-network-wired text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center text-gray-800">تركيب شبكات الإطفاء</h3>
+                    <p class="text-gray-700 text-center mb-4 leading-relaxed">
+                        خدمات تركيب شبكات الإطفاء بجودة عالية لتأمين المنشآت والمصانع ضد مخاطر الحريق
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>شبكات أنابيب مقاومة للحريق</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>صمامات تحكم ذكية</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>مضخات عالية الضغط</li>
+                        <li class="flex items-start"><i class="fas fa-check text-red-500 ml-2 mt-1"></i>خزانات مياه احتياطية</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Advanced Systems Section -->
+        <section class="mb-20">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">الأنظمة المتقدمة والمتخصصة</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Sprinkler Systems -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl border border-gray-200">
+                    <div class="safety-gradient w-20 h-20 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-shower text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800">صيانة أنظمة الرش الآلي في الرياض</h3>
+                    <p class="text-gray-700 mb-6 text-lg leading-relaxed">
+                        نقدم خدمات صيانة دورية وشاملة لأنظمة الرش الآلي لضمان عملها بكفاءة عالية وقت الحاجة. هذه الأنظمة حيوية في الكشف المبكر وإخماد الحرائق تلقائياً.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-xl mb-3 text-red-600">المشاكل الشائعة في أنظمة الرش الآلي:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 ml-2 mt-1"></i>انسداد الرؤوس بسبب الأتربة والغبار</li>
+                                <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 ml-2 mt-1"></i>تآكل الأنابيب والوصلات</li>
+                                <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 ml-2 mt-1"></i>انخفاض ضغط المياه في النظام</li>
+                                <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 ml-2 mt-1"></i>عطل في صمامات التحكم الرئيسية</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-xl mb-3 text-red-600">حلولنا المتخصصة:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-check-circle text-red-500 ml-2 mt-1"></i>تنظيف شامل لرؤوس الرش وإزالة الانسدادات</li>
+                                <li class="flex items-start"><i class="fas fa-check-circle text-red-500 ml-2 mt-1"></i>فحص دوري للأنابيب واستبدال التالف منها</li>
+                                <li class="flex items-start"><i class="fas fa-check-circle text-red-500 ml-2 mt-1"></i>اختبار ضغط النظام وضبط المضخات</li>
+                                <li class="flex items-start"><i class="fas fa-check-circle text-red-500 ml-2 mt-1"></i>صيانة وإعايرة صمامات التحكم</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gas Systems -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl border border-gray-200">
+                    <div class="fire-gradient w-20 h-20 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-wind text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800">تركيب أنظمة الغازات في الرياض</h3>
+                    <p class="text-gray-700 mb-6 text-lg leading-relaxed">
+                        خدمات تركيب وصيانة أنظمة إطفاء الحريق بالغاز وفق أعلى المعايير العالمية، مناسبة للمناطق الحساسة مثل مراكز البيانات وغرف الخوادم.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-xl mb-3 text-red-600">أنواع أنظمة الغازات المتوفرة:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-atom text-red-500 ml-2 mt-1"></i>نظام FM-200 للمناطق الحساسة</li>
+                                <li class="flex items-start"><i class="fas fa-atom text-red-500 ml-2 mt-1"></i>نظام CO2 للمعدات الكهربائية</li>
+                                <li class="flex items-start"><i class="fas fa-atom text-red-500 ml-2 mt-1"></i>نظام Novec 1230 صديق البيئة</li>
+                                <li class="flex items-start"><i class="fas fa-atom text-red-500 ml-2 mt-1"></i>نظام الأرجون للحماية الطبيعية</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-xl mb-3 text-gray-800">المناطق المناسبة للأنظمة الغازية:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-server text-gray-700 ml-2 mt-1"></i>مراكز البيانات وغرف الخوادم</li>
+                                <li class="flex items-start"><i class="fas fa-desktop text-gray-700 ml-2 mt-1"></i>غرف التحكم والمعدات الإلكترونية</li>
+                                <li class="flex items-start"><i class="fas fa-flask text-gray-700 ml-2 mt-1"></i>المختبرات الطبية والكيميائية</li>
+                                <li class="flex items-start"><i class="fas fa-file-archive text-gray-700 ml-2 mt-1"></i>أرشيف الوثائق والمكتبات</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Specialized Applications -->
+        <section class="mb-20">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">تطبيقات متخصصة لأنظمة الإطفاء</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+                <!-- Gas Extension Systems -->
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-100 rounded-2xl p-8 shadow-xl">
+                    <div class="gradient-bg w-20 h-20 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-gas-pump text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800">تمديد أنظمة الإطفاء بالغاز في الرياض</h3>
+                    <p class="text-gray-700 mb-6 text-lg leading-relaxed">
+                        نوفر خدمات تمديد وتركيب أنظمة الإطفاء بالغاز المتقدمة لمراكز البيانات، المطابخ التجارية، وغرف السيرفرات لضمان الأمان التام دون الإضرار بالمعدات الحساسة.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <h4 class="font-bold text-lg mb-2 text-indigo-600">مراحل التمديد:</h4>
+                            <ol class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="bg-indigo-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold ml-2 mt-0.5">1</span>دراسة هندسية شاملة للموقع</li>
+                                <li class="flex items-start"><span class="bg-indigo-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold ml-2 mt-0.5">2</span>حساب كمية الغاز المطلوبة</li>
+                                <li class="flex items-start"><span class="bg-indigo-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold ml-2 mt-0.5">3</span>تركيب شبكة التوزيع والأنابيب</li>
+                                <li class="flex items-start"><span class="bg-indigo-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold ml-2 mt-0.5">4</span>ربط النظام بأجهزة الكشف والإنذار</li>
+                                <li class="flex items-start"><span class="bg-indigo-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold ml-2 mt-0.5">5</span>اختبار شامل وتشغيل تجريبي</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant Systems -->
+                <div class="bg-gradient-to-br from-red-50 to-orange-100 rounded-2xl p-8 shadow-xl">
+                    <div class="fire-gradient w-20 h-20 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-utensils text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800">تركيب أنظمة إطفاء للمطاعم في الرياض</h3>
+                    <p class="text-gray-700 mb-6 text-lg leading-relaxed">
+                        حلول متكاملة ومتخصصة لتركيب أنظمة إطفاء الحريق للمطاعم والمطابخ التجارية، توفر حماية فعالة وسرعة استجابة عالية وقت الطوارئ مع مراعاة طبيعة العمل في المطابخ.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <h4 class="font-bold text-lg mb-3 text-red-600">تحديات المطابخ التجارية:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-flame text-red-500 ml-2 mt-1"></i>حرائق الزيوت والدهون عالية الحرارة</li>
+                                <li class="flex items-start"><i class="fas fa-cloud text-red-500 ml-2 mt-1"></i>الدخان الكثيف والبخار</li>
+                                <li class="flex items-start"><i class="fas fa-thermometer-three-quarters text-red-500 ml-2 mt-1"></i>درجات حرارة مرتفعة مستمرة</li>
+                                <li class="flex items-start"><i class="fas fa-fire text-red-500 ml-2 mt-1"></i>مصادر إشعال متعددة ومستمرة</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-lg mb-3 text-red-600">أنظمة الحماية المتخصصة:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-shield-alt text-red-500 ml-2 mt-1"></i>أنظمة إطفاء كيميائية رطبة</li>
+                                <li class="flex items-start"><i class="fas fa-wind text-red-500 ml-2 mt-1"></i>شفاطات ذكية مقاومة للحريق</li>
+                                <li class="flex items-start"><i class="fas fa-eye text-red-500 ml-2 mt-1"></i>كاشفات حرارة متخصصة للمطابخ</li>
+                                <li class="flex items-start"><i class="fas fa-hand-paper text-red-500 ml-2 mt-1"></i>أزرار إطفاء يدوية سريعة</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Technical Guidelines Section -->
+        <section class="mb-20">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-6 text-gray-800">الإرشادات الفنية والمعايير المعتمدة</h2>
+                <p class="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+                    دليل شامل للمعايير الفنية ومتطلبات الدفاع المدني السعودي لأنظمة السلامة وإطفاء الحريق
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <!-- Civil Defense Standards -->
+                <div class="bg-white rounded-xl p-8 shadow-lg border-l-4 border-red-500">
+                    <h3 class="text-2xl font-bold mb-6 text-gray-800">معايير الدفاع المدني السعودي</h3>
+                    <div class="space-y-4">
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-lg mb-2 text-red-700">المتطلبات الأساسية:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-certificate text-red-500 ml-2 mt-1"></i>شهادات اعتماد للمواد والمعدات</li>
+                                <li class="flex items-start"><i class="fas fa-ruler-combined text-red-500 ml-2 mt-1"></i>مسافات آمنة بين أجهزة الإطفاء</li>
+                                <li class="flex items-start"><i class="fas fa-clock text-red-500 ml-2 mt-1"></i>زمن استجابة لا يتجاوز 30 ثانية</li>
+                                <li class="flex items-start"><i class="fas fa-users text-red-500 ml-2 mt-1"></i>تدريب المستخدمين والعاملين</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-lg mb-2 text-gray-700">التفتيش الدوري:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-calendar-check text-red-500 ml-2 mt-1"></i>فحص شهري للطفايات والأجهزة</li>
+                                <li class="flex items-start"><i class="fas fa-calendar-alt text-red-500 ml-2 mt-1"></i>اختبار سنوي شامل للأنظمة</li>
+                                <li class="flex items-start"><i class="fas fa-file-alt text-red-500 ml-2 mt-1"></i>توثيق جميع أعمال الصيانة</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Installation Guidelines -->
+                <div class="bg-white rounded-xl p-8 shadow-lg border-l-4 border-red-500">
+                    <h3 class="text-2xl font-bold mb-6 text-gray-800">إرشادات التركيب والصيانة</h3>
+                    <div class="space-y-4">
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-lg mb-2 text-red-700">خطوات التركيب الصحيح:</h4>
+                            <ol class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold ml-2 mt-0.5">1</span>دراسة المخططات الهندسية</li>
+                                <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold ml-2 mt-0.5">2</span>تحديد مواقع التركيب المثلى</li>
+                                <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold ml-2 mt-0.5">3</span>تنفيذ الأعمال وفق المعايير</li>
+                                <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold ml-2 mt-0.5">4</span>اختبار شامل قبل التسليم</li>
+                            </ol>
+                        </div>
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-lg mb-2 text-red-700">نصائح هامة:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 ml-2 mt-1"></i>تجنب التعرض لدرجات حرارة عالية</li>
+                                <li class="flex items-start"><i class="fas fa-shield-alt text-red-500 ml-2 mt-1"></i>حماية من الرطوبة والغبار</li>
+                                <li class="flex items-start"><i class="fas fa-wrench text-red-500 ml-2 mt-1"></i>صيانة دورية كل 6 أشهر</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Comprehensive Guide to Fire Extinguisher Types -->
+    <section class="mb-20">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-6 text-gray-800">دليل شامل لأنواع طفايات الحريق</h2>
+                <p class="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">كل ما تحتاج لمعرفته حول أنواع طفايات الحريق المختلفة، استخداماتها، وتصنيفاتها حسب معايير السلامة المعتمدة.</p>
+            </div>
+
+            <div class="article-content bg-white p-8 rounded-lg shadow-lg">
+                <!-- Introduction -->
+                <div class="article-section mb-12">
+                    <p class="text-lg text-gray-700 leading-loose">
+                        تعد طفايات الحريق من أهم أدوات السلامة والحماية من الحريق في أي منشأة. تعرف على أنواع طفايات الحريق المختلفة واستخداماتها وفق اشتراطات الدفاع المدني السعودي، وكيفية اختيار النوع المناسب لحماية منشأتك.
+                    </p>
+                </div>
+
+                <!-- Fire Classes -->
+                <div class="article-section mb-12" id="fire-classes">
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800 border-b-2 border-red-600 pb-2">تصنيفات الحرائق</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Class A -->
+                        <div class="p-6 bg-gray-50 rounded-lg text-center">
+                            <div class="text-4xl text-red-600 mb-4"><i class="fas fa-tree"></i></div>
+                            <h4 class="text-xl font-semibold mb-2">حرائق الفئة A</h4>
+                            <p class="text-gray-700">حرائق المواد الصلبة مثل الخشب والورق والقماش.</p>
+                        </div>
+                        <!-- Class B -->
+                        <div class="p-6 bg-gray-50 rounded-lg text-center">
+                            <div class="text-4xl text-red-600 mb-4"><i class="fas fa-tint"></i></div>
+                            <h4 class="text-xl font-semibold mb-2">حرائق الفئة B</h4>
+                            <p class="text-gray-700">حرائق السوائل القابلة للاشتعال مثل البنزين والزيوت.</p>
+                        </div>
+                        <!-- Class C -->
+                        <div class="p-6 bg-gray-50 rounded-lg text-center">
+                            <div class="text-4xl text-red-600 mb-4"><i class="fas fa-bolt"></i></div>
+                            <h4 class="text-xl font-semibold mb-2">حرائق الفئة C</h4>
+                            <p class="text-gray-700">حرائق الكهرباء والأجهزة الإلكترونية.</p>
+                        </div>
+                        <!-- Class D -->
+                        <div class="p-6 bg-gray-50 rounded-lg text-center">
+                            <div class="text-4xl text-red-600 mb-4"><i class="fas fa-cogs"></i></div>
+                            <h4 class="text-xl font-semibold mb-2">حرائق الفئة D</h4>
+                            <p class="text-gray-700">حرائق المعادن القابلة للاشتعال.</p>
+                        </div>
+                        <!-- Class F -->
+                        <div class="p-6 bg-gray-50 rounded-lg text-center">
+                            <div class="text-4xl text-red-600 mb-4"><i class="fas fa-utensils"></i></div>
+                            <h4 class="text-xl font-semibold mb-2">حرائق الفئة F</h4>
+                            <p class="text-gray-700">حرائق الزيوت والدهون في المطابخ.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Extinguisher Types -->
+                <div class="article-section">
+                    <h3 class="text-3xl font-bold mb-8 text-gray-800 border-b-2 border-red-600 pb-2">أنواع طفايات الحريق</h3>
+                    
+                    <!-- Water Extinguishers -->
+                    <div class="mb-10 p-6 border-r-4 border-red-600 bg-gray-50 rounded-lg">
+                        <h4 class="text-2xl font-semibold mb-3 text-red-700">طفايات الحريق المائية</h4>
+                        <p class="text-gray-700 mb-4">مناسبة لحرائق المواد الصلبة (الفئة A). تعمل عن طريق تبريد المادة المحترقة.</p>
+                        <div class="p-4 bg-yellow-100 border-r-4 border-yellow-500 text-yellow-800 rounded">
+                            <strong>تحذير:</strong> لا تستخدم مع حرائق الكهرباء أو الزيوت.
+                        </div>
+                    </div>
+
+                    <!-- Foam Extinguishers -->
+                    <div class="mb-10 p-6 border-r-4 border-red-600 bg-gray-50 rounded-lg">
+                        <h4 class="text-2xl font-semibold mb-3 text-red-700">طفايات الحريق بالرغوة</h4>
+                        <p class="text-gray-700">فعالة لحرائق المواد الصلبة والسوائل القابلة للاشتعال (الفئة A و B). تعمل على عزل الأكسجين عن المادة المحترقة.</p>
+                    </div>
+
+                    <!-- Powder Extinguishers -->
+                    <div class="mb-10 p-6 border-r-4 border-red-600 bg-gray-50 rounded-lg">
+                        <h4 class="text-2xl font-semibold mb-3 text-red-700">طفايات الحريق بالبودرة</h4>
+                        <p class="text-gray-700">متعددة الاستخدامات ومناسبة لمعظم أنواع الحرائق (الفئة A, B, C). تعتبر الخيار الأكثر شيوعًا.</p>
+                    </div>
+
+                    <!-- CO2 Extinguishers -->
+                    <div class="mb-10 p-6 border-r-4 border-red-600 bg-gray-50 rounded-lg">
+                        <h4 class="text-2xl font-semibold mb-3 text-red-700">طفايات الحريق بثاني أكسيد الكربون</h4>
+                        <p class="text-gray-700">مثالية لحرائق الكهرباء والأجهزة الإلكترونية (الفئة B و C) لأنها لا تترك أي بقايا.</p>
+                    </div>
+
+                    <!-- Wet Chemical Extinguishers -->
+                    <div class="p-6 border-r-4 border-red-600 bg-gray-50 rounded-lg">
+                        <h4 class="text-2xl font-semibold mb-3 text-red-700">طفايات الحريق الكيميائية الرطبة</h4>
+                        <p class="text-gray-700">مصممة خصيصًا لحرائق زيوت الطهي والدهون في المطابخ (الفئة F).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem-Solution Analysis -->
+        <section class="mb-20">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-6 text-gray-800">تحليل المشاكل والحلول الفنية</h2>
+                <p class="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+                    دراسة تفصيلية للتحديات الشائعة في أنظمة إطفاء الحريق وحلولها العملية المجربة
+                </p>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Problem 1: System Failure -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl border border-gray-200">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <div class="bg-red-50 p-6 rounded-xl border-l-4 border-red-500">
+                            <h3 class="text-2xl font-bold mb-4 text-red-700">المشكلة: فشل النظام وقت الحاجة</h3>
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-lg text-red-600">الأسباب الرئيسية:</h4>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li class="flex items-start"><i class="fas fa-times-circle text-red-500 ml-2 mt-1"></i>عدم الصيانة الدورية المنتظمة</li>
+                                    <li class="flex items-start"><i class="fas fa-times-circle text-red-500 ml-2 mt-1"></i>استخدام مواد غير معتمدة</li>
+                                    <li class="flex items-start"><i class="fas fa-times-circle text-red-500 ml-2 mt-1"></i>تركيب خاطئ للمكونات</li>
+                                    <li class="flex items-start"><i class="fas fa-times-circle text-red-500 ml-2 mt-1"></i>عدم اختبار النظام بانتظام</li>
+                                    <li class="flex items-start"><i class="fas fa-times-circle text-red-500 ml-2 mt-1"></i>تأثير العوامل البيئية القاسية</li>
+                                </ul>
+                                <div class="bg-red-100 p-4 rounded-lg mt-4">
+                                    <h5 class="font-bold text-red-700 mb-2">المخاطر المحتملة:</h5>
+                                    <p class="text-red-600 text-sm">عدم السيطرة على الحريق، انتشار الحريق للمناطق المجاورة، خسائر بشرية ومادية فادحة</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-red-50 p-6 rounded-xl border-l-4 border-red-500">
+                            <h3 class="text-2xl font-bold mb-4 text-red-700">الحل: برنامج صيانة متكامل</h3>
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-lg text-red-600">الحلول العملية:</h4>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li class="flex items-start"><i class="fas fa-check-circle text-red-500 ml-2 mt-1"></i>وضع جدول صيانة دوري محدد</li>
+                                    <li class="flex items-start"><i class="fas fa-check-circle text-red-500 ml-2 mt-1"></i>استخدام قطع غيار أصلية معتمدة</li>
+                                    <li class="flex items-start"><i class="fas fa-check-circle text-red-500 ml-2 mt-1"></i>تدريب فريق فني متخصص</li>
+                                    <li class="flex items-start"><i class="fas fa-check-circle text-red-500 ml-2 mt-1"></i>اختبارات دورية شاملة</li>
+                                    <li class="flex items-start"><i class="fas fa-check-circle text-red-500 ml-2 mt-1"></i>مراقبة عن بعد للأنظمة الذكية</li>
+                                </ul>
+                                <div class="bg-red-100 p-4 rounded-lg mt-4">
+                                    <h5 class="font-bold text-red-700 mb-2">النتائج المتوقعة:</h5>
+                                    <p class="text-red-600 text-sm">زيادة موثوقية النظام بنسبة 98%، تقليل أوقات التوقف، ضمان الاستجابة السريعة</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Problem 2: False Alarms -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl border border-gray-200">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <div class="bg-red-50 p-6 rounded-xl border-l-4 border-red-500">
+                            <h3 class="text-2xl font-bold mb-4 text-red-700">المشكلة: الإنذارات الكاذبة المتكررة</h3>
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-lg text-red-600">العوامل المسببة:</h4>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 ml-2 mt-1"></i>تراكم الغبار على أجهزة الكشف</li>
+                                    <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 ml-2 mt-1"></i>البخار من المطابخ والحمامات</li>
+                                    <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 ml-2 mt-1"></i>حساسية مفرطة لأجهزة الكشف</li>
+                                    <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 ml-2 mt-1"></i>التداخل الكهرومغناطيسي</li>
+                                    <li class="flex items-start"><i class="fas fa-exclamation-triangle text-red-500 ml-2 mt-1"></i>أجهزة كشف قديمة أو معطلة</li>
+                                </ul>
+                                <div class="bg-red-100 p-4 rounded-lg mt-4">
+                                    <h5 class="font-bold text-red-700 mb-2">التأثير السلبي:</h5>
+                                    <p class="text-red-600 text-sm">فقدان الثقة في النظام، إخلاء غير ضروري، تكاليف تشغيل إضافية، إجهاد نفسي للعاملين</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-red-50 p-6 rounded-xl border-l-4 border-red-500">
+                            <h3 class="text-2xl font-bold mb-4 text-red-700">الحل: تحسين نظام الكشف الذكي</h3>
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-lg text-red-600">الإجراءات التصحيحية:</h4>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li class="flex items-start"><i class="fas fa-cog text-red-500 ml-2 mt-1"></i>إعادة ضبط حساسية أجهزة الكشف</li>
+                                    <li class="flex items-start"><i class="fas fa-broom text-red-500 ml-2 mt-1"></i>تنظيف دوري لجميع أجهزة الكشف</li>
+                                    <li class="flex items-start"><i class="fas fa-microchip text-red-500 ml-2 mt-1"></i>ترقية لأجهزة كشف ذكية متطورة</li>
+                                    <li class="flex items-start"><i class="fas fa-map-marker-alt text-red-500 ml-2 mt-1"></i>إعادة توزيع أجهزة الكشف بذكاء</li>
+                                    <li class="flex items-start"><i class="fas fa-filter text-red-500 ml-2 mt-1"></i>تركيب فلاتر لتقليل التداخل</li>
+                                </ul>
+                                <div class="bg-red-100 p-4 rounded-lg mt-4">
+                                    <h5 class="font-bold text-red-700 mb-2">المميزات الجديدة:</h5>
+                                    <p class="text-red-600 text-sm">تقليل الإنذارات الكاذبة بنسبة 95%، كشف دقيق للحرائق الحقيقية، راحة نفسية للمستخدمين</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Problem 3: Compliance Issues -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl border border-gray-200">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <div class="bg-red-50 p-6 rounded-xl border-l-4 border-red-500">
+                            <h3 class="text-2xl font-bold mb-4 text-red-700">المشكلة: عدم الامتثال لمعايير السلامة</h3>
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-lg text-red-600">التحديات القانونية:</h4>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li class="flex items-start"><i class="fas fa-gavel text-red-500 ml-2 mt-1"></i>عدم مطابقة المعايير الوطنية</li>
+                                    <li class="flex items-start"><i class="fas fa-file-contract text-red-500 ml-2 mt-1"></i>نقص في الوثائق المطلوبة</li>
+                                    <li class="flex items-start"><i class="fas fa-calendar-times text-red-500 ml-2 mt-1"></i>تأخير في تجديد الشهادات</li>
+                                    <li class="flex items-start"><i class="fas fa-ban text-red-500 ml-2 mt-1"></i>استخدام معدات غير معتمدة</li>
+                                    <li class="flex items-start"><i class="fas fa-user-times text-red-500 ml-2 mt-1"></i>نقص في التدريب المعتمد</li>
+                                </ul>
+                                <div class="bg-red-100 p-4 rounded-lg mt-4">
+                                    <h5 class="font-bold text-red-700 mb-2">المخاطر القانونية:</h5>
+                                    <p class="text-red-600 text-sm">غرامات مالية، إغلاق المنشأة، مسؤولية قانونية في حالة الحوادث، فقدان التأمين</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-red-50 p-6 rounded-xl border-l-4 border-red-500">
+                            <h3 class="text-2xl font-bold mb-4 text-red-700">الحل: برنامج امتثال شامل</h3>
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-lg text-red-600">خطة التوافق:</h4>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li class="flex items-start"><i class="fas fa-clipboard-check text-red-500 ml-2 mt-1"></i>مراجعة شاملة للمتطلبات الحالية</li>
+                                    <li class="flex items-start"><i class="fas fa-sync-alt text-red-500 ml-2 mt-1"></i>تحديث الأنظمة حسب أحدث المعايير</li>
+                                    <li class="flex items-start"><i class="fas fa-certificate text-red-500 ml-2 mt-1"></i>الحصول على جميع الشهادات المطلوبة</li>
+                                    <li class="flex items-start"><i class="fas fa-graduation-cap text-red-500 ml-2 mt-1"></i>تدريب العاملين وإصدار شهادات</li>
+                                    <li class="flex items-start"><i class="fas fa-calendar-check text-red-500 ml-2 mt-1"></i>إعداد نظام تذكير للتجديد</li>
+                                </ul>
+                                <div class="bg-teal-100 p-4 rounded-lg mt-4">
+                                    <h5 class="font-bold text-red-700 mb-2">الفوائد المحققة:</h5>
+                                    <p class="text-red-600 text-sm">امتثال كامل للقوانين، حماية قانونية شاملة، سمعة ممتازة، تغطية تأمينية كاملة</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Maintenance Schedule Section -->
+        <section class="mb-20">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-6 text-gray-800">جدولة الصيانة الوقائية والإرشادات العملية</h2>
+                <p class="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+                    برنامج صيانة شامل ومجدول زمنياً لضمان أقصى كفاءة وأداء لأنظمة الحماية من الحرائق
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+                <!-- Monthly Maintenance -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl border border-red-200">
+                    <div class="bg-red-500 w-20 h-20 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-calendar-alt text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-center mb-6 text-red-700">الصيانة الشهرية</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-xl mb-3 text-red-700">فحص طفايات الحريق:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-search text-red-500 ml-2 mt-1"></i>فحص مؤشر الضغط والتأكد من المستوى الطبيعي</li>
+                                <li class="flex items-start"><i class="fas fa-eye text-red-500 ml-2 mt-1"></i>فحص بصري لحالة الخرطوم والصمامات</li>
+                                <li class="flex items-start"><i class="fas fa-weight text-red-500 ml-2 mt-1"></i>وزن الطفاية للتأكد من عدم التسرب</li>
+                                <li class="flex items-start"><i class="fas fa-tag text-red-500 ml-2 mt-1"></i>مراجعة تاريخ انتهاء الصلاحية</li>
+                                <li class="flex items-start"><i class="fas fa-map-marker-alt text-red-500 ml-2 mt-1"></i>التأكد من سهولة الوصول والرؤية</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-xl mb-3 text-gray-700">أنظمة الإنذار:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-volume-up text-red-500 ml-2 mt-1"></i>اختبار الأجراس والصفارات</li>
+                                <li class="flex items-start"><i class="fas fa-lightbulb text-red-500 ml-2 mt-1"></i>فحص الإضاءة التحذيرية</li>
+                                <li class="flex items-start"><i class="fas fa-battery-three-quarters text-red-500 ml-2 mt-1"></i>فحص مستوى البطاريات الاحتياطية</li>
+                                <li class="flex items-start"><i class="fas fa-hand-paper text-red-500 ml-2 mt-1"></i>اختبار أزرار الإنذار اليدوية</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Annual Maintenance -->
+                <div class="bg-white rounded-2xl p-8 shadow-xl border border-red-200">
+                    <div class="bg-red-500 w-20 h-20 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-calendar-check text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-center mb-6 text-red-700">الصيانة السنوية</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-xl mb-3 text-red-700">فحص شامل للأنظمة:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-tools text-red-500 ml-2 mt-1"></i>فك وتنظيف جميع مكونات الطفايات</li>
+                                <li class="flex items-start"><i class="fas fa-flask text-red-500 ml-2 mt-1"></i>فحص مختبري لمواد الإطفاء</li>
+                                <li class="flex items-start"><i class="fas fa-tachometer-alt text-red-500 ml-2 mt-1"></i>اختبار ضغط هيدروليكي للخزانات</li>
+                                <li class="flex items-start"><i class="fas fa-sync-alt text-red-500 ml-2 mt-1"></i>استبدال الأجزاء المهترئة أو التالفة</li>
+                                <li class="flex items-start"><i class="fas fa-stamp text-red-500 ml-2 mt-1"></i>إصدار شهادة صيانة معتمدة</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-xl mb-3 text-red-700">أنظمة الرش والشبكات:</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start"><i class="fas fa-water text-red-500 ml-2 mt-1"></i>اختبار تدفق المياه وضغط النظام</li>
+                                <li class="flex items-start"><i class="fas fa-microscope text-red-500 ml-2 mt-1"></i>فحص جودة المياه وإضافة المثبطات</li>
+                                <li class="flex items-start"><i class="fas fa-pipe text-red-500 ml-2 mt-1"></i>فحص الأنابيب والوصلات للتآكل</li>
+                                <li class="flex items-start"><i class="fas fa-cog text-red-500 ml-2 mt-1"></i>صيانة المضخات والصمامات</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emergency Response Plan -->
+            <div class="bg-gradient-to-r from-red-50 to-red-50 rounded-2xl p-8 shadow-xl border border-red-200">
+                <h3 class="text-3xl font-bold text-center mb-8 text-red-700">خطة الاستجابة للطوارئ والإرشادات العملية</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="bg-red-500 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                            <i class="fas fa-exclamation-triangle text-white text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4 text-red-600">عند اكتشاف الحريق</h4>
+                        <ol class="text-sm text-gray-700 space-y-2 text-right">
+                            <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold ml-2 mt-0.5">1</span>اضغط على زر الإنذار فوراً</li>
+                            <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold ml-2 mt-0.5">2</span>اتصل بالدفاع المدني 998</li>
+                            <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold ml-2 mt-0.5">3</span>أبلغ جميع الأشخاص في المبنى</li>
+                            <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold ml-2 mt-0.5">4</span>ابدأ خطة الإخلاء</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-red-500 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                            <i class="fas fa-fire-extinguisher text-white text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4 text-red-600">استخدام طفاية الحريق</h4>
+                        <ol class="text-sm text-gray-700 space-y-2 text-right">
+                            <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold ml-2 mt-0.5">P</span>اسحب المسمار الأمان</li>
+                            <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold ml-2 mt-0.5">A</span>وجه الفوهة نحو قاعدة الحريق</li>
+                            <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold ml-2 mt-0.5">S</span>اضغط على المقبض بقوة</li>
+                            <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold ml-2 mt-0.5">S</span>قم بحركة مسح من جانب لآخر</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-red-500 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                            <i class="fas fa-running text-white text-2xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4 text-red-600">الإخلاء الآمن</h4>
+                        <ol class="text-sm text-gray-700 space-y-2 text-right">
+                            <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold ml-2 mt-0.5">1</span>استخدم السلالم وليس المصاعد</li>
+                            <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold ml-2 mt-0.5">2</span>ابق منخفضاً تجنباً للدخان</li>
+                            <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold ml-2 mt-0.5">3</span>اتجه لأقرب مخرج طوارئ</li>
+                            <li class="flex items-start"><span class="bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-bold ml-2 mt-0.5">4</span>تجمع في نقطة الأمان المحددة</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Contact and Action Section -->
+        <section class="mb-20">
+            <div class="bg-gradient-to-br from-indigo-900 via-purple-900 to-pink-900 rounded-3xl p-12 text-white text-center shadow-2xl">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">احمِ منشأتك اليوم</h2>
+                <p class="text-xl md:text-2xl mb-8 max-w-4xl mx-auto leading-relaxed opacity-90">
+                    لا تتردد في الحصول على أفضل أنظمة الحماية من الحرائق المعتمدة من الدفاع المدني السعودي
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto mb-8">
+                    <div class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm border border-white border-opacity-20">
+                        <i class="fas fa-phone-alt text-3xl mb-3"></i>
+                        <h3 class="font-bold text-lg mb-2">اتصال سريع</h3>
+                        <p class="text-sm opacity-80">متاحون 24/7</p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm border border-white border-opacity-20">
+                        <i class="fas fa-calendar-check text-3xl mb-3"></i>
+                        <h3 class="font-bold text-lg mb-2">استشارة مجانية</h3>
+                        <p class="text-sm opacity-80">خبراء متخصصون</p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm border border-white border-opacity-20">
+                        <i class="fas fa-tools text-3xl mb-3"></i>
+                        <h3 class="font-bold text-lg mb-2">تركيب سريع</h3>
+                        <p class="text-sm opacity-80">فريق محترف</p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm border border-white border-opacity-20">
+                        <i class="fas fa-medal text-3xl mb-3"></i>
+                        <h3 class="font-bold text-lg mb-2">ضمان شامل</h3>
+                        <p class="text-sm opacity-80">جودة معتمدة</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4 md:space-y-0 md:space-x-4 md:space-x-reverse md:flex md:justify-center">
+                    <a href="tel:966597212027" class="bg-white text-purple-900 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition duration-300 shadow-lg w-full md:w-auto">
+                        <i class="fas fa-phone ml-2"></i>
+                        اطلب استشارة مجانية الآن
+                    </a>
+                    <a href="whatsapp://send?phone=966597212027" class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-full font-bold text-lg transition duration-300 w-full md:w-auto">
+                        <i class="fab fa-whatsapp ml-2"></i>
+                        احصل على عرض سعر
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Keywords and SEO Footer -->
+        <section class="mb-16">
+            <div class="bg-gray-100 rounded-2xl p-8">
+                <h3 class="text-2xl font-bold text-center mb-6 text-gray-800">كلمات البحث الرئيسية</h3>
+                <div class="flex flex-wrap justify-center gap-3">
+                    <span class="bg-red-500 text-white px-4 py-2 rounded-full text-sm">أنظمة إطفاء الحريق الرياض</span>
+                    <span class="bg-red-500 text-white px-4 py-2 rounded-full text-sm">تركيب أنظمة إنذار الحريق</span>
+                    <span class="bg-red-500 text-white px-4 py-2 rounded-full text-sm">صيانة طفايات الحريق الرياض</span>
+                    <span class="bg-red-500 text-white px-4 py-2 rounded-full text-sm">شهادة الدفاع المدني</span>
+                    <span class="bg-red-500 text-white px-4 py-2 rounded-full text-sm">أنظمة السلامة والحماية</span>
+                    <span class="bg-red-500 text-white px-4 py-2 rounded-full text-sm">شبكات الإطفاء الرياض</span>
+                    <span class="bg-red-500 text-white px-4 py-2 rounded-full text-sm">أنظمة الرش الآلي</span>
+                    <span class="bg-red-500 text-white px-4 py-2 rounded-full text-sm">أنظمة الغازات الرياض</span>
+                    <span class="bg-red-500 text-white px-4 py-2 rounded-full text-sm">إطفاء الحريق للمطاعم</span>
+                    <span class="bg-red-500 text-white px-4 py-2 rounded-full text-sm">معايير الدفاع المدني السعودي</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+  <!-- Footer Container -->
+  <div id="footer-container"></div>
+
+  <!-- Include Components Script -->
+  <script src="../components/include-components.js"></script>
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "أنظمة إطفاء الحريق المعتمدة في الرياض",
+        "description": "شركة متخصصة في تركيب وصيانة أنظمة إطفاء الحريق والسلامة المعتمدة من الدفاع المدني السعودي",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "الرياض",
+            "addressCountry": "SA"
+        },
+        "telephone": "920000000",
+        "url": "https://fire-systems-riyadh.com",
+        "priceRange": "$$$",
+        "serviceArea": "الرياض",
+        "services": [
+            "تركيب أنظمة إطفاء الحريق",
+            "صيانة طفايات الحريق",
+            "أنظمة الإنذار والكشف",
+            "شهادات الدفاع المدني",
+            "أنظمة الرش الآلي",
+            "أنظمة الغازات"
+        ]
+    }
+    </script>
+
+</body>
+</html>

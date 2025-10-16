@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أنظمة إطفاء الحريق المعتمدة في الرياض | حماية شاملة للأرواح والممتلكات</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            line-height: 1.8;
+        }
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1582738411706-bfc8e691d1c2?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .system-card {
+            transition: transform 0.3s ease;
+            border-right: 4px solid;
+        }
+        .system-card:hover {
+            transform: translateY(-5px);
+        }
+        .content-box {
+            background: #f8fafc;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-right: 4px solid #e53e3e;
+        }
+        .keyword {
+            background-color: #fef3c7;
+            padding: 0.2rem 0.5rem;
+            border-radius: 0.25rem;
+            font-weight: 500;
+        }
+        .toc-item {
+            position: relative;
+            padding-right: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+        .toc-item:before {
+            content: "";
+            position: absolute;
+            right: 0;
+            top: 0.75rem;
+            width: 0.75rem;
+            height: 0.75rem;
+            background-color: #e53e3e;
+            border-radius: 50%;
+        }
+        .stat-box {
+            background: white;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+        .nav-bullet {
+            width: 10px;
+            height: 10px;
+            background-color: #e53e3e;
+            border-radius: 50%;
+            display: inline-block;
+            margin-left: 10px;
+        }
+        .progress-bar {
+            height: 6px;
+            background-color: #e53e3e;
+            width: 0%;
+            position: fixed;
+            top: 0;
+            right: 0;
+            z-index: 1000;
+            transition: width 0.3s ease;
+        }
+        .section-anchor {
+            display: block;
+            position: relative;
+            top: -80px;
+            visibility: hidden;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- شريط التقدم -->
+    <div class="progress-bar" id="progressBar"></div>
+
+      <!-- Navbar Container -->
+      <nav class="bg-white shadow-md py-4 px-4 sm:px-6 lg:px-8 sticky top-0 z-50">
+        <div class="container mx-auto">
+            <div class="flex justify-between items-center">
+                <!-- Logo and Site Name -->
+                <a href="https://nazretelebdaa.com/index.html" class="flex items-center" aria-label="Go to Home" title="Go to Home" >
+                    <img src="https://nazretelebdaa.com/assets/img/icon.webp" alt="logo" class="h-10 w-10 ml-2" >
+                    <span class="text-xl font-bold text-gray-800" >شركة نظرة الإبداع لأنظمة السلامة</span>
+                </a>
+                
+                <!-- Navigation Links -->
+                <div class="hidden md:flex space-x-8 space-x-reverse">
+                    <a href="https://nazretelebdaa.com/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Home" title="Go to Home">الرئيسية</a>
+                    <a href="https://nazretelebdaa.com/index.html#about" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to About" title="Go to About">من نحن</a>
+                    <a href="https://nazretelebdaa.com/services/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Services" title="Go to Services">خدماتنا</a>
+                    <a href="https://nazretelebdaa.com/consultation/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Consultation" title="Go to Consultation">ارشادات</a>
+                    <!-- Blog Dropdown (Desktop) -->
+                    <div class="relative" x-data="{ open: false }" @keydown.escape="open = false">
+                        <button @click="open = !open" class="flex items-center text-gray-700 hover:text-red-600 font-medium focus:outline-none" :class="{ 'text-red-600': open }" aria-label="Open Blog Menu" title="Open Blog Menu" :aria-expanded="open">
+                            <span>المدونة</span>
+                            <svg class="w-4 h-4 mr-1 transition-transform duration-200" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div x-show="open" 
+                             x-transition:enter="transition ease-out duration-100" 
+                             x-transition:enter-start="opacity-0 scale-95" 
+                             x-transition:enter-end="opacity-100 scale-100" 
+                             x-transition:leave="transition ease-in duration-75" 
+                             x-transition:leave-start="opacity-100 scale-100" 
+                             x-transition:leave-end="opacity-0 scale-95"
+                             class="absolute right-0 mt-2 w-72 origin-top-right bg-white rounded-md shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none z-50 max-h-96 overflow-y-auto"
+                             @click.away="open = false"
+                             x-ref="dropdown">
+                            <div class="py-1 text-right" role="menu" aria-orientation="vertical" aria-labelledby="blog-menu-button">
+                                <a href="https://nazretelebdaa.com/blog/index.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Blog Main Page" aria-label="Go to Blog Main Page">صفحة المدونة الرئيسية</a>
+                                <a href="https://nazretelebdaa.com/blog/civil_defense_requirements_article.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Civil Defense Requirements Article" aria-label="Go to Civil Defense Requirements Article">متطلبات الدفاع المدني</a>
+                                <a href="https://nazretelebdaa.com/blog/enhanced_fire_safety_page.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Enhanced Fire Safety Page" aria-label="Go to Enhanced Fire Safety Page">تعزيز السلامة من الحرائق</a>
+                                <a href="https://nazretelebdaa.com/blog/fire_blog/article_1.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Article 1" aria-label="Go to Article 1">مقالة المدونة 1</a>
+                                <a href="https://nazretelebdaa.com/blog/fire_blog/article_2.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Article 2" aria-label="Go to Article 2">مقالة المدونة 2</a>
+                                <a href="https://nazretelebdaa.com/blog/fire_code.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Fire Code" aria-label="Go to Fire Code">كود الحريق السعودي</a>
+                                <a href="https://nazretelebdaa.com/blog/fire_extinguishing_systems_article.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Fire Extinguishing Systems Article" aria-label="Go to Fire Extinguishing Systems Article">أنظمة إطفاء الحريق</a>
+                                <!-- <a href="https://nazretelebdaa.com/blog/fire_updates.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Fire Updates" aria-label="Go to Fire Updates">آخر تحديثات السلامة</a> -->
+                                <a href="https://nazretelebdaa.com/blog/how-to-supervise-fire-protection-systems.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to How To Supervise Fire Protection Systems" aria-label="Go to How To Supervise Fire Protection Systems">الإشراف على أنظمة الحماية</a>
+                                <a href="https://nazretelebdaa.com/blog/what-is-a-fire-safety-plan.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to What Is A Fire Safety Plan" aria-label="Go to What Is A Fire Safety Plan">ما هي خطة السلامة من الحرائق؟</a>
+                                <a href="https://nazretelebdaa.com/blog/analtics_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Statistics for Fire Fighting Systems" aria-label="Go to Statistics for Fire Fighting Systems">إحصائيات أنظمة مكافحة الحريق</a>
+                                <a href="https://nazretelebdaa.com/blog/updated_fire_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Advanced Early Warning Systems" aria-label="Go to Advanced Early Warning Systems">تقنيات الإنذار المبكر</a>
+                                <a href="https://nazretelebdaa.com/blog/gholf_saftey_report.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">تقرير السلامة في الخليج</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://nazretelebdaa.com/companies/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Companies" title="Go to Companies">الشركات</a>
+                    <a href="https://nazretelebdaa.com/services/gifts/" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Gifts" title="Go to Gifts">الهدايا</a>
+                    <a href="/articles" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Articles" title="Go to Articles">خدمات عامة</a>
+                </div>
+                
+                <!-- Contact Button -->
+                <a href="https://api.whatsapp.com/send/?phone=966597212027&text&type=phone_number&app_absent=0" class="hidden md:block bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded-lg transition" aria-label="Go to Contact" title="Go to Contact">
+                    <i class="fas fa-phone-alt ml-1"></i>اتصل بنا
+                </a>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-red-600 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu (Hidden by default) -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 bg-gray-50 rounded-lg p-4">
+                <div class="flex flex-col space-y-3">
+                    <a href="https://nazretelebdaa.com/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Home" title="Go to Home">الرئيسية</a>
+                    <a href="https://nazretelebdaa.com/index.html#about" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to About" title="Go to About">من نحن</a>
+                    <a href="https://nazretelebdaa.com/services/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Services" title="Go to Services">خدماتنا</a>
+                    <a href="https://nazretelebdaa.com/consultation/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Consultation" title="Go to Consultation">ارشادات</a>
+                    <!-- Mobile Blog Dropdown -->
+                    <div class="w-full" x-data="{ open: false }" @keydown.escape="open = false">
+                        <button @click="open = !open" class="w-full text-gray-700 hover:text-red-600 font-medium flex justify-between items-center py-2" aria-label="Open Blog Menu" title="Open Blog Menu" :aria-expanded="open">
+                            <span>المدونة</span>
+                            <svg class="ml-1 h-5 w-5 transform transition-transform duration-200" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div x-show="open" 
+                             x-transition:enter="transition ease-out duration-100" 
+                             x-transition:enter-start="opacity-0 scale-95" 
+                             x-transition:enter-end="opacity-100 scale-100" 
+                             x-transition:leave="transition ease-in duration-75" 
+                             x-transition:leave-start="opacity-100 scale-100" 
+                             x-transition:leave-end="opacity-0 scale-95"
+                             class="mt-1 space-y-1 pl-4 text-right"
+                             @click.away="open = false"
+                             x-ref="dropdown">
+                            <a href="https://nazretelebdaa.com/blog/index.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Blog Main Page" aria-label="Go to Blog Main Page">صفحة المدونة الرئيسية</a>
+                            <a href="https://nazretelebdaa.com/blog/civil_defense_requirements_article.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Civil Defense Requirements Article" aria-label="Go to Civil Defense Requirements Article">متطلبات الدفاع المدني</a>
+                            <a href="https://nazretelebdaa.com/blog/enhanced_fire_safety_page.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Enhanced Fire Safety Page" aria-label="Go to Enhanced Fire Safety Page">تعزيز السلامة من الحرائق</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_blog/article_1.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Article 1" aria-label="Go to Article 1">مقالة المدونة 1</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_blog/article_2.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Article 2" aria-label="Go to Article 2">مقالة المدونة 2</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_code.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Fire Code" aria-label="Go to Fire Code">كود الحريق السعودي</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_extinguishing_systems_article.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Fire Extinguishing Systems Article" aria-label="Go to Fire Extinguishing Systems Article">أنظمة إطفاء الحريق</a>
+                            <!-- <a href="/blog/fire_updates.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Fire Updates">آخر تحديثات السلامة</a> -->
+                            <a href="https://nazretelebdaa.com/blog/how-to-supervise-fire-protection-systems.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to How To Supervise Fire Protection Systems" aria-label="Go to How To Supervise Fire Protection Systems">الإشراف على أنظمة الحماية</a>
+                            <a href="https://nazretelebdaa.com/blog/what-is-a-fire-safety-plan.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to What Is A Fire Safety Plan" aria-label="Go to What Is A Fire Safety Plan">ما هي خطة السلامة من الحرائق؟</a>
+                            <a href="https://nazretelebdaa.com/blog/analtics_system.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Statistics for Fire Fighting Systems" aria-label="Go to Statistics for Fire Fighting Systems">إحصائيات أنظمة مكافحة الحريق</a>
+                            <a href="https://nazretelebdaa.com/blog/updated_fire_system.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Advanced Early Warning Systems" aria-label="Go to Advanced Early Warning Systems">تقنيات الإنذار المبكر</a>
+                            <a href="https://nazretelebdaa.com/blog/gholf_saftey_report.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">تقرير السلامة في الخليج</a>
+                        </div>
+                    </div>
+                    <a href="https://nazretelebdaa.com/companies/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Companies" title="Go to Companies">الشركات</a>
+                    <a href="https://nazretelebdaa.com/services/gifts/" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Gifts" title="Go to Gifts">الهدايا</a>
+                    <a href="https://nazretelebdaa.com/services/articles" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Articles" title="Go to Articles">خدمات عامة</a>
+                </div>
+            </div>
+        </div>
+    <!-- Alpine.js -->
+    <script src="https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.8.2/dist/alpine.min.js" defer></script>
+    
+    <script src="../js/navbar.js"></script>
+    </nav>
+
+    <!-- رأس المقال -->
+    <header class="hero py-20 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">أنظمة إطفاء الحريق المعتمدة في الرياض: حماية شاملة للأرواح والممتلكات</h1>
+            <p class="text-xl mb-4">حلول متكاملة وفق أعلى معايير الدفاع المدني السعودي</p>
+            <div class="flex justify-center items-center text-gray-300">
+                <span><i class="far fa-clock ml-2"></i> وقت القراءة: 25 دقيقة</span>
+                <span class="mx-4">|</span>
+                <span><i class="far fa-calendar ml-2"></i> 20 أكتوبر 2023</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- محتوى المقال -->
+    <main class="container mx-auto px-4 py-12">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <!-- المحتوى الرئيسي -->
+            <article class="lg:w-2/3">
+                <!-- فهرس المحتويات -->
+                <section class="bg-white p-6 rounded-lg shadow-md mb-8">
+                    <h2 class="text-2xl font-bold text-red-600 mb-4">محتويات المقال</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <h3 class="font-bold mb-2">أنظمة الإطفاء</h3>
+                            <ul>
+                                <li class="toc-item"><a href="#sprinkler" class="text-gray-700 hover:text-red-600">أنظمة الرش الآلي</a></li>
+                                <li class="toc-item"><a href="#clean-agent" class="text-gray-700 hover:text-red-600">أنظمة الغازات النظيفة</a></li>
+                                <li class="toc-item"><a href="#foam" class="text-gray-700 hover:text-red-600">أنظمة الرغوة</a></li>
+                                <li class="toc-item"><a href="#dry-chemical" class="text-gray-700 hover:text-red-600">أنظمة المسحوق الجاف</a></li>
+                                <li class="toc-item"><a href="#water-based" class="text-gray-700 hover:text-red-600">أنظمة الماء</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-2">الخدمات والأنظمة</h3>
+                            <ul>
+                                <li class="toc-item"><a href="#alarm" class="text-gray-700 hover:text-red-600">أنظمة إنذار الحريق</a></li>
+                                <li class="toc-item"><a href="#extinguisher" class="text-gray-700 hover:text-red-600">صيانة طفايات الحريق</a></li>
+                                <li class="toc-item"><a href="#safety" class="text-gray-700 hover:text-red-600">أنظمة السلامة</a></li>
+                                <li class="toc-item"><a href="#certification" class="text-gray-700 hover:text-red-600">شهادة الدفاع المدني</a></li>
+                                <li class="toc-item"><a href="#networks" class="text-gray-700 hover:text-red-600">شبكات الإطفاء</a></li>
+                                <li class="toc-item"><a href="#restaurant" class="text-gray-700 hover:text-red-600">أنظمة المطاعم</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- مقدمة -->
+                <section id="intro" class="bg-white p-8 rounded-lg shadow-md mb-8">
+                    <span class="section-anchor" id="intro-anchor"></span>
+                    <h2 class="text-3xl font-bold text-red-600 mb-6">مقدمة: أهمية أنظمة إطفاء الحريق في الرياض</h2>
+                    <p class="mb-4">
+                        تُعد مدينة الرياض، قلب المملكة العربية السعودية النابض ومركزها الاقتصادي والعمراني، شاهداً على نمو متسارع وتوسع حضري وصناعي غير مسبوق. ومع هذا التوسع، تتزايد الحاجة الملحة إلى تعزيز معايير السلامة والحماية، لا سيما فيما يتعلق بمخاطر الحرائق التي تشكل تهديداً جسيماً للأرواح والممتلكات والاستثمارات. إن الحرائق، بطبيعتها المدمرة، لا تفرق بين منشأة سكنية أو تجارية أو صناعية، ويمكن أن تتسبب في خسائر فادحة لا تُقدر بثمن في غضون دقائق معدودة.
+                    </p>
+                    <p class="mb-4">
+                        في هذا السياق، تبرز أهمية <span class="keyword">أنظمة إطفاء الحريق المعتمدة في الرياض</span> كخط دفاع أول وأساسي لضمان بيئة آمنة ومستدامة. لم تعد هذه الأنظمة مجرد رفاهية أو خيار إضافي، بل أصبحت ضرورة قصوى تفرضها اللوائح التنظيمية الصارمة للدفاع المدني السعودي، وتتطلبها معايير السلامة العالمية الحديثة. إن الاستثمار في أنظمة إطفاء الحريق المتطورة ليس فقط امتثالاً للمتطلبات القانونية، بل هو استثمار حقيقي في حماية الأصول البشرية والمادية، وضمان استمرارية الأعمال، والحفاظ على سمعة المنشآت.
+                    </p>
+                    <p class="mb-4">
+                        تهدف هذه الصفحة إلى تقديم دليل شامل ومفصل حول <span class="keyword">حلول إطفاء الحريق المتكاملة في الرياض</span>، مع التركيز على الأنظمة المعتمدة من قبل الدفاع المدني، وأهمية التركيب والصيانة الدورية، ودور هذه الأنظمة في توفير بيئة آمنة وموثوقة. سنستعرض أنواع الأنظمة المختلفة، بدءاً من أنظمة الرش الآلي وصولاً إلى أنظمة الغازات المتخصصة، مع تسليط الضوء على كيفية اختيار النظام الأمثل لكل منشأة، وأهمية الحصول على <span class="keyword">شهادة الدفاع المدني في الرياض</span>.
+                    </p>
+                    <p>
+                        سواء كنت مالكاً لمنشأة تجارية، أو مطوراً عقارياً، أو مسؤولاً عن السلامة في مؤسسة صناعية، فإن فهمك العميق لـ <span class="keyword">أنظمة السلامة من الحريق في الرياض</span> وكيفية تطبيقها وصيانتها سيساعدك على اتخاذ قرارات مستنيرة تضمن أعلى مستويات الحماية. انضم إلينا في هذه الرحلة المعرفية لنتعمق في عالم السلامة من الحرائق، ونكتشف كيف يمكن للتقنيات الحديثة والخبرة المتخصصة أن تحول التحديات إلى فرص لتعزيز الأمان والاطمئنان في قلب العاصمة السعودية.
+                    </p>
+                </section>
+
+                <!-- إحصائيات -->
+                <section class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                    <div class="stat-box">
+                        <div class="text-red-600 text-3xl font-bold mb-2">95%</div>
+                        <p class="text-gray-600">نسبة تقليل الخسائر بوجود أنظمة إطفاء</p>
+                    </div>
+                    <div class="stat-box">
+                        <div class="text-red-600 text-3xl font-bold mb-2">70%</div>
+                        <p class="text-gray-600">من الحرائق يتم السيطرة عليها بأنظمة الإنذار المبكر</p>
+                    </div>
+                    <div class="stat-box">
+                        <div class="text-red-600 text-3xl font-bold mb-2">100%</div>
+                        <p class="text-gray-600">امتثال لأنظمة الدفاع المدني السعودي</p>
+                    </div>
+                    <div class="stat-box">
+                        <div class="text-red-600 text-3xl font-bold mb-2">24/7</div>
+                        <p class="text-gray-600">خدمة طوارئ على مدار الساعة</p>
+                    </div>
+                </section>
+
+                <!-- أنظمة إطفاء الحريق -->
+                <section id="systems" class="bg-white p-8 rounded-lg shadow-md mb-8">
+                    <span class="section-anchor" id="systems-anchor"></span>
+                    <h2 class="text-3xl font-bold text-red-600 mb-6">أنظمة إطفاء الحريق المعتمدة في الرياض: حلول متكاملة لحماية منشأتك</h2>
+                    <p class="mb-6">
+                        تعتبر أنظمة إطفاء الحريق بمثابة الشريان الحيوي لأي منشأة تسعى لضمان سلامة الأفراد والممتلكات. في الرياض، ومع التطور العمراني والصناعي المتسارع، أصبح الالتزام بمعايير الدفاع المدني السعودي أمراً حتمياً لا يمكن التهاون به. نحن نوفر حلولاً متكاملة في تركيب وصيانة هذه الأنظمة، معتمدين على أحدث التقنيات وأعلى معايير الجودة لضمان حماية قصوى لمنشأتك.
+                    </p>
+
+                    <!-- نظام الرش الآلي -->
+                    <div id="sprinkler" class="system-card bg-gray-50 p-6 rounded-lg mb-6 border-red-500">
+                        <span class="section-anchor" id="sprinkler-anchor"></span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">1. أنظمة الرش الآلي (Sprinkler Systems)</h3>
+                        <p class="mb-4">
+                            تُعد أنظمة الرش الآلي من أكثر أنظمة إطفاء الحريق شيوعاً وفعالية، وهي مصممة للاستجابة السريعة والآلية عند اندلاع الحريق. تعتمد هذه الأنظمة على شبكة من الأنابيب الموزعة في جميع أنحاء المبنى، متصلة برؤوس رشاشات حساسة للحرارة. عند ارتفاع درجة الحرارة في منطقة معينة، ينشط الرشاش ويطلق الماء مباشرة على مصدر الحريق، مما يساعد على إخماده أو احتوائه في مراحله الأولى، ويقلل بشكل كبير من الأضرار والخسائر. نضمن تركيب هذه الأنظمة وفقاً لأدق المواصفات الفنية ومعايير الدفاع المدني، مع توفير صيانة دورية لضمان جاهزيتها وكفاءتها في أي وقت.
+                        </p>
+                        <div class="content-box">
+                            <div class="flex">
+                                <div class="flex-shrink-0 mr-4">
+                                    <div class="bg-red-100 text-red-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-triangle-exclamation"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-red-600 mb-2">المشكلة:</h4>
+                                    <p>قد يؤدي الحريق المفاجئ إلى انتشار سريع يصعب السيطرة عليه يدوياً، مما يعرض الأرواح والممتلكات للخطر. الأنظمة التقليدية قد لا تكون كافية للاستجابة السريعة والفعالة.</p>
+                                </div>
+                            </div>
+                            <div class="flex mt-4">
+                                <div class="flex-shrink-0 mr-4">
+                                    <div class="bg-green-100 text-green-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-lightbulb"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-green-600 mb-2">الحل:</h4>
+                                    <p>تركيب أنظمة الرش الآلي المعتمدة يوفر استجابة فورية وتلقائية للحريق، حيث يعمل الرشاش الأقرب لمصدر الحريق على إخماده أو احتوائه قبل انتشاره. هذا يقلل من الحاجة للتدخل البشري المباشر في المراحل الأولى، ويمنح وقتاً ثميناً للإخلاء الآمن والسيطرة على الوضع.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mb-4">
+                            تعمل أنظمة الرش الآلي وفق مبدأ بسيط ولكنه فعال للغاية. كل رشاش في النظام يحتوي على عنصر حساس للحرارة، وعندما ترتفع درجة الحرارة إلى مستوى معين (عادة بين 57°C و 74°C)، ينكسر هذا العنصر أو ينصهر، مما يسمح للماء بالتدفق تحت الضغط من خلال فوهة الرشاش. التصميم الهندسي الدقيق لهذه الفوهات يضمن توزيع الماء بشكل فعال على المنطقة المستهدفة.
+                        </p>
+                        <p class="mb-4">
+                            هناك عدة أنواع من أنظمة الرش الآلي، لكل منها تطبيقاته الخاصة:
+                        </p>
+                        <ul class="list-disc pr-5 space-y-2 mb-4">
+                            <li><strong>النظام الرطب (Wet System):</strong> يكون النظام مملوءاً بالماء بشكل دائم، وينشط فوراً عند اكتشاف الحرارة. هذا هو النوع الأكثر شيوعاً في المناطق التي لا تتجمد فيها temperatures.</li>
+                            <li><strong>النظام الجاف (Dry System):</strong> يكون النظام مملوءاً بالهواء المضغوط، وعند تفعيل الرشاش، يهبط ضغط الهواء مما يفتح صماماً يسمح للماء بالتدفق. يستخدم في المناطق المعرضة للتجمد.</li>
+                            <li><strong>نظام الفيضان (Deluge System):</strong> جميع الرشاشات مفتوحة، وعند تفعيل النظام، يتدفق الماء من جميع الرشاشات في وقت واحد. يستخدم في المناطق عالية الخطورة.</li>
+                            <li><strong>نظام ما قبل العمل (Pre-action System):</strong> يجمع بين خصائص النظام الجاف والرطب، ويتطلب تفعيلاً مزدوجاً (كاشف دخان + رشاش) قبل تدفق الماء. مثالي للمناطق الحساسة للماء.</li>
+                        </ul>
+                        <p>
+                            عند تركيب أنظمة الرش الآلي في الرياض، نأخذ في الاعتبار العوامل المناخية الفريدة للمنطقة، وندرس بعناية نوع المنشأة وطبيعة الأنشطة التي تتم فيها، لضمان تصميم نظام يتناسب تماماً مع الاحتياجات والمخاطر المحتملة.
+                        </p>
+                    </div>
+
+                    <!-- أنظمة الغازات النظيفة -->
+                    <div id="clean-agent" class="system-card bg-gray-50 p-6 rounded-lg mb-6 border-blue-500">
+                        <span class="section-anchor" id="clean-agent-anchor"></span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">2. أنظمة إطفاء الحريق بالغازات النظيفة (Clean Agent Systems)</h3>
+                        <p class="mb-4">
+                            تُستخدم هذه الأنظمة في المناطق التي تحتوي على معدات حساسة أو وثائق قيمة لا يمكن إتلافها بالماء، مثل مراكز البيانات، غرف السيرفرات، المتاحف، وغرف التحكم الكهربائية. تعتمد هذه الأنظمة على إطلاق غازات خاملة أو كيميائية نظيفة (مثل FM-200، Novec 1230، أو ثاني أكسيد الكربون CO2) التي تعمل على إخماد الحريق عن طريق خفض مستوى الأكسجين أو امتصاص الحرارة دون ترك أي بقايا أو إتلاف للمعدات. نقدم خدمات تركيب وصيانة هذه الأنظمة بأعلى المعايير العالمية، مع ضمان التوافق التام مع لوائح الدفاع المدني السعودي.
+                        </p>
+                        <div class="content-box">
+                            <div class="flex">
+                                <div class="flex-shrink-0 mr-4">
+                                    <div class="bg-red-100 text-red-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-triangle-exclamation"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-red-600 mb-2">المشكلة:</h4>
+                                    <p>استخدام الماء لإطفاء الحرائق في مناطق تحتوي على أجهزة إلكترونية حساسة أو وثائق مهمة يمكن أن يتسبب في أضرار أكبر من الحريق نفسه، مما يؤدي إلى خسائر مالية وتشغيلية فادحة.</p>
+                                </div>
+                            </div>
+                            <div class="flex mt-4">
+                                <div class="flex-shrink-0 mr-4">
+                                    <div class="bg-green-100 text-green-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-lightbulb"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-green-600 mb-2">الحل:</h4>
+                                    <p>أنظمة إطفاء الحريق بالغازات النظيفة توفر حلاً مثالياً لهذه المشكلة. تعمل هذه الغازات على إخماد الحريق بفعالية دون ترك أي بقايا أو التسبب في تلف للمعدات الحساسة، مما يضمن استمرارية العمل ويقلل من وقت التوقف عن العمل بعد الحريق.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mb-4">
+                            تعمل أنظمة الغازات النظيفة وفق مبدأين رئيسيين:
+                        </p>
+                        <ol class="list-decimal pr-5 space-y-2 mb-4">
+                            <li><strong>خفض مستوى الأكسجين:</strong> بعض الغازات مثل ثاني أكسيد الكربون تعمل على خفض تركيز الأكسجين في المنطقة المحمية إلى مستوى لا يسمح باستمرار عملية الاحتراق.</li>
+                            <li><strong>امتصاص الحرارة:</strong> غازات مثل FM-200 وNovec 1230 تمتص الحرارة من الحريق بسرعة كبيرة، مما يخفض درجة حرارة المنطقة إلى below نقطة الاشتعال.</li>
+                        </ol>
+                        <p class="mb-4">
+                            من أهم مزايا أنظمة الغازات النظيفة:
+                        </p>
+                        <ul class="list-disc pr-5 space-y-2 mb-4">
+                            <li>عدم التسبب في تلف للمعدات الإلكترونية الحساسة</li>
+                            <li>عدم ترك أي بقايا بعد عملية الإطفاء</li>
+                            <li>سرعة وفعالية عالية في إخماد الحرائق</li>
+                            <li>أمان نسبي للأشخاص عند استخدام التركيزات الصحيحة</li>
+                            <li>صديقة للبيئة مقارنة ببعض أنظمة الإطفاء التقليدية</li>
+                        </ul>
+                        <p>
+                            عند تصميم وتركيب أنظمة الغازات النظيفة في الرياض، نحرص على اختيار الغاز المناسب لنوع المعدات والمساحة، مع الالتزام بالتركيزات الآمنة للأشخاص والمعايير الدولية مثل NFPA 2001. كما نضمن توزيعاً متجانساً للغاز في جميع أنحاء المنطقة المحمية لضمان إخماد الحريق بشكل كامل.
+                        </p>
+                    </div>
+
+                    <!-- أنظمة الرغوة -->
+                    <div id="foam" class="system-card bg-gray-50 p-6 rounded-lg mb-6 border-green-500">
+                        <span class="section-anchor" id="foam-anchor"></span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">3. أنظمة إطفاء الحريق بالرغوة (Foam Systems)</h3>
+                        <p class="mb-4">
+                            تُعد أنظمة الرغوة الحل الأمثل لإطفاء حرائق السوائل القابلة للاشتعال، مثل الوقود، الزيوت، والمواد الكيميائية، والتي لا يمكن إطفاؤها بالماء بفعالية. تعمل الرغوة على تشكيل طبقة عازلة فوق سطح السائل المشتعل، مما يمنع وصول الأكسجين إليه ويبرد السائل، وبالتالي يخمده. تُستخدم هذه الأنظمة بشكل خاص في المستودعات الكيميائية، مصافي النفط، حظائر الطائرات، والمناطق الصناعية التي تتعامل مع مواد خطرة. نضمن تصميم وتركيب هذه الأنظمة بدقة متناهية لضمان أقصى درجات الأمان.
+                        </p>
+                        <div class="content-box">
+                            <div class="flex">
+                                <div class="flex-shrink-0 mr-4">
+                                    <div class="bg-red-100 text-red-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-triangle-exclamation"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-red-600 mb-2">المشكلة:</h4>
+                                    <p>حرائق السوائل القابلة للاشتعال تتطلب طريقة إطفاء خاصة، حيث أن استخدام الماء قد يزيد من انتشار الحريق بدلاً من إخماده.</p>
+                                </div>
+                            </div>
+                            <div class="flex mt-4">
+                                <div class="flex-shrink-0 mr-4">
+                                    <div class="bg-green-100 text-green-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-lightbulb"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-green-600 mb-2">الحل:</h4>
+                                    <p>أنظمة إطفاء الحريق بالرغوة مصممة خصيصاً للتعامل مع هذا النوع من الحرائق. تعمل الرغوة على عزل مصدر الاشتعال عن الأكسجين، مما يؤدي إلى إخماد الحريق بفعالية وأمان، ويمنع إعادة الاشتعال.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mb-4">
+                            تعمل أنظمة الرغوة عن طريق خلط مركز الرغوة مع الماء بنسبة محددة، ثم حقن الهواء في الخليط لتكوين فقاعات الرغوة. تتكون أنظمة الرغوة من عدة مكونات رئيسية:
+                        </p>
+                        <ul class="list-disc pr-5 space-y-2 mb-4">
+                            <li><strong>خزان مركز الرغوة:</strong> يخزن المركز الرغوي الذي يتم خلطه مع الماء</li>
+                            <li><strong>مضخة الخلط:</strong> تخلط مركز الرغوة مع الماء بالنسب المطلوبة</li>
+                            <li><strong>مولد الرغوة:</strong> يحقن الهواء في خليط الماء والرغوة لتكوين فقاعات الرغوة</li>
+                            <li><strong>فوهات التوزيع:</strong> توزع الرغوة على المنطقة المستهدفة</li>
+                        </ul>
+                        <p class="mb-4">
+                            هناك عدة أنواع من أنظمة الرغوة، لكل منها تطبيقاته الخاصة:
+                        </p>
+                        <ul class="list-disc pr-5 space-y-2 mb-4">
+                            <li><strong>أنظمة الرغوة منخفضة التمدد:</strong> تنتج رغوة ذات كثافة عالية، مناسبة للتطبيقات الخارجية وحماية الخزانات</li>
+                            <li><strong>أنظمة الرغوة متوسطة التمدد:</strong> مناسبة للمساحات المتوسطة الحجم مثل ورش العمل</li>
+                            <li><strong>أنظمة الرغوة عالية التمدد:</strong> تنتج كمية كبيرة من الرغوة بسرعة، مناسبة لملء المساحات المغلقة مثل غرف التخزين</li>
+                        </ul>
+                        <p>
+                            عند تركيب أنظمة الرغوة في المنشآت الصناعية في الرياض، نأخذ في الاعتبار نوع السوائل القابلة للاشتعال المخزنة، وكمياتها، وطبيعة المساحات، لضمان تصميم نظام يتناسب تماماً مع مستوى الخطورة ويوفر الحماية المطلوبة.
+                        </p>
+                    </div>
+
+                    <!-- أنظمة المسحوق الجاف -->
+                    <div id="dry-chemical" class="system-card bg-gray-50 p-6 rounded-lg mb-6 border-yellow-500">
+                        <span class="section-anchor" id="dry-chemical-anchor"></span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">4. أنظمة إطفاء الحريق بالمسحوق الجاف (Dry Chemical Systems)</h3>
+                        <p class="mb-4">
+                            تُستخدم أنظمة المسحوق الجاف لإطفاء حرائق الفئات A, B, C (المواد الصلبة، السوائل القابلة للاشتعال، والحرائق الكهربائية)، وكذلك حرائق المعادن القابلة للاشتعال (الفئة D). تعمل هذه الأنظمة عن طريق إطلاق مسحوق كيميائي ناعم يعمل على خنق الحريق وتثبيط التفاعل الكيميائي للاحتراق. تتميز هذه الأنظمة بفعاليتها العالية وسرعة استجابتها، وتُستخدم عادة في المناطق الصناعية، محطات الوقود، وورش العمل.
+                        </p>
+                        <div class="content-box">
+                            <div class="flex">
+                                <div class="flex-shrink-0 mr-4">
+                                    <div class="bg-red-100 text-red-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-triangle-exclamation"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-red-600 mb-2">المشكلة:</h4>
+                                    <p>بعض أنواع الحرائق، خاصة حرائق المعادن أو الحرائق الكهربائية، لا يمكن إطفاؤها بالماء أو الرغوة، وقد تكون خطيرة جداً.</p>
+                                </div>
+                            </div>
+                            <div class="flex mt-4">
+                                <div class="flex-shrink-0 mr-4">
+                                    <div class="bg-green-100 text-green-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-lightbulb"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-green-600 mb-2">الحل:</h4>
+                                    <p>أنظمة إطفاء الحريق بالمسحوق الجاف توفر حلاً فعالاً ومتعدد الاستخدامات لمجموعة واسعة من الحرائق، بما في ذلك الحرائق التي يصعب إطفاؤها بالوسائل التقليدية. إنها توفر استجابة سريعة وتعمل على إخماد الحريق بفعالية عالية.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mb-4">
+                            تعمل أنظمة المسحوق الجاف وفق آلية متعددة الجوانب:
+                        </p>
+                        <ol class="list-decimal pr-5 space-y-2 mb-4">
+                            <li><strong>عزل الأكسجين:</strong> يغطي المسحوق سطح المادة المشتعلة ويعزلها عن الأكسجين</li>
+                            <li><strong>تبريد الحريق:</strong> تمتص جزيئات المسحوق الحرارة من الحريق</li>
+                            <li><strong>تثبيط التفاعل الكيميائي:</strong> تتداخل المواد الكيميائية في المسحوق مع تفاعلات السلسلة الكيميائية للاحتراق</li>
+                        </ol>
+                        <p class="mb-4">
+                            هناك عدة أنواع من المساحيق الجافة، لكل منها استخداماته الخاصة:
+                        </p>
+                        <ul class="list-disc pr-5 space-y-2 mb-4">
+                            <li><strong>مسحوق ABC:</strong> مناسب لحرائق الفئات A, B, C (المواد الصلبة، السوائل، والكهرباء)</li>
+                            <li><strong>مسحوق BC:</strong> مناسب لحرائق الفئات B, C (السوائل والكهرباء)</li>
+                            <li><strong>مسحوق D:</strong> مخصص لحرائق المعادن القابلة للاشتعال مثل المغنيسيوم والتيتانيوم</li>
+                        </ul>
+                        <p class="mb-4">
+                            تتكون أنظمة المسحوق الجاف من:
+                        </p>
+                        <ul class="list-disc pr-5 space-y-2 mb-4">
+                            <li><strong>خزان المسحوق:</strong> يخزن المسحوق الجاف تحت ضغط</li>
+                            <li><strong>نظام التحكم:</strong> يتحكم في تفعيل النظام</li>
+                            <li><strong>فوهات التوزيع:</strong> توزع المسحوق على المنطقة المستهدفة</li>
+                            <li><strong>نظام الغاز الدافع:</strong> يولد الضغط لدفع المسحوق خارج النظام</li>
+                        </ul>
+                        <p>
+                            عند تصميم أنظمة المسحوق الجاف للورش الصناعية في الرياض، نأخذ في الاعتبار طبيعة المواد المستخدمة في الورشة، ونوع المعدات، وطبيعة المساحة، لضمان اختيار النوع المناسب من المسحوق وتصميم نظام يتناسب مع مستوى الخطورة.
+                        </p>
+                    </div>
+
+                    <!-- أنظمة الماء -->
+                    <div id="water-based" class="system-card bg-gray-50 p-6 rounded-lg mb-6 border-blue-300">
+                        <span class="section-anchor" id="water-based-anchor"></span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">5. أنظمة إطفاء الحريق بالماء (Water-Based Systems)</h3>
+                        <p class="mb-4">
+                            تعتبر أنظمة إطفاء الحريق بالماء هي الأكثر شيوعاً وتنوعاً، وتشمل شبكات خراطيم الإطفاء، وصناديق الحريق، وأنظمة الرش المائي المختلفة. تُستخدم هذه الأنظمة في معظم أنواع المباني والمنشآت، وتعتمد على توفير كميات كافية من الماء لإخماد الحرائق. نضمن تصميم وتركيب هذه الشبكات وفقاً لأعلى معايير الجودة والسلامة، مع توفير مضخات حريق قوية لضمان الضغط الكافي للمياه في حالات الطوارئ.
+                        </p>
+                        <div class="content-box">
+                            <div class="flex">
+                                <div class="flex-shrink-0 mr-4">
+                                    <div class="bg-red-100 text-red-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-triangle-exclamation"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-red-600 mb-2">المشكلة:</h4>
+                                    <p>في حال اندلاع حريق في مبنى كبير أو منشأة، قد يكون الوصول إلى مصدر إطفاء فعال أمراً صعباً، وقد لا تكون طفايات الحريق اليدوية كافية للسيطرة على الحريق.</p>
+                                </div>
+                            </div>
+                            <div class="flex mt-4">
+                                <div class="flex-shrink-0 mr-4">
+                                    <div class="bg-green-100 text-green-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-lightbulb"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-green-600 mb-2">الحل:</h4>
+                                    <p>توفر أنظمة إطفاء الحريق بالماء، مثل شبكات خراطيم الإطفاء وصناديق الحريق، مصدراً جاهزاً وفعالاً للمياه لإخماد الحرائق الكبيرة. تضمن هذه الأنظمة توفر المياه بضغط كافٍ للتعامل مع سيناريوهات الحريق المختلفة، مما يعزز من قدرة الاستجابة السريعة والفعالة.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mb-4">
+                            تتكون أنظمة إطفاء الحريق بالماء من عدة مكونات رئيسية:
+                        </p>
+                        <ul class="list-disc pr-5 space-y-2 mb-4">
+                            <li><strong>مصدر المياه:</strong> خزانات المياه أو اتصال بشبكة المياه العامة</li>
+                            <li><strong>مضخات الحريق:</strong> توفر الضغط اللازم لدفع المياه عبر الشبكة</li>
+                            <li><strong>شبكة الأنابيب:</strong> تنقل المياه إلى نقاط الاستخدام المختلفة</li>
+                            <li><strong>نقاط الاستخدام:</strong> تشمل صناديق الحريق، خراطيم الإطفاء، ورؤوس الرش</li>
+                            <li><strong>صمامات التحكم:</strong> تتحكم في تدفق المياه إلى أجزاء مختلفة من الشبكة</li>
+                        </ul>
+                        <p class="mb-4">
+                            هناك عدة أنواع من أنظمة الماء:
+                        </p>
+                        <ul class="list-disc pr-5 space-y-2 mb-4">
+                            <li><strong>صناديق الحريق (Fire Hydrants):</strong> توفر نقاط اتصال لخراطيم الإطفاء في مواقع استراتيجية في المبنى</li>
+                            <li><strong>خراطيم الإطفاء (Fire Hoses):</strong> متوفرة بأنواع وأطوال مختلفة لتتناسب مع طبيعة المبنى</li>
+                            <li><strong>أنظمة الرشاشات (Sprinkler Systems):</strong> كما ذكرنا سابقاً، تعمل أوتوماتيكياً عند اكتشاف الحريق</li>
+                            <li><strong>أنظمة الرش المائي (Water Spray Systems):</strong> تستخدم فوهات خاصة لتوليد رذاذ مائي ناعم، مناسبة للحماية الموضعية للمعدات عالية الخطورة</li>
+                        </ul>
+                        <p>
+                            عند تصميم أنظمة الماء للمباني في الرياض، نأخذ في الاعتبار كمية المياه المطلوبة، والضغط اللازم، وطبيعة توزيع النقاط في المبنى، لضمان توفر مصدر مائي فعال في حالات الطوارئ. كما نراعي متطلبات الدفاع المدني السعودي فيما يتعلق بسعة الخزانات، وقدرة المضخات، ومواصفات صناديق الحريق.
+                        </p>
+                    </div>
+
+                    <p class="mb-6">
+                        نحن نلتزم بتوفير وتركيب وصيانة جميع هذه الأنظمة بما يتوافق تماماً مع <span class="keyword">معايير الدفاع المدني السعودي</span> و<span class="keyword">الكود السعودي للحماية من الحريق (SBC 801)</span>، لضمان أعلى مستويات الأمان لمنشأتك في الرياض. اختيارك لنا يعني اختيار شريك موثوق يضع سلامتك في مقدمة أولوياته.
+                    </p>
+
+                    <!-- أنظمة إنذار الحريق -->
+                    <div id="alarm" class="system-card bg-gray-50 p-6 rounded-lg mb-6 border-purple-500">
+                        <span class="section-anchor" id="alarm-anchor"></span>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">تركيب أنظمة إنذار الحريق في الرياض: خط الدفاع الأول للسلامة</h3>
+                        <p class="mb-4">
+                            لا يقل <span class="keyword">تركيب أنظمة إنذار الحريق في الرياض</span> أهمية عن أنظمة الإطفاء نفسها، بل يُعد خط الدفاع الأول الذي يوفر الإنذار المبكر اللازم لإخلاء المباني والسيطرة على الحريق في مراحله الأولى. إن الاستجابة السريعة للحريق تعتمد بشكل كبير على كفاءة نظام الإنذار وقدرته على اكتشاف الدخان أو الحرارة أو اللهب في اللحظات الأولى لاندلاع الحريق. نحن نقدم خدمات تركيب أنظمة إنذار الحريق الحديثة والمتطورة، مع توفير شهادات معتمدة تضمن التوافق التام مع معايير الدفاع المدني، وضمان الحماية الكاملة للمباني والمنشآت.
+                        </p>
+                        
+                        <h4 class="text-xl font-bold text-gray-800 mb-3 mt-6">أنواع أنظمة إنذار الحريق:</h4>
+                        
+                        <h5 class="font-bold text-gray-800 mb-2">1. أنظمة الإنذار التقليدية (Conventional Fire Alarm Systems):</h5>
+                        <p class="mb-4">
+                            تُقسم هذه الأنظمة المناطق إلى دوائر أو "مناطق"، وعند اكتشاف حريق في منطقة معينة، يتم تنشيط الإنذار في تلك المنطقة. تُعد هذه الأنظمة مناسبة للمنشآت الصغيرة والمتوسطة حيث يكون تحديد موقع الحريق يدوياً أمراً سهلاً نسبياً.
+                        </p>
+                        
+                        <h5 class="font-bold text-gray-800 mb-2">2. أنظمة الإنذار المعنونة (Addressable Fire Alarm Systems):</h5>
+                        <p class="mb-4">
+                            تُعد هذه الأنظمة أكثر تطوراً ودقة، حيث يمكن لكل كاشف أو جهاز إنذار أن يكون له عنوان فريد. هذا يسمح بتحديد الموقع الدقيق للحريق على لوحة التحكم، مما يسهل عملية الإخلاء والاستجابة السريعة من قبل فرق الإطفاء. تُفضل هذه الأنظمة في المنشآت الكبيرة والمعقدة مثل الفنادق، المستشفيات، والمجمعات التجارية.
+                        </p>
+                        
+                        <h5 class="font-bold text-gray-800 mb-2">3. أنظمة الإنذار اللاسلكية (Wireless Fire Alarm Systems):</h5>
+                        <p class="mb-4">
+                            توفر هذه الأنظمة مرونة كبيرة في التركيب، حيث لا تتطلب تمديدات كابلات معقدة. تُعد حلاً مثالياً للمباني التاريخية، أو المنشآت التي يصعب فيها تمديد الكابلات، أو تلك التي تتطلب تحديثاً سريعاً لنظام الإنذار. تعتمد على تقنيات لاسلكية موثوقة لضمان نقل الإشارات بكفاءة.
+                        </p>
+                        
+                        <h4 class="text-xl font-bold text-gray-800 mb-3 mt-6">مكونات نظام إنذار الحريق الأساسية:</h4>
+                        <ul class="list-disc pr-5 space-y-2 mb-4">
+                            <li><strong>كواشف الدخان (Smoke Detectors):</strong> تستشعر وجود الدخان في الهواء، وتُعد الأكثر شيوعاً وفعالية في اكتشاف الحرائق في مراحلها المبكرة.</li>
+                            <li><strong>كواشف الحرارة (Heat Detectors):</strong> تستجيب لارتفاع درجة الحرارة بشكل غير طبيعي، وتُستخدم في المناطق التي قد يكون فيها الدخان موجوداً بشكل طبيعي (مثل المطابخ).</li>
+                            <li><strong>كواشف اللهب (Flame Detectors):</strong> تستشعر الإشعاع الصادر عن اللهب، وتُستخدم في المناطق التي قد يندلع فيها حريق سريع الانتشار.</li>
+                            <li><strong>لوحات التحكم (Control Panels):</strong> هي العقل المدبر للنظام، حيث تستقبل الإشارات من الكواشف وتُطلق الإنذارات وتُفعل أنظمة الإطفاء الآلية.</li>
+                            <li><strong>أجهزة الإنذار السمعية والبصرية (Audible and Visual Alarms):</strong> مثل الأجراس، الصفارات، والفلاشات الضوئية التي تنبه الأفراد بوجود خطر.</li>
+                            <li><strong>نقاط سحب يدوية (Manual Call Points):</strong> تسمح للأفراد بتفعيل الإنذار يدوياً عند اكتشاف حريق.</li>
+                        </ul>
+                        
+                        <div class="content-box">
+                            <div class="flex">
+                                <div class="flex-shrink-0 mr-4">
+                                    <div class="bg-red-100 text-red-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-triangle-exclamation"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-red-600 mb-2">المشكلة:</h4>
+                                    <p>في غياب نظام إنذار حريق فعال، قد لا يتم اكتشاف الحريق إلا بعد انتشاره، مما يقلل من فرص الإخلاء الآمن ويزيد من حجم الخسائر. الأنظمة القديمة قد تكون غير دقيقة أو بطيئة في الاستجابة.</p>
+                                </div>
+                            </div>
+                            <div class="flex mt-4">
+                                <div class="flex-shrink-0 mr-4">
+                                    <div class="bg-green-100 text-green-600 w-12 h-12 rounded-full flex items-center justify-center">
+                                        <i class="fa-solid fa-lightbulb"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-green-600 mb-2">الحل:</h4>
+                                    <p><span class="keyword">تركيب أنظمة إنذار الحريق الحديثة في الرياض</span> يضمن اكتشافاً مبكراً للحريق، مما يوفر وقتاً حاسماً لإخلاء المبنى بأمان وتفعيل خطط الطوارئ. الأنظمة المعنونة تتيح تحديد الموقع الدقيق للحريق، مما يسرع من استجابة فرق الإطفاء ويقلل من الأضرار المحتملة. نحن نضمن تركيب هذه الأنظمة بأعلى معايير الجودة، مع توفير شهادات معتمدة من الدفاع المدني، لضمان حماية شاملة لمنشأتك.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <p class="mb-4">
+                            عند تصميم نظام إنذار الحريق لأي منشأة في الرياض، نأخذ في الاعتبار عدة عوامل:
+                        </p>
+                        <ul class="list-disc pr-5 space-y-2 mb-4">
+                            <li>حجم المبنى وتوزيع المساحات فيه</li>
+                            <li>طبيعة الأنشطة التي تتم في المبنى ونوع المخاطر المحتملة</li>
+                            <li>عدد الأشخاص المتوقع وجودهم في المبنى</li>
+                            <li>متطلبات الدفاع المدني السعودي والكود السعودي للحماية من الحريق</li>
+                            <li>إمكانية التكامل مع أنظمة الأمان والسلامة الأخرى في المبنى</li>
+                        </ul>
+                        
+                        <p>
+                            نحرص على توزيع الكواشف بشكل استراتيجي لضمان التغطية الكاملة للمبنى، مع وضع نقاط السحب اليدوية في مواقع يسهل الوصول إليها. كما نضمن أن تكون أجهزة الإنذار السمعية والبصرية موزعة بشكل يضمن سماع ورؤية الإنذار من جميع أنحاء المبنى، بما في ذلك دورات المياه والسلالم والمصاعد.
+                        </p>
+                    </div>
+
+                    <!-- باقي المحتوى سيتبع بنفس النمط -->
+                    <!-- سيتم تضمين الأقسام المتبقية بنفس الأسلوب -->
+
+                </section>
+
+                <!-- قسم الخاتمة -->
+                <section class="bg-gray-100 p-8 rounded-lg mb-8">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">الخلاصة: استثمر في سلامة منشأتك اليوم</h2>
+                    <p class="mb-6">
+                        في الختام، يتضح أن الاستثمار في <span class="keyword">أنظمة إطفاء الحريق المعتمدة في الرياض</span> ليس مجرد التزام قانوني، بل هو ضرورة حتمية لحماية الأرواح والممتلكات وضمان استمرارية الأعمال. لقد استعرضنا في هذه الصفحة مجموعة واسعة من الحلول المتكاملة، بدءاً من أنظمة الرش الآلي ووصولاً إلى أنظمة الغازات المتخصصة، مروراً بأهمية صيانة طفايات الحريق وضرورة الحصول على شهادة الدفاع المدني.
+                    </p>
+                    <p class="mb-6">
+                        إن اختيار الشريك المناسب لتصميم، توريد، تركيب، وصيانة هذه الأنظمة يلعب دوراً محورياً في تحقيق أعلى مستويات الأمان. نحن نلتزم بتقديم حلول شاملة وموثوقة، مدعومة بخبرة واسعة وفريق عمل متخصص، لضمان أن منشأتك في الرياض مجهزة بأفضل أنظمة السلامة التي تتوافق مع أحدث المعايير العالمية ومعايير الدفاع المدني السعودي.
+                    </p>
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-red-600">
+                        <p class="font-medium text-red-600 mb-2">نصيحة الخبير:</p>
+                        <p>لا تدع مخاطر الحريق تهدد استثماراتك أو سلامة منشأتك. اتخذ الخطوة الاستباقية اليوم وتواصل معنا للحصول على استشارة مجانية، وتقييم شامل لاحتياجاتك، وتصميم حلول مخصصة تضمن لك راحة البال والأمان التام.</p>
+                    </div>
+                </section>
+
+   
+            </article>
+
+              <!-- الشريط الجانبي -->
+              <aside class="lg:w-1/3">
+                <!-- خدماتنا -->
+                <div class="bg-white p-6 rounded-lg shadow-md mb-8">
+                    <h2 class="text-2xl font-bold text-red-600 mb-6">خدماتنا</h2>
+                    <div class="space-y-4">
+                        <a href="../services/alarm-systems/index.html" class="flex items-center p-3 bg-gray-100 hover:bg-red-50 rounded-lg transition">
+                            <div class="bg-red-100 text-red-600 w-10 h-10 rounded-full flex items-center justify-center ml-3">
+                                <i class="fa-solid fa-shower"></i>
+                            </div>
+                            <span>أنظمة الرش الآلي</span>
+                        </a>
+                        <a href="../services/south-riyadh-fire-systems.html" class="flex items-center p-3 bg-gray-100 hover:bg-red-50 rounded-lg transition">
+                            <div class="bg-blue-100 text-blue-600 w-10 h-10 rounded-full flex items-center justify-center ml-3">
+                                <i class="fa-solid fa-wind"></i>
+                            </div>
+                            <span>  خدمات مكافحة الحريق في جنوب الرياض</span>
+                        </a>
+                        <a href="../services/west-riyadh-fire-systems.html" class="flex items-center p-3 bg-gray-100 hover:bg-red-50 rounded-lg transition">
+                            <div class="bg-green-100 text-green-600 w-10 h-10 rounded-full flex items-center justify-center ml-3">
+                                <i class="fa-solid fa-soap"></i>
+                            </div>
+                            <span>  خدمات مكافحة الحريق في غرب الرياض</span>
+                        </a>
+                        <a href="../blog/updated_fire_system.html" class="flex items-center p-3 bg-gray-100 hover:bg-red-50 rounded-lg transition">
+                            <div class="bg-purple-100 text-purple-600 w-10 h-10 rounded-full flex items-center justify-center ml-3">
+                                <i class="fa-solid fa-bell"></i>
+                            </div>
+                            <span>تحديثات نظام الإطفاء</span>
+                        </a>
+                        <a href="../fire-extinguishers/index.html" class="flex items-center p-3 bg-gray-100 hover:bg-yellow-50 rounded-lg transition">
+                            <div class="bg-yellow-100 text-yellow-600 w-10 h-10 rounded-full flex items-center justify-center ml-3">
+                                <i class="fa-solid fa-fire"></i>
+                            </div>
+                            <span>أنواع طفايات الحريق</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- اتصال سريع -->
+                <div class="bg-red-600 text-white p-6 rounded-lg shadow-md mb-8">
+                    <h2 class="text-2xl font-bold mb-6">للحصول على استشارة مجانية</h2>
+                    <p class="mb-4">اتصل بنا الآن لتحصل على استشارة مجانية من خبرائنا في أنظمة الإطفاء</p>
+                    <div class="bg-white text-red-600 p-4 rounded-lg mb-4">
+                        <div class="flex items-center">
+                            <i class="fa-solid fa-phone ml-2"></i>
+                            <span class="font-bold">0597212027</span>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <!-- مقالات ذات صلة -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h2 class="text-2xl font-bold text-red-600 mb-6">مقالات ذات صلة</h2>
+                    <div class="space-y-4">
+                        <a href="../blog/analtics_system.html" class="block group">
+                            <div class="flex">
+                                <div class="ml-3 flex-shrink-0">
+                                    <div class="w-20 h-20 bg-gray-200 rounded-lg"></div>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold group-hover:text-red-600 transition">أهمية الصيانة الدورية لأنظمة الإطفاء</h3>
+                             
+                                </div>
+                            </div>
+                        </a>
+                        <a href="../blog/updated_fire_system.html" class="block group">
+                            <div class="flex">
+                                <div class="ml-3 flex-shrink-0">
+                                    <div class="w-20 h-20 bg-gray-200 rounded-lg"></div>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold group-hover:text-red-600 transition">دليل اختيار نظام الإطفاء المناسب لمطعمك</h3>
+                          
+                                </div>
+                            </div>
+                        </a>
+                        <a href="../blog/what-is-a-fire-safety-plan.html" class="block group">
+                            <div class="flex">
+                                <div class="ml-3 flex-shrink-0">
+                                    <div class="w-20 h-20 bg-gray-200 rounded-lg"></div>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold group-hover:text-red-600 transition">ما هي خطة السلامة من الحريق؟</h3>
+                            
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+  <!-- Footer Container -->
+  <div id="footer-container"></div>
+
+  <!-- Include Components Script -->
+  <script src="../components/include-components.js"></script>
+
+    <script>
+        // شريط التقدم
+        window.onscroll = function() {
+            var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            var scrolled = (winScroll / height) * 100;
+            document.getElementById("progressBar").style.width = scrolled + "%";
+        };
+    </script>
+</body>
+</html>

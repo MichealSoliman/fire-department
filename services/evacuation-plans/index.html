@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تصميم وتنفيذ خطط الإخلاء | نظرة الإبداع</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #b10f2e 0%, #8a0b24 100%);
+        }
+        
+        .article-content h2 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+            border-right: 4px solid #b10f2e;
+            padding-right: 0.75rem;
+        }
+        
+        .article-content h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #333;
+        }
+        
+        .article-content p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+        
+        .article-content ul, .article-content ol {
+            margin-right: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .article-content li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+        }
+        
+        .sidebar-sticky {
+            position: sticky;
+            top: 6rem;
+        }
+        
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            background-color: #b10f2e;
+            color: white;
+            padding-right: 1.5rem;
+        }
+        
+        .section-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: #b10f2e;
+            color: white;
+            border-radius: 50%;
+            margin-left: 10px;
+        }
+        
+        .info-box {
+            background: #e8f4fd;
+            border-right: 4px solid #3498db;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+        }
+        
+        .warning-box {
+            background: #fef9e7;
+            border-right: 4px solid #f1c40f;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+        }
+        
+        .checklist-box {
+            background: #f0f9f0;
+            border-right: 4px solid #2ecc71;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+        }
+        
+        .stat-card {
+            background: linear-gradient(135deg, #b10f2e 0%, #8a0b24 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .step-card {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .step-card:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+        }
+        
+        .step-number {
+            background: #b10f2e;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-left: 1rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+  <!-- شريط التنقل -->
+<nav class="bg-white shadow-lg sticky top-0 z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex justify-between items-center py-4">
+      
+      <!-- الشعار -->
+      <div class="flex items-center">
+        <div class="w-12 h-12 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+          <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+        </div>
+        <div>
+          <h1 class="text-xl font-bold">نظرة الإبداع</h1>
+          <p class="text-xs text-gray-500">أنظمة السلامة ومكافحة الحرائق</p>
+        </div>
+      </div>
+
+      <!-- روابط القائمة للشاشات الكبيرة -->
+      <div class="hidden md:flex space-x-8">
+        <a href="#" class="text-gray-700 hover:text-[#b10f2e] transition px-4">الرئيسية</a>
+        <a href="../../index.html#about" class="text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+        <a href="../../index.html#features" class="text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+        <a href="../../index.html#fire-safety-projects" class="text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      </div>
+
+      <!-- زر تواصل معنا + أيقونة الهامبرجر -->
+      <div class="flex items-center">
+        <a href="tel:0597212027"
+          class="bg-[#b10f2e] hover:bg-red-800 text-white font-bold py-2 px-6 rounded-lg transition duration-300 hidden md:block">
+          تواصل معنا
+        </a>
+        <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+          <i class="fas fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- القائمة المنسدلة للشاشات الصغيرة -->
+    <div id="mobile-menu" class="hidden flex-col space-y-4 mt-4 pb-4 md:hidden">
+      <a href="#" class="block text-gray-700 hover:text-[#b10f2e] transition">الرئيسية</a>
+      <a href="../../index.html#about" class="block text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+      <a href="../../index.html#features" class="block text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+      <a href="../../index.html#fire-safety-projects" class="block text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      <a href="tel:0597212027" class="block text-gray-700 hover:text-[#b10f2e] transition">تواصل معنا</a>
+    </div>
+  </div>
+</nav>
+
+<!-- سكربت التحكم في القائمة -->
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuToggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+    <!-- قسم الهيدر الرئيسي -->
+    <header class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">تصميم وتنفيذ خطط الإخلاء</h1>
+            <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto">دليل شامل لتصميم وتنفيذ خطط إخلاء فعالة تنقذ الأرواح في حالات الطوارئ</p>
+
+            <div class="max-w-2xl mx-auto relative text-center">
+                <a href="tel:0597212027" class="bg-white hover:bg-gray-100 text-[#b10f2e] py-4 px-8 rounded-lg text-lg font-bold shadow-lg transition duration-300">
+                    <i class="fas fa-phone ml-2"></i> اطلب خطة إخلاء مخصصة
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- محتوى المدونة الرئيسي -->
+    <main class="py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-8">
+                <!-- المحتوى الرئيسي -->
+
+                
+                <div class="lg:w-8/12">
+
+                    <section class="mb-12">
+    <h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-[#b10f2e] inline-block">
+        المقال المميز
+    </h2>
+
+    <div class="bg-white rounded-xl shadow-lg overflow-hidden blog-card">
+        <div class="md:flex">
+            <!-- صورة المقال -->
+            <div class="md:w-5/12">
+                <img src="../../assets/img/Artboard4.webp" 
+                     alt="تعزيز السلامة من الحرائق"
+                     class="w-full h-64 md:h-full object-cover">
+            </div>
+
+            <!-- محتوى المقال -->
+            <div class="md:w-7/12 p-6">
+                <div class="flex items-center mb-4">
+                    <span class="bg-[#b10f2e] text-white text-sm py-1 px-3 rounded-full">
+                        السلامة العامة
+                    </span>
+                    <span class="text-gray-500 text-sm mr-4">
+                        <i class="far fa-clock ml-1"></i> 28 سبتمبر 2025
+                    </span>
+                </div>
+
+                <h3 class="text-2xl font-bold mb-4 leading-snug">
+                    تعزيز السلامة من الحرائق: خطوات عملية لحماية الأرواح والممتلكات
+                </h3>
+
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    تعد **السلامة من الحرائق** ركيزة أساسية لحماية المجتمعات والمنشآت، 
+                    خاصة مع التوسع العمراني والصناعي الذي تشهده المملكة العربية السعودية.  
+                    يساهم تعزيز ثقافة الوعي والتدريب على خطط الإخلاء واستخدام 
+                    **أنظمة مكافحة الحريق الحديثة** في الحد من الخسائر وإنقاذ الأرواح.  
+                    في هذا المقال، نستعرض أفضل الممارسات والاستراتيجيات التي يمكن أن تعتمدها 
+                    المنشآت الحكومية والخاصة للوقاية من الحرائق، مع الالتزام بمتطلبات 
+                    <strong>الدفاع المدني السعودي</strong> والمعايير الدولية للسلامة.
+                </p>
+
+                <div class="flex items-center">
+                    <!-- صورة الكاتب -->
+                    <div class="w-10 h-10 bg-gray-300 rounded-full mr-3 overflow-hidden">
+                        <img src="../../assets/img/images.png" alt="صورة الكاتب" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="mr-3">
+                        <p class="font-medium">د. عبدالله الغامدي</p>
+                        <p class="text-sm text-gray-500">خبير في أنظمة الحماية والسلامة</p>
+                    </div>
+
+                    <!-- زر اقرأ المزيد -->
+                    <a href="../../blog/enhanced_fire_safety_page.html" 
+                       class="mr-auto text-[#b10f2e] font-medium flex items-center hover:underline">
+                        اقرأ المزيد
+                        <i class="fas fa-arrow-left mr-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+                    <article class="bg-white rounded-xl shadow-lg p-6 mb-8">
+                        <div class="flex items-center mb-6">
+                            <span class="bg-[#b10f2e] text-white text-sm py-1 px-3 rounded-full">خطط الطوارئ</span>
+                            <span class="text-gray-500 text-sm mr-4"><i class="far fa-clock ml-1"></i> 30 مايو 2023</span>
+                            <span class="text-gray-500 text-sm"><i class="far fa-eye ml-1"></i> 2,567 مشاهدة</span>
+                        </div>
+
+                        <h1 class="text-3xl font-bold mb-6">تصميم وتنفيذ خطط الإخلاء: دليل شامل لإنقاذ الأرواح</h1>
+
+                        <div class="flex items-center mb-8">
+                            <div class="w-12 h-12 bg-gray-300 rounded-full mr-4">
+                                <img src="../../assets/img/images.png" alt="" >
+                            </div>
+                            <div class="mr-3">
+                                <p class="font-medium">د. سارة العتيبي</p>
+                                <p class="text-sm text-gray-500">خبيرة في إدارة الطوارئ والأزمات</p>
+                            </div>
+                        </div>
+
+                        <img src="../../assets/img/pexels-jakubzerdzicki-30535093.jpg"
+                            alt="تصميم وتنفيذ خطط الإخلاء"
+                            class="w-full h-64 object-cover rounded-lg mb-8">
+
+                        <div class="article-content">
+                            <!-- مقدمة -->
+                            <h2 id="intro"><span class="section-icon"><i class="fas fa-info-circle"></i></span> مقدمة: أهمية خطط الإخلاء في إنقاذ الأرواح</h2>
+                            <p>خطط الإخلاء ليست مجرد وثائق روتينية، بل هي أنظمة حيوية تنقذ الأرواح عند حدوث الطوارئ. تشير الدراسات إلى أن وجود خطة إخلاء فعالة يمكن أن يقلل وقت الإخلاء بنسبة 50% ويقلل الإصابات والوفيات بنسبة تصل إلى 80%.</p>
+                            <p>في هذا الدليل الشامل، سنستعرض بالتفصيل كيفية تصميم وتنفيذ خطط إخلاء متكاملة تلبي احتياجات مختلف أنواع المنشآت، من المباني السكنية إلى المراكز التجارية والمستشفيات والمصانع.</p>
+
+                            <!-- إحصائيات -->
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8">
+                                <div class="stat-card">
+                                    <div class="text-3xl font-bold text-white mb-2">50%</div>
+                                    <p class="text-sm">تقليل وقت الإخلاء مع الخطة الفعالة</p>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="text-3xl font-bold text-white mb-2">80%</div>
+                                    <p class="text-sm">انخفاض في الإصابات والوفيات</p>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="text-3xl font-bold text-white mb-2">65%</div>
+                                    <p class="text-sm">من المنشآت لا تمتلك خطط إخلاء فعالة</p>
+                                </div>
+                            </div>
+
+                            <!-- أساسيات تصميم خطط الإخلاء -->
+                            <h2 id="design-basics"><span class="section-icon"><i class="fas fa-drafting-compass"></i></span> أساسيات تصميم خطط الإخلاء الفعالة</h2>
+                            
+                            <h3>1. تحليل المخاطر وتقييم الموقع</h3>
+                            <p>يبدأ تصميم خطة الإخلاء الفعالة بتحليل دقيق للمخاطر المحتملة وتقييم شامل للموقع.</p>
+                            <ul class="list-disc pr-6">
+                                <li>تحديد جميع مصادر الخطر المحتملة (كهرباء، غازات، مواد قابلة للاشتعال)</li>
+                                <li>تحليل هيكل المبنى ومواد البناء</li>
+                                <li>تقييم عدد القاطنين وخصائصهم (أطفال، كبار السن، ذوي الاحتياجات الخاصة)</li>
+                                <li>دراسة الظروف الجوية والمناخية المؤثرة</li>
+                                <li>تحليل حركة المرور والوصول للطوارئ</li>
+                            </ul>
+                            
+                            <h3>2. تحديد مسارات الإخلاء ومخارج الطوارئ</h3>
+                            <p>مسارات الإخلاء يجب أن تكون واضحة، قصيرة، وآمنة للجميع.</p>
+                            <ul class="list-disc pr-6">
+                                <li>تحديد أقصر مسار للإخلاء من كل نقطة في المبنى</li>
+                                <li>ضمان وجود مسارات إخلاء بديلة</li>
+                                <li>التأكد من عرض المسارات يتناسب مع عدد المستخدمين</li>
+                                <li>تحديد مناطق التجمع الآمنة خارج المبنى</li>
+                                <li>مراعاة احتياجات ذوي الإعاقة في التصميم</li>
+                            </ul>
+                            
+                            <h3>3. أنظمة الإنذار والإشارات</h3>
+                            <p>نظام الإنذار الفعال هو العمود الفقري لأي خطة إخلاء.</p>
+                            <ul class="list-disc pr-6">
+                                <li>تركيب أنظمة إنذار سمعية وبصرية متطورة</li>
+                                <li>استخدام إشارات واضحة ومضيئة لمخارج الطوارئ</li>
+                                <li>توفير أنظمة اتصال داخلية للطوارئ</li>
+                                <li>دمج نظام الإنذار مع أنظمة الإطفاء الآلية</li>
+                                <li>توفير نظام احتياطي للطاقة</li>
+                            </ul>
+
+                            <div class="info-box">
+                                <h3>معلومة هامة</h3>
+                                <p>وفقاً لمعايير NFPA، يجب ألا يتعدى وقت الإخلاء الكلي للمبنى 2.5 دقيقة للطابق الواحد. التصميم الجيد لمسارات الإخلاء يمكن أن يحقق هذا الهدف وينقذ المزيد من الأرواح.</p>
+                            </div>
+
+                            <!-- أنواع خطط الإخلاء -->
+                            <h2 id="evacuation-types"><span class="section-icon"><i class="fas fa-project-diagram"></i></span> أنواع خطط الإخلاء واستراتيجياتها</h2>
+                            
+                            <h3>1. الإخلاء الكلي (Total Evacuation)</h3>
+                            <p>يتم إخلاء المبنى بالكامل في وقت واحد، ويناسب المباني الصغيرة والمتوسطة.</p>
+                            <ul class="list-disc pr-6">
+                                <li>مناسب للمباني التي تقل عن 6 طوابق</li>
+                                <li>يتطلب تنسيقاً بسيطاً نسبياً</li>
+                                <li>مثالي عندما يكون الخطر عاماً وشاملاً</li>
+                                <li>يتطلب مسارات إخلاء كافية للجميع</li>
+                                <li>يحتاج إلى مناطق تجمع واسعة</li>
+                            </ul>
+                            
+                            <h3>2. الإخلاء المرحلي (Phased Evacuation)</h3>
+                            <p>يتم إخلاء المبنى على مراحل، بدءاً من المناطق الأكثر تعرضاً للخطر.</p>
+                            <ul class="list-disc pr-6">
+                                <li>مناسب للمباني الشاهقة والكبيرة</li>
+                                <liيقلل الازدحام على مخارج الطوارئ</li>
+                                <li>يتطلب نظام اتصال متطوراً</li>
+                                <li>يحتاج إلى تدريب مكثف للموظفين</li>
+                                <li>يتطلب تصنيفاً واضحاً للمناطق حسب الأولوية</li>
+                            </ul>
+                            
+                            <h3>3. الإخلاء الأفقي (Horizontal Evacuation)</h3>
+                            <p>نقل الأشخاص إلى مناطق آمنة داخل نفس الطابق.</p>
+                            <ul class="list-disc pr-6">
+                                <li>مثالي للمستشفيات ودور الرعاية</li>
+                                <li>يناسب الأشخاص غير القادرين على استخدام السلالم</li>
+                                <li>يتطلب مناطق حماية داخلية مجهزة</li>
+                                <li>يحتاج إلى أبواب مقاومة للحريق</li>
+                                <li>يتطلب تهوية مضادة للدخان</li>
+                            </ul>
+                            
+                            <h3>4. الإخلاء الرأسي (Vertical Evacuation)</h3>
+                            <p>نقل الأشخاص من الطوابق العليا إلى الطوابق السفلية أو الأرضية.</p>
+                            <ul class="list-disc pr-6">
+                                <li>الطريقة التقليدية للإخلاء في المباني</li>
+                                <li>يتطلب سلالم آمنة ومضاءة</li>
+                                <li>يحتاج إلى أنظمة مساعدة لذوي الاحتياجات</li>
+                                <li>يتأثر بعدد وسعة السلالم المتاحة</li>
+                                <li>يجب مراعاة قدرة الأشخاص على النزول</li>
+                            </ul>
+
+                            <!-- خطوات تنفيذ خطة الإخلاء -->
+                            <h2 id="implementation"><span class="section-icon"><i class="fas fa-cogs"></i></span> خطوات تنفيذ خطة الإخلاء خطوة بخطوة</h2>
+                            
+                            <div class="step-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="step-number">1</div>
+                                    <h3 class="text-xl font-bold">التخطيط المبدئي والتحضير</h3>
+                                </div>
+                                <p>مرحلة جمع المعلومات والبيانات الأساسية لتخطيط خطة الإخلاء.</p>
+                                <ul class="list-disc pr-6 mt-2">
+                                    <li>تشكيل فريق تخطيط الإخلاء</li>
+                                    <li>جمع مخططات المبنى والمرافق</li>
+                                    <li>إجراء مسح ميداني شامل</li>
+                                    <li>تحديد مصادر الخطر المحتملة</li>
+                                    <li>دراسة الخصائص الديموغرافية للمستخدمين</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="step-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="step-number">2</div>
+                                    <h3 class="text-xl font-bold">التصميم التفصيلي للخطة</h3>
+                                </div>
+                                <p>تحويل البيانات المجمعة إلى خطة إخلاء عملية ومفصلة.</p>
+                                <ul class="list-disc pr-6 mt-2">
+                                    <li>رسم خرائط الإخلاء التفصيلية</li>
+                                    <li>تحديد مسؤوليات فريق الطوارئ</li>
+                                    <li>تصميم بروتوكولات الاتصال</li>
+                                    <li>تحديد معدات الطوارئ المطلوبة</li>
+                                    <li>وضع إجراءات خاصة بذوي الاحتياجات</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="step-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="step-number">3</div>
+                                    <h3 class="text-xl font-bold">التجهيزات المادية</h3>
+                                </div>
+                                <p>توفير وتجهيز البنية التحتية اللازمة لتنفيذ الخطة.</p>
+                                <ul class="list-disc pr-6 mt-2">
+                                    <li>تركيب أنظمة الإنذار والإشارات</li>
+                                    <li>تجهيز مخارج الطوارئ ومسارات الهروب</li>
+                                    <li>توفير معدات الإطفاء والإنقاذ</li>
+                                    <li>تركيب أنظمة الإضاءة الطارئة</li>
+                                    <li>تجهيز مناطق التجمع الآمنة</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="step-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="step-number">4</div>
+                                    <h3 class="text-xl font-bold">التدريب والتوعية</h3>
+                                </div>
+                                <p>ضمان فهم جميع المعنيين للخطة وقدرتهم على تنفيذها.</p>
+                                <ul class="list-disc pr-6 mt-2">
+                                    <li>تدريب فريق الطوارئ الداخلي</li>
+                                    <li>توعية جميع المستخدمين بالخطة</li>
+                                    <li>إجراء تمارين إخلاء تدريبية</li>
+                                    <li>توزيع أدلة الإخلاء المبسطة</li>
+                                    <li>عقد ورش عمل تخصصية</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="step-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="step-number">5</div>
+                                    <h3 class="text-xl font-bold">التنفيذ والمراقبة</h3>
+                                </div>
+                                <p>تنفيذ الخطة مع المراقبة المستمرة للأداء.</p>
+                                <ul class="list-disc pr-6 mt-2">
+                                    <li>تنفيذ تمارين إخلاء حقيقية</li>
+                                    <li>مراقبة وقت الاستجابة والإخلاء</li>
+                                    <li>تقييم سلوك المستخدمين</li>
+                                    <li>توثيق الملاحظات والملاحظات</li>
+                                    <li>قياس مدى تحقيق الأهداف</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="step-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="step-number">6</div>
+                                    <h3 class="text-xl font-bold">التقييم والتحسين</h3>
+                                </div>
+                                <p>تحليل نتائج التنفيذ وتحسين الخطة باستمرار.</p>
+                                <ul class="list-disc pr-6 mt-2">
+                                    <li>تحليل بيانات تمارين الإخلاء</li>
+                                    <li>تحديد نقاط الضعف والتحسين</li>
+                                    <li>تحديث الخطة بناءً على النتائج</li>
+                                    <li>مواكبة التغيرات في المبنى أو المستخدمين</li>
+                                    <li>الالتزام بالمراجعة الدورية</li>
+                                </ul>
+                            </div>
+
+                            <!-- إجراءات خاصة بأنواع المنشآت -->
+                            <h2 id="building-types"><span class="section-icon"><i class="fas fa-building"></i></span> إجراءات إخلاء خاصة بأنواع المنشآت المختلفة</h2>
+                            
+                            <h3>1. المباني السكنية والشقق</h3>
+                            <p>تتطلب خطط إخلاء تراعي تنوع الأعمار والقدرات البدنية للسكان.</p>
+                            <ul class="list-disc pr-6">
+                                <li>تحديد مسؤول في كل طابق للإشراف على الإخلاء</li>
+                                <li>توفير كراسي متحركة ومنزلقات للطوارئ</li>
+                                <li>تدريب السكان على إجراءات الإخلاء الأساسية</li>
+                                <li>تجهيز نقاط تجمع آمنة بعيدة عن المبنى</li>
+                                <li>نظام إنذار واضح ومفهوم للجميع</li>
+                            </ul>
+                            
+                            <h3>2. المراكز التجارية والمولات</h3>
+                            <p>تحدي الكثافة السكانية العالية وتنوع الفئات العمرية.</p>
+                            <ul class="list-disc pr-6">
+                                <li>نظام إخلاء مرحلي لتجنب الازدحام</li>
+                                <li>تجهيز مسارات إخلاء واضحة وواسعة</li>
+                                <li>تدريب موظفي المحلات على توجيه الزبائن</li>
+                                <li>نظام صوتي واضح للإرشادات</li>
+                                <li>تحديد مسارات إخلاء خاصة بالعمال</li>
+                            </ul>
+                            
+                            <h3>3. المستشفيات والمراكز الطبية</h3>
+                            <p>أكثر أنواع المنشآت تعقيداً في عمليات الإخلاء.</p>
+                            <ul class="list-disc pr-6">
+                                <li>إخلاء أفقي للمرضى غير القادرين على الحركة</li>
+                                <li>تصنيف المرضى حسب أولوية الإخلاء</li>
+                                <li>تجهيز غرف عازلة للحريق والدخان</li>
+                                <li>نظام إخلاء متدرج حسب خطورة الموقف</li>
+                                <li>تدريب مكثف للطواقم الطبية</li>
+                            </ul>
+                            
+                            <h3>4. المصانع والمنشآت الصناعية</h3>
+                            <p>تحديات المواد الخطرة والمساحات الواسعة.</p>
+                            <ul class="list-disc pr-6">
+                                <li>تحديد مناطق الخطر ومسارات الإخلاء الآمنة</li>
+                                <li>إجراءات خاصة للتعامل مع المواد الخطرة</li>
+                                <li>نظام إنذار متطور يعمل في الضوضاء العالية</li>
+                                <li>تجهيز معدات إطفاء متخصصة</li>
+                                <li>تدريب العمال على إجراءات الطوارئ</li>
+                            </ul>
+                            
+                            <h3>5. المدارس والمؤسسات التعليمية</h3>
+                            <p>تركيز على سلامة الأطفال واليافعين.</p>
+                            <ul class="list-disc pr-6">
+                                <li>خطط إخلاء مبسطة ومناسبة للأعمار</li>
+                                <li>تمارين إخلاء منتظمة ومخطط لها</li>
+                                <li>تحديد مسؤوليات المعلمين والإداريين</li>
+                                <li>نظام لحصر الطلاب بعد الإخلاء</li>
+                                <li>تنسيق مع أولياء الأمور</li>
+                            </ul>
+
+                            <div class="warning-box">
+                                <h3>تحذير هام</h3>
+                                <p>عدم وجود خطة إخلاء فعالة أو عدم تدريب المستخدمين عليها يجعل المنشأة عرضة لكوارث بشرية عند حدوث الطوارئ. الاستثمار في خطة إخلاء محكمة هو استثمار في حماية الأرواح والممتلكات.</p>
+                            </div>
+
+                            <!-- تدريب فرق الطوارئ -->
+                            <h2 id="emergency-teams"><span class="section-icon"><i class="fas fa-users-cog"></i></span> تدريب وتأهيل فرق الطوارئ والإخلاء</h2>
+                            
+                            <h3>1. تشكيل فريق الطوارئ الداخلي</h3>
+                            <p>اختيار وتدريب فريق متخصص لإدارة عمليات الإخلاء.</p>
+                            <ul class="list-disc pr-6">
+                                <li>مدير الطوارئ (Emergency Director)</li>
+                                <li>منسق الإخلاء (Evacuation Coordinator)</li>
+                                <li>مراقبو الطوابق (Floor Wardens)</li>
+                                <li>مسعفو الإسعافات الأولية (First Aid Officers)</li>
+                                <li>منسق الاتصالات (Communications Coordinator)</li>
+                            </ul>
+                            
+                            <h3>2. برامج التدريب المتخصصة</h3>
+                            <p>تطوير برامج تدريبية شاملة تغطي جميع جوانب الإخلاء.</p>
+                            <ul class="list-disc pr-6">
+                                <li>تدريب على استخدام معدات الإطفاء</li>
+                                <li>تدريب على الإسعافات الأولية والإنقاذ</li>
+                                <li>تدريب على إدارة الحشود وتوجيهها</li>
+                                <li>تدريب على الاتصالات في الطوارئ</li>
+                                <li>محاكاة سيناريوهات طوارئ متنوعة</li>
+                            </ul>
+                            
+                            <h3>3. تمارين الإخلاء الواقعية</h3>
+                            <p>إجراء تمارين إخلاء منتظمة لضمان الجاهزية.</p>
+                            <ul class="list-disc pr-6">
+                                <li>تمارين إخلاء مخططة ومعلنة</li>
+                                <li>تمارين إخلاء مفاجئة غير مخططة</li>
+                                <li>تمارين إخلاء جزئية لمناطق محددة</li>
+                                <li>تمارين إخلاء كاملة للمبنى</li>
+                                <li>تمارين تنسيق مع فرق الطوارئ الخارجية</li>
+                            </ul>
+
+                            <!-- أنظمة ومعدات الإخلاء -->
+                            <h2 id="evacuation-systems"><span class="section-icon"><i class="fas fa-toolbox"></i></span> أنظمة ومعدات الإخلاء الأساسية</h2>
+                            
+                            <h3>1. أنظمة الإنذار والإشارات</h3>
+                            <p>تجهيزات أساسية لا غنى عنها في أي خطة إخلاء.</p>
+                            <ul class="list-disc pr-6">
+                                <li>أنظمة إنذار حريق متطورة</li>
+                                <li>إشارات مضيئة لمخارج الطوارئ</li>
+                                <li>أنظمة إضاءة طارئة ذاتية الشحن</li>
+                                <li>أنظمة اتصال الطوارئ الداخلية</li>
+                                <li>مكبرات صوت للإرشادات الصوتية</li>
+                            </ul>
+                            
+                            <h3>2. معدات السلامة والإخلاء</h3>
+                            <p>معدات مساعدة لتسهيل عملية الإخلاء.</p>
+                            <ul class="list-disc pr-6">
+                                <li>طفايات الحريق بأنواعها</li>
+                                <li>بطاطين الإطفاء والإسعاف</li>
+                                <li>معدات الإنقاذ (حبال، سلالم)</li>
+                                <li>كراسي متحركة للإخلاء</li>
+                                <li>منزلقات الطوارئ للمباني الشاهقة</li>
+                            </ul>
+                            
+                            <h3>3. أنظمة مساعدة لذوي الاحتياجات</h3>
+                            <p>تجهيزات خاصة لضمان إخلاء الجميع بأمان.</p>
+                            <ul class="list-disc pr-6">
+                                <li>كراسي إخلاء للسلالم</li>
+                                <li>منصات رفع كهربائية</li>
+                                <li>غرف ملاجئ مضادة للحريق</li>
+                                <li>أنظمة اتصال خاصة</li>
+                                <li>مسارات إخلاء مخصصة</li>
+                            </ul>
+
+                            <!-- قائمة مراجعة شاملة -->
+                            <h2 id="comprehensive-checklist"><span class="section-icon"><i class="fas fa-clipboard-list"></i></span> قائمة مراجعة شاملة لخطة الإخلاء</h2>
+                            
+                            <div class="checklist-box">
+                                <h3>التخطيط والتصميم</h3>
+                                <ul class="list-disc pr-6">
+                                    <li>✓ تحليل مخاطر شامل للمنشأة</li>
+                                    <li>✓ تحديد جميع مخارج الطوارئ</li>
+                                    <li>✓ رسم خرائط إخلاء واضحة</li>
+                                    <li>✓ تحديد مناطق التجمع الآمنة</li>
+                                    <li>✓ وضع إجراءات للإخلاء الأفقي والرأسي</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="checklist-box">
+                                <h3>التجهيزات والمعدات</h3>
+                                <ul class="list-disc pr-6">
+                                    <li>✓ تركيب أنظمة إنذار فعالة</li>
+                                    <li>✓ توفير إضاءة طارئة كافية</li>
+                                    <li>✓ تجهيز معدات الإطفاء</li>
+                                    <li>✓ تركيب إشارات واضحة</li>
+                                    <li>✓ توفير معدات لذوي الاحتياجات</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="checklist-box">
+                                <h3>التدريب والتأهيل</h3>
+                                <ul class="list-disc pr-6">
+                                    <li>✓ تدريب فريق الطوارئ</li>
+                                    <li>✓ توعية جميع المستخدمين</li>
+                                    <li>✓ إجراء تمارين إخلاء منتظمة</li>
+                                    <li>✓ تحديث الخطط باستمرار</li>
+                                    <li>✓ التنسيق مع فرق الطوارئ الخارجية</li>
+                                </ul>
+                            </div>
+
+                            <!-- الخاتمة -->
+                            <div class="bg-gray-100 p-8 rounded-xl mt-8" id="conclusion">
+                                <h2 class="text-2xl font-bold text-[#b10f2e] mb-4"><span class="section-icon"><i class="fas fa-flag"></i></span> الخاتمة: نحو بيئة أكثر أماناً للجميع</h2>
+                                <p class="mb-4">تصميم وتنفيذ خطط الإخلاء الفعالة ليس رفاهية، بل ضرورة حتمية في عالم اليوم. كل دقيقة تستثمر في التخطيط والتدريب يمكن أن تنقذ أرواحاً كثيرة عند حدوث الطوارئ.</p>
+                                <p class="mb-4">في <strong>شركة "نظرة الإبداع"</strong>، نقدم حلولاً متكاملة لتصميم وتنفيذ خطط الإخلاء المخصصة، بدءاً من التحليل الشامل للمخاطر وانتهاءً بالتدريب العملي والتقييم المستمر. نضمن لك خطة إخلاء تلبي أعلى المعايير المحلية والدولية.</p>
+                                <p>لا تنتظر حدوث الطارئ. ابدأ اليوم في حماية منشأتك والعاملين فيها من خلال خطة إخلاء محكمة ومجدولة.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- الشريط الجانبي -->
+                <div class="lg:w-4/12">
+                    <div class="sidebar-sticky space-y-8">
+                        <!-- التنقل بين الأقسام -->
+                        <div class="bg-white rounded-xl shadow-lg p-6">
+                            <h3 class="text-xl font-bold mb-4">دليل التنقل السريع</h3>
+                            <div class="space-y-2">
+                                <a href="#intro" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-info-circle ml-2"></i> مقدمة
+                                </a>
+                                <a href="#design-basics" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-drafting-compass ml-2"></i> أساسيات التصميم
+                                </a>
+                                <a href="#evacuation-types" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-project-diagram ml-2"></i> أنواع خطط الإخلاء
+                                </a>
+                                <a href="#implementation
+" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-cogs ml-2"></i> خطوات التنفيذ
+                                </a>
+                                <a href="#building-types" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-building ml-2"></i> أنواع المنشآت
+                                </a>
+                                <a href="#emergency-teams" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-users-cog ml-2"></i> فرق الطوارئ
+                                </a>
+                                <a href="#evacuation-systems" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-toolbox ml-2"></i> أنظمة الإخلاء
+                                </a>
+                                <a href="#comprehensive-checklist" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-clipboard-list ml-2"></i> قائمة المراجعة
+                                </a>
+                                <a href="#conclusion" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-flag ml-2"></i> الخاتمة
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- دعوة للعمل -->
+                        <div class="gradient-bg text-white rounded-xl shadow-lg p-6 text-center">
+                            <h3 class="text-xl font-bold mb-4">هل تحتاج إلى خطة إخلاء مخصصة؟</h3>
+                            <p class="mb-4">فريقنا من الخبراء جاهز لمساعدتك في تصميم وتنفيذ خطة إخلاء تلبي احتياجات منشأتك</p>
+                            <a href="tel:0597212027" class="bg-white hover:bg-gray-100 text-[#b10f2e] py-3 px-6 rounded-lg font-bold w-full transition duration-300">
+                                <i class="fas fa-phone ml-2"></i> اتصل بنا الآن
+                            </a>
+                        </div>
+
+
+                        <!-- تحميل موارد -->
+                        <div class="bg-white rounded-xl shadow-lg p-6">
+                            <h3 class="text-xl font-bold mb-4">موارد للتحميل</h3>
+                            <div class="space-y-3">
+                                <a href="tel:0597212027" class="flex items-center justify-between p-3 border border-gray-200 rounded-lg hover:border-[#b10f2e] transition">
+                                    <div class="flex items-center">
+                                        <i class="fas fa-file-pdf text-[#b10f2e] text-xl ml-3"></i>
+                                        <span>نموذج خطة إخلاء قابلة للتعديل</span>
+                                    </div>
+                                    <i class="fas fa-download text-gray-400"></i>
+                                </a>
+                                <a href="tel:0597212027" class="flex items-center justify-between p-3 border border-gray-200 rounded-lg hover:border-[#b10f2e] transition">
+                                    <div class="flex items-center">
+                                        <i class="fas fa-file-excel text-green-600 text-xl ml-3"></i>
+                                        <span>قائمة مراجعة شاملة لخطة الإخلاء</span>
+                                    </div>
+                                    <i class="fas fa-download text-gray-400"></i>
+                                </a>
+                                <a href="tel:0597212027" class="flex items-center justify-between p-3 border border-gray-200 rounded-lg hover:border-[#b10f2e] transition">
+                                    <div class="flex items-center">
+                                        <i class="fas fa-file-word text-blue-600 text-xl ml-3"></i>
+                                        <span>دليل تدريب فرق الطوارئ</span>
+                                    </div>
+                                    <i class="fas fa-download text-gray-400"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- إحصائيات سريعة -->
+                        <div class="bg-white rounded-xl shadow-lg p-6">
+                            <h3 class="text-xl font-bold mb-4">حقائق سريعة</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <i class="fas fa-clock text-[#b10f2e] mt-1 ml-3"></i>
+                                    <div>
+                                        <h4 class="font-bold">2.5 دقيقة فقط</h4>
+                                        <p class="text-sm text-gray-600">الوقت المثالي لإخلاء طابق واحد وفق المعايير الدولية</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i class="fas fa-users text-[#b10f2e] mt-1 ml-3"></i>
+                                    <div>
+                                        <h4 class="font-bold">80% من الإصابات</h4>
+                                        <p class="text-sm text-gray-600">تحدث بسبب عدم وجود خطة إخلاء فعالة</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i class="fas fa-building text-[#b10f2e] mt-1 ml-3"></i>
+                                    <div>
+                                        <h4 class="font-bold">65% من المنشآت</h4>
+                                        <p class="text-sm text-gray-600">لا تمتلك خطط إخلاء فعالة ومجددة</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+   <!-- قسم CTA نهائي -->
+    <section class="py-16 px-4 bg-[#1a1a1a] text-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">هل تحتاج إلى استشارة في أنظمة السلامة من الحرائق؟</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">فريقنا من الخبراء المعتمدين جاهز لمساعدتك في تصميم وتنفيذ أنظمة
+                سلامة متكاملة تلبي جميع المعايير المحلية والدولية.</p>
+            <div class="flex flex-col md:flex-row justify-center  space-y-4 md:space-y-0 md:space-x-6">
+                <a href="tel:0597212027"
+                    class="bg-[#b10f2e] hover:bg-red-800 text-white ml-3 font-bold py-4  px-8 rounded-lg text-xl transition duration-300">احجز
+                    استشارتك المجانية الآن</a>
+                <a href="tel:tel:0597212027"
+                    class="bg-transparent border-2  border-white hover:bg-white hover:text-[#1a1a1a] text-white font-bold py-4 px-8 rounded-lg text-xl transition duration-300">اتصل
+                    بنا:  0597212027 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="bg-[#1a1a1a] text-white py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-fire-extinguisher text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">نظرة الإبداع</h3>
+                            <p class="text-xs text-gray-400">أنظمة السلامة ومكافحة الحرائق</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">متخصصون في أنظمة السلامة ومكافحة الحرائق وفقاً لأعلى المعايير العالمية
+                        والمحلية.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">روابط سريعة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الرئيسية</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">من نحن</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المدونة</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الخدمات</a></li>
+                        
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المشاريع</a></li>
+                        <li><a href="tel:0597212027" class="text-gray-400 hover:text-white transition">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">فئات المدونة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#public" class="text-gray-400 hover:text-white transition">المنشآت العامة</a></li>
+                        <li><a href="#alarm" class="text-gray-400 hover:text-white transition">أنظمة الإنذار</a></li>
+                        <li><a href="#fire-system" class="text-gray-400 hover:text-white transition">أنظمة الإطفاء</a>
+                        </li>
+                        <li><a href="#saudi-code" class="text-gray-400 hover:text-white transition">كود البناء
+                                السعودي</a></li>
+                        <li><a href="#training" class="text-gray-400 hover:text-white transition">التدريب والتأهيل</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">تواصل معنا</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt ml-2"></i>
+                            الرياض، المملكة العربية السعودية
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone ml-2"></i>
+                            <a href="tel:0597212027" class="hover:text-white transition">0597212027</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope ml-2"></i>
+                            <a href="mailto:info@nazrat-ibda.com"
+                                class="hover:text-white transition">info@nazrat-ibda.com</a>
+                        </li>
+                    </ul>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition ml-3">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- حقوق النشر -->
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-400 text-sm">
+                <p>© 2025 جميع الحقوق محفوظة لشركة نظرة الإبداع</p>
+                <p class="mt-1">تصميم وتطوير بواسطة <a href="#" class="text-[#b10f2e] hover:underline">فريق الإبداع</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // إضافة تفاعل للروابط في الشريط الجانبي
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                // إزالة النشاط من جميع الروابط
+                document.querySelectorAll('.nav-link').forEach(l => {
+                    l.classList.remove('active');
+                });
+                // إضافة النشاط للرابط المختار
+                this.classList.add('active');
+            });
+        });
+
+        // تفعيل التمرير السلس للروابط
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

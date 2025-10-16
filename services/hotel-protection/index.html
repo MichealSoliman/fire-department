@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كيف تحمي فندقك من أخطار الحرائق: دليل شامل</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #b10f2e 0%, #8a0b24 100%);
+        }
+        
+        .article-content h2 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+            border-right: 4px solid #b10f2e;
+            padding-right: 0.75rem;
+        }
+        
+        .article-content h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #333;
+        }
+        
+        .article-content p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+        
+        .article-content ul, .article-content ol {
+            margin-right: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .article-content li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+        }
+        
+        .sidebar-sticky {
+            position: sticky;
+            top: 6rem;
+        }
+        
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            background-color: #b10f2e;
+            color: white;
+            padding-right: 1.5rem;
+        }
+        
+        .section-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: #b10f2e;
+            color: white;
+            border-radius: 50%;
+            margin-left: 10px;
+        }
+        
+        .info-box {
+            background: #e8f4fd;
+            border-right: 4px solid #3498db;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+        }
+        
+        .warning-box {
+            background: #fef9e7;
+            border-right: 4px solid #f1c40f;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+        }
+        
+        .checklist-box {
+            background: #f0f9f0;
+            border-right: 4px solid #2ecc71;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+        }
+        
+        .stat-card {
+            background: linear-gradient(135deg, #b10f2e 0%, #8a0b24 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+  <!-- شريط التنقل -->
+<nav class="bg-white shadow-lg sticky top-0 z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex justify-between items-center py-4">
+      
+      <!-- الشعار -->
+      <div class="flex items-center">
+        <div class="w-12 h-12 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+          <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+        </div>
+        <div>
+          <h1 class="text-xl font-bold">نظرة الإبداع</h1>
+          <p class="text-xs text-gray-500">أنظمة السلامة ومكافحة الحرائق</p>
+        </div>
+      </div>
+
+      <!-- روابط القائمة للشاشات الكبيرة -->
+      <div class="hidden md:flex space-x-8">
+        <a href="#" class="text-gray-700 hover:text-[#b10f2e] transition px-4">الرئيسية</a>
+        <a href="../../index.html#about" class="text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+        <a href="../../index.html#features" class="text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+        <a href="../../index.html#fire-safety-projects" class="text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      </div>
+
+      <!-- زر تواصل معنا + أيقونة الهامبرجر -->
+      <div class="flex items-center">
+        <a href="tel:0597212027"
+          class="bg-[#b10f2e] hover:bg-red-800 text-white font-bold py-2 px-6 rounded-lg transition duration-300 hidden md:block">
+          تواصل معنا
+        </a>
+        <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+          <i class="fas fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- القائمة المنسدلة للشاشات الصغيرة -->
+    <div id="mobile-menu" class="hidden flex-col space-y-4 mt-4 pb-4 md:hidden">
+      <a href="#" class="block text-gray-700 hover:text-[#b10f2e] transition">الرئيسية</a>
+      <a href="../../index.html#about" class="block text-gray-700 hover:text-[#b10f2e] transition">من نحن</a>
+      <a href="../../index.html#features" class="block text-gray-700 hover:text-[#b10f2e] transition">الخدمات</a>
+      <a href="../../index.html#fire-safety-projects" class="block text-gray-700 hover:text-[#b10f2e] transition">المشاريع</a>
+      <a href="tel:0597212027" class="block text-gray-700 hover:text-[#b10f2e] transition">تواصل معنا</a>
+    </div>
+  </div>
+</nav>
+
+<!-- سكربت التحكم في القائمة -->
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuToggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+    <!-- قسم الهيدر الرئيسي -->
+    <header class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">كيف تحمي فندقك من أخطار الحرائق: دليل شامل</h1>
+            <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto">إجراءات وقائية وأنظمة حماية ضرورية لحماية فندقك من أخطار الحرائق</p>
+
+            <div class="max-w-2xl mx-auto relative text-center">
+                <a href="tel:0597212027" class="bg-white hover:bg-gray-100 text-[#b10f2e] py-4 px-8 rounded-lg text-lg font-bold shadow-lg transition duration-300">
+                    <i class="fas fa-phone ml-2"></i> اتصل بنا الآن
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- محتوى المدونة الرئيسي -->
+    <main class="py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-8">
+                <!-- المحتوى الرئيسي -->
+                <div class="lg:w-8/12">
+
+ <section class="mb-12">
+    <h2 class="text-2xl font-bold mb-6 pb-2 border-b-2 border-[#b10f2e] inline-block">
+        المقال المميز
+    </h2>
+
+    <div class="bg-white rounded-xl shadow-lg overflow-hidden blog-card">
+        <div class="md:flex">
+            <!-- صورة المقال -->
+            <div class="md:w-5/12">
+                <img src="../../assets/img/Artboard7.webp" 
+                     alt="الدليل الشامل لخدمات المنازل والمنشآت في السعودية"
+                     class="w-full h-64 md:h-full object-cover">
+            </div>
+
+            <!-- محتوى المقال -->
+            <div class="md:w-7/12 p-6">
+                <div class="flex items-center mb-4">
+                    <span class="bg-[#b10f2e] text-white text-sm py-1 px-3 rounded-full">
+                        خدمات المنازل والمنشآت
+                    </span>
+                    <span class="text-gray-500 text-sm mr-4">
+                        <i class="far fa-clock ml-1"></i> 28 سبتمبر 2025
+                    </span>
+                </div>
+
+                <h3 class="text-2xl font-bold mb-4">
+                    الدليل الشامل لخدمات المنازل والمنشآت في المملكة (جدة والرياض)
+                </h3>
+
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    تقدم مدينتا <strong>جدة</strong> و<strong>الرياض</strong> مجموعة واسعة من الخدمات الحيوية 
+                    التي تهدف إلى رفع مستوى الأمان والجودة في المنازل والمنشآت، 
+                    بدءًا من خدمات الصيانة الدورية، مرورًا بخدمات أنظمة مكافحة الحريق، 
+                    وصولاً إلى الحلول التقنية المتطورة لإدارة المباني.  
+                    في هذا المقال، نقدم دليلاً شاملاً يغطي أفضل الممارسات، وأحدث التقنيات، 
+                    وأهم النصائح التي تساعد أصحاب المنازل والشركات على اختيار الخدمات المناسبة 
+                    بما يتوافق مع معايير <strong>الدفاع المدني السعودي</strong> وأحدث متطلبات السلامة.
+                </p>
+
+                <div class="flex items-center">
+                    <!-- صورة الكاتب -->
+                    <div class="w-10 h-10 bg-gray-300 rounded-full mr-3 overflow-hidden">
+                        <img src="../../assets/img/images.png" alt="صورة الكاتب" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="mr-3">
+                        <p class="font-medium">م. فهد القحطاني</p>
+                        <p class="text-sm text-gray-500">خبير إدارة وتشغيل المنشآت</p>
+                    </div>
+
+                    <!-- زر اقرأ المزيد -->
+                    <a href="../../companies/index.html" 
+                       class="mr-auto text-[#b10f2e] font-medium flex items-center hover:underline">
+                        اقرأ المزيد
+                        <i class="fas fa-arrow-left mr-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+                    <article class="bg-white rounded-xl shadow-lg p-6 mb-8">
+                        <div class="flex items-center mb-6">
+                            <span class="bg-[#b10f2e] text-white text-sm py-1 px-3 rounded-full">السلامة في الفنادق</span>
+                            <span class="text-gray-500 text-sm mr-4"><i class="far fa-clock ml-1"></i> 20 مايو 2023</span>
+                            <span class="text-gray-500 text-sm"><i class="far fa-eye ml-1"></i> 3,425 مشاهدة</span>
+                        </div>
+
+                        <h1 class="text-3xl font-bold mb-6">كيف تحمي فندقك من أخطار الحرائق: دليل شامل</h1>
+
+                        <div class="flex items-center mb-8 ">
+                            <div class="w-12 h-12 bg-gray-300 rounded-full mr-4">
+                                <img src="../../assets/img/images.png" alt="" >
+                            </div>
+                            <div class="mr-3">
+                                <p class="font-medium">د. أحمد السديري</p>
+                                <p class="text-sm text-gray-500">خبير استشاري في سلامة المنشآت الفندقية</p>
+                            </div>
+                        </div>
+
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                            alt="أنظمة السلامة من الحرائق في الفنادق"
+                            class="w-full h-64 object-cover rounded-lg mb-8">
+
+                        <div class="article-content">
+
+                            
+                            <!-- مقدمة -->
+                            <h2 id="intro"><span class="section-icon"><i class="fas fa-fire"></i></span> مقدمة</h2>
+                            <p>تشكل الفنادق بيئة معقدة من حيث متطلبات السلامة من الحرائق بسبب تعدد طوابقها، ووجود غرف نوم متلاصقة، وقاعات احتفالات، ومطاعم، ومرافق خدمية متنوعة. كما يضيف وجود نزلاء غير ملمين بمعايير السلامة تحدياً إضافياً في حالات الطوارئ.</p>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8">
+                                <div class="stat-card">
+                                    <div class="text-3xl font-bold text-white mb-2">68%</div>
+                                    <p class="text-sm">من حرائق الفنادق تبدأ في المطابخ أو مناطق الخدمات</p>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="text-3xl font-bold text-white mb-2">42%</div>
+                                    <p class="text-sm">من الفنادق لا تمتلك أنظمة إنذار حديثة وكافية</p>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="text-3xl font-bold text-white mb-2">91%</div>
+                                    <p class="text-sm">من النزلاء لا يقرأون إجراءات السلامة المقدمة في الغرف</p>
+                                </div>
+                            </div>
+
+                            <!-- المخاطر الرئيسية -->
+                            <h2 id="risks"><span class="section-icon"><i class="fas fa-exclamation-triangle"></i></span> المخاطر الرئيسية في الفنادق</h2>
+                            
+                            <h3>1. المطابخ والمناطق الغذائية</h3>
+                            <p>تعتبر المطابخ من أكثر المناطق خطورة في الفنادق بسبب:</p>
+                            <ul class="list-disc pr-6">
+                                <li>استخدام الزيوت الساخنة وأسطح الطهي</li>
+                                <li>تراكم الشحوم في أنظمة التهوية</li>
+                                <li>التخزين غير الآمن للمواد القابلة للاشتعال</li>
+                                <li>الأجهزة الكهربائية عالية الاستهلاك للطاقة</li>
+                            </ul>
+                            
+                            <h3>2. الأنظمة الكهربائية</h3>
+                            <p>تشكل الأنظمة الكهربائية مصدر خطر رئيسي بسبب:</p>
+                            <ul class="list-disc pr-6">
+                                <li>التوصيلات الكهربائية الزائدة عن الحمل</li>
+                                <li>الأجهزة الإلكترونية القديمة أو المعطلة</li>
+                                <li>أسلاك ممزقة أو تالفة</li>
+                                <li>أنظمة إضاءة غير آمنة</li>
+                            </ul>
+                            
+                            <h3>3. مناطق التدخين</h3>
+                            <p>تمثل مناطق التدخين خطراً كبيراً بسبب:</p>
+                            <ul class="list-disc pr-6">
+                                <li>التدخين في الأماكن غير المخصصة</li>
+                                <li>التخلص غير الآمن من أعقاب السجائر</li>
+                                <li>استخدام الولاعات والكبريت في الأماكن الخطرة</li>
+                            </ul>
+                            
+                            <div class="info-box">
+                                <h3>معلومة هامة</h3>
+                                <p>تشير الدراسات إلى أن 75% من حرائق الفنادق يمكن منعها من خلال أنظمة الإنذار المبكر والصيانة الدورية. الاستثمار في أنظمة السلامة يوفر ما يصل إلى 8 أضعاف قيمته في تجنب الخسائر المحتملة.</p>
+                            </div>
+
+                            <!-- الأنظمة الأساسية -->
+                            <h2 id="systems"><span class="section-icon"><i class="fas fa-cogs"></i></span> الأنظمة الأساسية للوقاية من الحرائق</h2>
+                            
+                            <h3>1. أنظمة الإنذار المبكر</h3>
+                            <p>تعد أنظمة الإنذار المبكر خط الدفاع الأول ضد الحرائق وتشمل:</p>
+                            <ul class="list-disc pr-6">
+                                <li>كواشف الدخان والحرارة في جميع أنحاء الفندق</li>
+                                <li>أجهزة إنذار سمعية وبصرية واضحة</li>
+                                <li>لوحات تحكم مركزية متصلة بغرفة الأمن</li>
+                                <li>أنظمة اتصال مباشرة مع الدفاع المدني</li>
+                            </ul>
+                            
+                            <h3>2. أنظمة الإطفاء الآلية</h3>
+                            <p>تعمل هذه الأنظمة تلقائياً عند اكتشاف الحريق:</p>
+                            <ul class="list-disc pr-6">
+                                <li>أنظمة رشاشات المياه في الممرات والغرف العامة</li>
+                                <li>أنظمة الإطفاء بالغازات النظيفة في غرف السيرفرات والمخازن</li>
+                                <li>أنظمة الإطفاء بالرغوة في مواقف السيارات والمرائب</li>
+                                <li>أنظمة الإطفاء الخاصة بالمطابخ</li>
+                            </ul>
+                            
+                            <h3>3. معدات الإطفاء اليدوية</h3>
+                            <p>يجب توفير معدات الإطفاء اليدوية في مواقع استراتيجية:</p>
+                            <ul class="list-disc pr-6">
+                                <li>طفايات حريق مناسبة لأنواع الحرائق المختلفة</li>
+                                <li>خراطيم الحريق في جميع الطوابق</li>
+                                <li>صنابير الإطفاء في المواقع المحددة</li>
+                                <li>بطاطين الإطفاء في المطابخ وغرف الغسيل</li>
+                            </ul>
+
+                            <!-- إجراءات الوقاية -->
+                            <h2 id="prevention"><span class="section-icon"><i class="fas fa-shield-alt"></i></span> إجراءات الوقاية الأساسية</h2>
+                            
+                            <h3>1. التصميم الآمن للمبنى</h3>
+                            <p>يبدأ الأمان من التصميم الصحيح للمبنى:</p>
+                            <ul class="list-disc pr-6">
+                                <li>تقسيم المبنى إلى مناطق حريق منفصلة</li>
+                                <li>توفير مخارج طوارئ كافية وواضحة</li>
+                                <li>استخدام مواد بناء مقاومة للحريق</li>
+                                <li>توفير أنظمة تهوية للتحكم في الدخان</li>
+                            </ul>
+                            
+                            <h3>2. الصيانة الدورية</h3>
+                            <p>الصيانة المنتظمة تضمن فعالية الأنظمة:</p>
+                            <ul class="list-disc pr-6">
+                                <li>فحص أنظمة الإنذار والإطفاء شهرياً</li>
+                                <li>صيانة الأنظمة الكهربائية بشكل دوري</li>
+                                <li>تنظيف أنظمة التهوية من الشحوم والرواسب</li>
+                                <li>فحص مخارج الطوارئ ومسارات الهروب</li>
+                            </ul>
+                            
+                            <div class="warning-box">
+                                <h3>تحذير هام</h3>
+                                <p>تشير الإحصائيات إلى أن 60% من الفنادق التي تتعرض لحريق كبير لا تستطيع الاستمرار في العمل بعد 3 سنوات. الاستثمار في أنظمة مكافحة الحرائق ليس تكلفة، بل حماية للاستثمار ومستقبل المؤسسة.</p>
+                            </div>
+
+                            <!-- تدريب الموظفين -->
+                            <h2 id="training"><span class="section-icon"><i class="fas fa-user-graduate"></i></span> تدريب الموظفين</h2>
+                            
+                            <h3>1. التدريب الأساسي</h3>
+                            <p>يجب تدريب جميع الموظفين على:</p>
+                            <ul class="list-disc pr-6">
+                                <li>استخدام طفايات الحريق بأنواعها</li>
+                                <li>إجراءات الإخلاء في حالات الطوارئ</li>
+                                <li>التعامل مع أنظمة الإنذار والإطفاء</li>
+                                <li>الإسعافات الأولية الأساسية</li>
+                            </ul>
+                            
+                            <h3>2. التدريب المتخصص</h3>
+                            <p>يحتاج بعض الموظفين لتدريب متقدم:</p>
+                            <ul class="list-disc pr-6">
+                                <li>فرق الطوارئ الداخلية</li>
+                                <li>موظفي الأمن والسلامة</li>
+                                <li>طاقم المطابخ والخدمات</li>
+                                <li>مديري النوبات والمشرفين</li>
+                            </ul>
+                            
+                            <h3>3. التمارين الدورية</h3>
+                            <p>تمارين محاكاة الطوارئ ضرورية لضمان الجاهزية:</p>
+                            <ul class="list-disc pr-6">
+                                <li>تمارين إخلاء نصف سنوية على الأقل</li>
+                                <li>تدريبات على استخدام أنظمة الإطفاء</li>
+                                <li>محاكاة سيناريوهات حرائق مختلفة</li>
+                                <li>تقييم الأداء وتحسين الخطط</li>
+                            </ul>
+
+                            <!-- خطط الطوارئ -->
+                            <h2 id="emergency"><span class="section-icon"><i class="fas fa-first-aid"></i></span> خطط الطوارئ والإخلاء</h2>
+                            
+                            <h3>1. تطوير خطة طوارئ شاملة</h3>
+                            <p>يجب أن تشمل خطة الطوارئ:</p>
+                            <ul class="list-disc pr-6">
+                                <li>مسارات إخلاء واضحة ومضاءة</li>
+                                <li>نقاط تجمع آمنة خارج المبنى</li>
+                                <li>إجراءات مساعدة ذوي الاحتياجات الخاصة</li>
+                                <li>خطة اتصال مع الجهات الطبية والإنقاذ</li>
+                            </ul>
+                            
+                            <h3>2. تجهيز الفندق للإخلاء</h3>
+                            <p>التجهيزات الأساسية تشمل:</p>
+                            <ul class="list-disc pr-6">
+                                <li>لافتات إرشادية مضيئة لمخارج الطوارئ</li>
+                                <li>أنظمة إضاءة طوارئ ذاتية التشغيل</li>
+                                <li>معدات مساعدة للإخلاء (كراسي متحركة، منزلقات)</li>
+                                <li>أنظمة اتصال داخلية للطوارئ</li>
+                            </ul>
+                            
+                            <h3>3. التعامل مع النزلاء</h3>
+                            <p>إجراءات خاصة للتعامل مع النزلاء:</p>
+                            <ul class="list-disc pr-6">
+                                <li>توفير تعليمات السلامة بلغات متعددة</li>
+                                <li>تدريب الموظفين على إرشاد النزلاء</li>
+                                <li>تحديد مسؤوليات الموظفين خلال الإخلاء</li>
+                                <li>نظام لحصر أعداد النزلاء بعد الإخلاء</li>
+                            </ul>
+
+                            <!-- الصيانة الدورية -->
+                            <h2 id="maintenance"><span class="section-icon"><i class="fas fa-tools"></i></span> الصيانة الدورية والفحوصات</h2>
+                            
+                            <h3>1. الصيانة اليومية والأسبوعية</h3>
+                            <p>تشمل الفحوصات المنتظمة:</p>
+                            <ul class="list-disc pr-6">
+                                <li>فحص مخارج الطوارئ وضمان خلوها من العوائق</li>
+                                <li>التأكد من شحن طفايات الحريق وخلوها من العيوب</li>
+                                <li>فحص اللافتات الإرشادية وأضواء الطوارئ</li>
+                                <li>مراجعة سجلات الصيانة والتأكد من اكتمالها</li>
+                            </ul>
+                            
+                            <h3>2. الصيانة الشهرية والربع سنوية</h3>
+                            <p>فحوصات أكثر تعمقاً تشمل:</p>
+                            <ul class="list-disc pr-6">
+                                <li>اختبار أنظمة الإنذار والكشف عن الدخان</li>
+                                <li>فحص أنظمة الرشاشات والتأكد من ضغط المياه</li>
+                                <li>اختبار أنظمة التهوية وإدارة الدخان</li>
+                                <li>مراجعة خطط الطوارئ وتحديثها</li>
+                            </ul>
+                            
+                            <h3>3. الصيانة السنوية</h3>
+                            <p>فحوصات شاملة مرة سنوياً على الأقل:</p>
+                            <ul class="list-disc pr-6">
+                                <li>فحص شامل للأنظمة الكهربائية</li>
+                                <li>اختبار كامل لأنظمة الإنذار والإطفاء</li>
+                                <li>مراجعة شاملة لخطط الطوارئ مع الدفاع المدني</li>
+                                <li>تدقيق كامل لأنظمة السلامة ومطابقتها للمعايير</li>
+                            </ul>
+
+                            <!-- قائمة المراجعة -->
+                            <h2 id="checklist"><span class="section-icon"><i class="fas fa-clipboard-check"></i></span> قائمة مراجعة السلامة من الحرائق</h2>
+                            
+                            <div class="checklist-box">
+                                <h3>قائمة المراجعة اليومية</h3>
+                                <ul class="list-disc pr-6">
+                                    <li>جميع مخارج الطوارئ مفتوحة وخالية من العوائق</li>
+                                    <li>أضواء الطوارئ تعمل بشكل صحيح</li>
+                                    <li>لا توجد مخاطر واضحة (أسلاك مكشوفة، مواد قابلة للاشتعال)</li>
+                                    <li>طفايات الحريق في أماكنها ومشحونة</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="checklist-box">
+                                <h3>قائمة المراجعة الأسبوعية</h3>
+                                <ul class="list-disc pr-6">
+                                    <li>اختبار أنظمة الإنذار والصوتيات</li>
+                                    <li>فحص أنظمة الإطفاء الآلية</li>
+                                    <li>مراجعة سجلات الحوادث والتدخلات</li>
+                                    <li>تدريب الموظفين على إجراءات جديدة</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="checklist-box">
+                                <h3>قائمة المراجعة الشهرية</h3>
+                                <ul class="list-disc pr-6">
+                                    <li>فحص شامل للأنظمة الكهربائية</li>
+                                    <li>اختبار أنظمة التهوية وإدارة الدخان</li>
+                                    <li>مراجعة خطط الطوارئ وتحديثها</li>
+                                    <li>تدقيق مستويات التدريب والجاهزية</li>
+                                </ul>
+                            </div>
+
+                            <!-- الخاتمة -->
+                            <div class="bg-gray-100 p-8 rounded-xl mt-8" id="conclusion">
+                                <h2 class="text-2xl font-bold text-[#b10f2e] mb-4"><span class="section-icon"><i class="fas fa-flag"></i></span> الخاتمة</h2>
+                                <p class="mb-4">حماية الفندق من أخطار الحرائق ليست خياراً، بل مسؤولية قانونية وأخلاقية تجاه النزلاء والموظفين. من خلال تطبيق نظام متكامل للوقاية من الحرائق، والتدريب المستمر، والصيانة الدورية، يمكن تحويل الفندق إلى بيئة آمنة توفر الطمأنينة للجميع.</p>
+                                <p class="mb-4">في <strong>شركة "نظرة الإبداع"</strong>، نقدم حلولاً متكاملة مصممة خصيصاً للفنادق والمنشآت السياحية، مع الالتزام الكامل بمتطلبات الدفاع المدني السعودي والمعايير الدولية مثل NFPA.</p>
+                                <p>لا تنتظر حدوث الحريق لتدرك أهميته. اتخذ الخطوة الأولى اليوم لحماية استثمارك وسمعتك.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- الشريط الجانبي -->
+                <div class="lg:w-4/12">
+                    <div class="sidebar-sticky space-y-8">
+                        <!-- التنقل بين الأقسام -->
+                        <div class="bg-white rounded-xl shadow-lg p-6">
+                            <h3 class="text-xl font-bold mb-4">دليل التنقل السريع</h3>
+                            <div class="space-y-2">
+                                <a href="#intro" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-fire ml-2"></i> مقدمة
+                                </a>
+                                <a href="#risks" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-exclamation-triangle ml-2"></i> المخاطر الرئيسية
+                                </a>
+                                <a href="#systems" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-cogs ml-2"></i> الأنظمة الأساسية
+                                </a>
+                                <a href="#prevention" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-shield-alt ml-2"></i> إجراءات الوقاية
+                                </a>
+                                <a href="#training" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-user-graduate ml-2"></i> تدريب الموظفين
+                                </a>
+                                <a href="#emergency" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-first-aid ml-2"></i> خطط الطوارئ
+                                </a>
+                                <a href="#maintenance" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-tools ml-2"></i> الصيانة الدورية
+                                </a>
+                                <a href="#checklist" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-clipboard-check ml-2"></i> قائمة المراجعة
+                                </a>
+                                <a href="#conclusion" class="nav-link block py-2 px-4 rounded-lg text-gray-700">
+                                    <i class="fas fa-flag ml-2"></i> الخاتمة
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- خدماتنا -->
+                        <div class="bg-white rounded-xl shadow-lg p-6">
+                            <h3 class="text-xl font-bold mb-4">خدماتنا للفنادق</h3>
+                            <div class="space-y-4">
+                                <div class="border-r-4 border-[#b10f2e] pr-4">
+                                    <h4 class="font-semibold">التقييم الشامل للسلامة</h4>
+                                    <p class="text-sm text-gray-600">تقييم شامل لمخاطر الحريق في فندقك وتقديم التوصيات اللازمة</p>
+                                </div>
+                                <div class="border-r-4 border-[#b10f2e] pr-4">
+                                    <h4 class="font-semibold">تصميم أنظمة متكاملة</h4>
+                                    <p class="text-sm text-gray-600">تصميم أنظمة إنذار وإطفاء مخصصة لاحتياجات فندقك</p>
+                                </div>
+                                <div class="border-r-4 border-[#b10f2e] pr-4">
+                                    <h4 class="font-semibold">تدريب الموظفين</h4>
+                                    <p class="text-sm text-gray-600">برامج تدريبية متخصصة لموظفي الفنادق على السلامة من الحرائق</p>
+                                </div>
+                                <div class="border-r-4 border-[#b10f2e] pr-4">
+                                    <h4 class="font-semibold">الصيانة الدورية</h4>
+                                    <p class="text-sm text-gray-600">برامج صيانة دورية لأنظمة السلامة للحفاظ على جاهزيتها</p>
+                                </div>
+                            </div>
+                            <a href="tel:0597212027" class="block mt-4 text-center bg-[#b10f2e] text-white py-2 px-4 rounded-lg hover:bg-red-800 transition">
+                                اطلب استشارة مجانية
+                            </a>
+                        </div>
+
+                        <!-- تحميل الدليل -->
+                        <div class="bg-gradient-to-l from-[#b10f2e] to-[#8a0b24] text-white rounded-xl shadow-lg p-6 text-center">
+                            <i class="fas fa-download text-3xl mb-4"></i>
+                            <h3 class="text-xl font-bold mb-2">اطلب دليل السلامة الكامل</h3>
+                            <p class="text-sm mb-4">دليل شامل بتنسيق PDF يشمل جميع إجراءات السلامة للفنادق</p>
+                            <a href="tel:0597212027" class="bg-white text-[#b10f2e] py-2 px-6 rounded-lg font-bold hover:bg-gray-100 transition">
+                                 اطلب الان
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+      <!-- قسم CTA نهائي -->
+    <section class="py-16 px-4 bg-[#1a1a1a] text-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">هل تحتاج إلى استشارة في أنظمة السلامة من الحرائق؟</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">فريقنا من الخبراء المعتمدين جاهز لمساعدتك في تصميم وتنفيذ أنظمة
+                سلامة متكاملة تلبي جميع المعايير المحلية والدولية.</p>
+            <div class="flex flex-col md:flex-row justify-center  space-y-4 md:space-y-0 md:space-x-6">
+                <a href="tel:0597212027"
+                    class="bg-[#b10f2e] hover:bg-red-800 text-white ml-3 font-bold py-4  px-8 rounded-lg text-xl transition duration-300">احجز
+                    استشارتك المجانية الآن</a>
+                <a href="tel:tel:0597212027"
+                    class="bg-transparent border-2  border-white hover:bg-white hover:text-[#1a1a1a] text-white font-bold py-4 px-8 rounded-lg text-xl transition duration-300">اتصل
+                    بنا:  0597212027 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="bg-[#1a1a1a] text-white py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-[#b10f2e] rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-fire-extinguisher text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">نظرة الإبداع</h3>
+                            <p class="text-xs text-gray-400">أنظمة السلامة ومكافحة الحرائق</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">متخصصون في أنظمة السلامة ومكافحة الحرائق وفقاً لأعلى المعايير العالمية
+                        والمحلية.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">روابط سريعة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الرئيسية</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">من نحن</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المدونة</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">الخدمات</a></li>
+                        
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">المشاريع</a></li>
+                        <li><a href="tel:0597212027" class="text-gray-400 hover:text-white transition">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">فئات المدونة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#public" class="text-gray-400 hover:text-white transition">المنشآت العامة</a></li>
+                        <li><a href="#alarm" class="text-gray-400 hover:text-white transition">أنظمة الإنذار</a></li>
+                        <li><a href="#fire-system" class="text-gray-400 hover:text-white transition">أنظمة الإطفاء</a>
+                        </li>
+                        <li><a href="#saudi-code" class="text-gray-400 hover:text-white transition">كود البناء
+                                السعودي</a></li>
+                        <li><a href="#training" class="text-gray-400 hover:text-white transition">التدريب والتأهيل</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">تواصل معنا</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt ml-2"></i>
+                            الرياض، المملكة العربية السعودية
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone ml-2"></i>
+                            <a href="tel:0597212027" class="hover:text-white transition">0597212027</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope ml-2"></i>
+                            <a href="mailto:info@nazrat-ibda.com"
+                                class="hover:text-white transition">info@nazrat-ibda.com</a>
+                        </li>
+                    </ul>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition ml-3">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- حقوق النشر -->
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-400 text-sm">
+                <p>© 2025 جميع الحقوق محفوظة لشركة نظرة الإبداع</p>
+                <p class="mt-1">تصميم وتطوير بواسطة <a href="#" class="text-[#b10f2e] hover:underline">فريق الإبداع</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // كود لجعل روابط التنقل تفاعلية
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            // إضافة حدث النقر لجميع روابط التنقل
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // إزالة النشط من جميع الروابط
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    // إضافة النشط للرابط المختار
+                    this.classList.add('active');
+                });
+            });
+            
+            // تحديث الرابط النشط أثناء التمرير
+            window.addEventListener('scroll', function() {
+                const sections = document.querySelectorAll('h2[id]');
+                const navLinks = document.querySelectorAll('.nav-link');
+                
+                let currentSection = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 100;
+                    if (window.scrollY >= sectionTop) {
+                        currentSection = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${currentSection}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
