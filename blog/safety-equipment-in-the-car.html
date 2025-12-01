@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أهم معدات السلامة في السيارة لمكافحة الحرائق | نظرة الإبداع</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts - Tajawal -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#76538f',
+                        secondary: '#e55661',
+                        accent: '#947ba7',
+                        dark: '#0f0f0f'
+                    },
+                    fontFamily: {
+                        'tajawal': ['Tajawal', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        * {
+            font-family: 'Tajawal', sans-serif;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: #fafafa;
+            overflow-x: hidden;
+            width: 100%;
+            max-width: 100%;
+        }
+        
+        /* إصلاحات الاستجابة للشاشات الصغيرة */
+        .container {
+            width: 100%;
+            max-width: 100%;
+            padding-right: 1rem;
+            padding-left: 1rem;
+            margin: 0 auto;
+        }
+        
+        @media (min-width: 640px) {
+            .container {
+                max-width: 640px;
+            }
+        }
+        
+        @media (min-width: 768px) {
+            .container {
+                max-width: 768px;
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .container {
+                max-width: 1024px;
+            }
+        }
+        
+        @media (min-width: 1280px) {
+            .container {
+                max-width: 1280px;
+            }
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #e55661, #75538e);
+            border-radius: 10px;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .hero-gradient {
+                padding-top: 100px;
+            }
+            
+            .stat-number {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-gradient {
+                padding-top: 80px;
+            }
+            
+            .stat-number {
+                font-size: 1.5rem;
+            }
+            
+            .container {
+                padding-right: 0.5rem;
+                padding-left: 0.5rem;
+            }
+        }
+        
+        /* إصلاحات خاصة للاتجاه RTL والشاشات الصغيرة */
+        html[dir="rtl"] body {
+            text-align: right;
+        }
+        
+        /* منع ظهور أشرطة التمرير الأفقية */
+        img, video, iframe {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+  <nav class="bg-white shadow-md py-4 px-4 sm:px-6 lg:px-8 sticky top-0 z-50">
+        <div class="container mx-auto">
+            <div class="flex justify-between items-center">
+                <!-- Logo and Site Name -->
+                <a href="https://nazretelebdaa.com/index.html" class="flex items-center" aria-label="Go to Home" title="Go to Home" >
+                    <img src="https://nazretelebdaa.com/assets/img/icon.webp" alt="logo" class="h-10 w-10 ml-2">
+                    <span class="text-xl font-bold text-gray-800">شركة نظرة الإبداع لأنظمة السلامة</span>
+                </a>
+                
+                <!-- Navigation Links -->
+                <div class="hidden md:flex space-x-8 space-x-reverse">
+                    <a href="https://nazretelebdaa.com/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Home" title="Go to Home">الرئيسية</a>
+                    <a href="https://nazretelebdaa.com/index.html#about" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to About" title="Go to About">من نحن</a>
+                    <a href="https://nazretelebdaa.com/services/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Services" title="Go to Services">خدماتنا</a>
+                    <a href="https://nazretelebdaa.com/consultation/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Consultation" title="Go to Consultation">ارشادات</a>
+                    <!-- Blog Dropdown (Desktop) -->
+                    <div class="relative" x-data="{ open: false }" @keydown.escape="open = false">
+                        <button @click="open = !open" class="flex items-center text-gray-700 hover:text-red-600 font-medium focus:outline-none" :class="{ 'text-red-600': open }" aria-label="Open Blog Menu" title="Open Blog Menu" :aria-expanded="open">
+                            <span>المدونة</span>
+                            <svg class="w-4 h-4 mr-1 transition-transform duration-200" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div x-show="open" 
+                             x-transition:enter="transition ease-out duration-100" 
+                             x-transition:enter-start="opacity-0 scale-95" 
+                             x-transition:enter-end="opacity-100 scale-100" 
+                             x-transition:leave="transition ease-in duration-75" 
+                             x-transition:leave-start="opacity-100 scale-100" 
+                             x-transition:leave-end="opacity-0 scale-95"
+                             class="absolute right-0 mt-2 w-72 origin-top-right bg-white rounded-md shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none z-50 max-h-96 overflow-y-auto"
+                             @click.away="open = false"
+                             x-ref="dropdown">
+                            <div class="py-1 text-right" role="menu" aria-orientation="vertical" aria-labelledby="blog-menu-button">
+                                <a href="https://nazretelebdaa.com/blog/index.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Blog Main Page">صفحة المدونة الرئيسية</a>
+                                <a href="https://nazretelebdaa.com/blog/civil_defense_requirements_article.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Civil Defense Requirements Article">متطلبات الدفاع المدني</a>
+                                <a href="https://nazretelebdaa.com/blog/enhanced_fire_safety_page.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Enhanced Fire Safety Page">تعزيز السلامة من الحرائق</a>
+                                <a href="https://nazretelebdaa.com/blog/fire_blog/article_1.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Article 1">مقالة المدونة 1</a>
+                                <a href="https://nazretelebdaa.com/blog/fire_blog/article_2.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Article 2">مقالة المدونة 2</a>
+                                <a href="https://nazretelebdaa.com/blog/fire_code.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Fire Code">كود الحريق السعودي</a>
+                                <a href="https://nazretelebdaa.com/blog/fire_extinguishing_systems_article.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Fire Extinguishing Systems Article">أنظمة إطفاء الحريق</a>
+                                <a href="https://nazretelebdaa.com/blog/fire_updates.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Fire Updates">آخر تحديثات السلامة</a>
+                                <!-- <a href="https://nazretelebdaa.com/blog/how-to-supervise-fire-protection-systems.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to How To Supervise Fire Protection Systems">الإشراف على أنظمة الحماية</a> -->
+                                
+                                <a href="https://nazretelebdaa.com/blog/smart_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Smart System" aria-label="Go to Smart System">أنظمة الذكية</a>
+                                <a href="https://nazretelebdaa.com/blog/how_to_chose_fire_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to How To Choose Fire System" aria-label="Go to How To Choose Fire System">كيفية اختيار نظام مكافحة الحريق</a>
+                                <a href="https://nazretelebdaa.com/blog/what-is-a-fire-safety-plan.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to What Is A Fire Safety Plan">ما هي خطة السلامة من الحرائق؟</a>
+                                <a href="https://nazretelebdaa.com/blog/analtics_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Statistics for Fire Fighting Systems">إحصائيات أنظمة مكافحة الحريق</a>
+                                <a href="https://nazretelebdaa.com/blog/updated_fire_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Advanced Early Warning Systems">تقنيات الإنذار المبكر</a>
+                                <a href="https://nazretelebdaa.com/blog/gholf_saftey_report.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report">تقرير السلامة في الخليج</a>
+                           <a href="https://nazretelebdaa.com/blog/powder-fire-extinguisher.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report"> استخدام طفاية الحريق البودرة</a>
+                           <a href="https://nazretelebdaa.com/blog/electrical-panels-extinguishing-system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report"> نظام إطفاء لوحات الكهرباء</a>
+                        <a href="https://nazretelebdaa.com/blog/safety-tools-in-hospitals.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">ادوات السلامة في المستشفيات</a>
+                            <a href="https://nazretelebdaa.com/blog/The-best-types-of-automatic-fire-extinguishers.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">أفضل أنواع اجهزة الاطفاء التلقائي</a>
+                                                     
+                             <a href="https://nazretelebdaa.com/blog/civil-defense-readiness-system-services.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report"> خدمات نظام الدفاع المدني  </a>
+                             <a href="https://nazretelebdaa.com/blog/laboratory-safety-tools.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">أدوات السلامة في المختبرات وأهميتها </a>
+                             <a href="https://nazretelebdaa.com/blog/safety-report-for-facilities-in-saudi-arabia.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">  إصدار تقرير سلامة للمنشآت</a>
+                             <a href="https://nazretelebdaa.com/blog/fire-pump-installation-and-its-importance-in-facilities.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">   تركيب مضخات الحريق في المنشآت </a>
+                             <a href="https://nazretelebdaa.com/blog/fire-pipe-installation-methods-and-their-different-types.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">تركيب مواسير الحريق في المنشآت</a>
+                             <a href="https://nazretelebdaa.com/blog/what-is-the-civil-defense's-evacuation-plan.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">   خطة إخلاء جاهزة للدفاع المدني </a>
+                             <a href="https://nazretelebdaa.com/blog/what-are-fire-suppression-systems-in-buildings.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report"> أنظمة إطفاء الحريق في المباني</a>
+                         <a href="https://nazretelebdaa.com/blog/fire-alarm-system-maintenance-steps.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">  خطوات صيانة أجهزة إنذار الحريق</a>
+                             <a href="https://nazretelebdaa.com/blog/safety-measures-in-buildings-and-public-facilities.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">     وسائل السلامة في المباني والمنشآت</a>
+                        
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://nazretelebdaa.com/companies/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Companies" title="Go to Companies">الشركات</a>
+                    <a href="https://nazretelebdaa.com/services/gifts/" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Gifts" title="Go to Gifts">الهدايا</a>
+                    <a href="https://nazretelebdaa.com/services/articles" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Articles" title="Go to Articles">خدمات عامة</a>
+                </div>
+                
+                <!-- Contact Button -->
+                <a href="https://api.whatsapp.com/send/?phone=966597212027&text&type=phone_number&app_absent=0" class="hidden md:block bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded-lg transition" aria-label="Go to Contact" title="Go to Contact">
+                    <i class="fas fa-phone-alt ml-1"></i>اتصل بنا
+                </a>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-red-600 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu (Hidden by default) -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 bg-gray-50 rounded-lg p-4">
+                <div class="flex flex-col space-y-3">
+                    <a href="https://nazretelebdaa.com/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Home" title="Go to Home">الرئيسية</a>
+                    <a href="https://nazretelebdaa.com/index.html#about" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to About" title="Go to About">من نحن</a>
+                    <a href="https://nazretelebdaa.com/services/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Services" title="Go to Services">خدماتنا</a>
+                    <a href="https://nazretelebdaa.com/consultation/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Consultation" title="Go to Consultation">ارشادات</a>
+                    <!-- Mobile Blog Dropdown -->
+                    <div class="w-full" x-data="{ open: false }" @keydown.escape="open = false">
+                        <button @click="open = !open" class="w-full text-gray-700 hover:text-red-600 font-medium flex justify-between items-center py-2" aria-label="Open Blog Menu" title="Open Blog Menu" :aria-expanded="open">
+                            <span>المدونة</span>
+                            <svg class="ml-1 h-5 w-5 transform transition-transform duration-200" :class="{ 'rotate-180': open }" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div x-show="open" 
+                             x-transition:enter="transition ease-out duration-100" 
+                             x-transition:enter-start="opacity-0 scale-95" 
+                             x-transition:enter-end="opacity-100 scale-100" 
+                             x-transition:leave="transition ease-in duration-75" 
+                             x-transition:leave-start="opacity-100 scale-100" 
+                             x-transition:leave-end="opacity-0 scale-95"
+                             class="mt-1 space-y-1 pl-4 text-right"
+                             @click.away="open = false"
+                             x-ref="dropdown">
+                            <a href="https://nazretelebdaa.com/blog/index.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Blog Main Page">صفحة المدونة الرئيسية</a>
+                            <a href="https://nazretelebdaa.com/blog/civil_defense_requirements_article.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Civil Defense Requirements Article">متطلبات الدفاع المدني</a>
+                            <a href="https://nazretelebdaa.com/blog/enhanced_fire_safety_page.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Enhanced Fire Safety Page">تعزيز السلامة من الحرائق</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_blog/article_1.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Article 1">مقالة المدونة 1</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_blog/article_2.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Article 2">مقالة المدونة 2</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_code.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Fire Code">كود الحريق السعودي</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_extinguishing_systems_article.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Fire Extinguishing Systems Article">أنظمة إطفاء الحريق</a>
+                            <a href="https://nazretelebdaa.com/blog/fire_updates.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Fire Updates">آخر تحديثات السلامة</a>
+                            <!-- <a href="https://nazretelebdaa.com/blog/how-to-supervise-fire-protection-systems.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to How To Supervise Fire Protection Systems">الإشراف على أنظمة الحماية</a> -->
+                            
+                            <a href="https://nazretelebdaa.com/blog/smart_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Smart System" aria-label="Go to Smart System">أنظمة الذكية</a>
+                            <a href="https://nazretelebdaa.com/blog/how_to_chose_fire_system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to How To Choose Fire System" aria-label="Go to How To Choose Fire System">كيفية اختيار نظام مكافحة الحريق</a>
+                            <a href="https://nazretelebdaa.com/blog/what-is-a-fire-safety-plan.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to What Is A Fire Safety Plan">ما هي خطة السلامة من الحرائق؟</a>
+                            <a href="https://nazretelebdaa.com/blog/analtics_system.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Statistics for Fire Fighting Systems">إحصائيات أنظمة مكافحة الحريق</a>
+                            <a href="https://nazretelebdaa.com/blog/updated_fire_system.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Advanced Early Warning Systems">تقنيات الإنذار المبكر</a>
+                            <a href="https://nazretelebdaa.com/blog/gholf_saftey_report.html" @click="open = false" class="block text-gray-700 hover:text-red-600 font-medium py-1" role="menuitem" title="Go to Gulf Safety Report">تقرير السلامة في الخليج</a>
+                        <a href="https://nazretelebdaa.com/blog/powder-fire-extinguisher.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report"> استخدام طفاية الحريق البودرة</a>
+                      <a href="https://nazretelebdaa.com/blog/electrical-panels-extinguishing-system.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report"> نظام إطفاء لوحات الكهرباء</a>
+                     <a href="https://nazretelebdaa.com/blog/safety-tools-in-hospitals.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">ادوات السلامة في المستشفيات</a>
+                            <a href="https://nazretelebdaa.com/blog/The-best-types-of-automatic-fire-extinguishers.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">أفضل أنواع اجهزة الاطفاء التلقائي</a>
+                                                
+                             <a href="https://nazretelebdaa.com/blog/civil-defense-readiness-system-services.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report"> خدمات نظام الدفاع المدني  </a>
+                             <a href="https://nazretelebdaa.com/blog/laboratory-safety-tools.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">أدوات السلامة في المختبرات وأهميتها </a>
+                             <a href="https://nazretelebdaa.com/blog/safety-report-for-facilities-in-saudi-arabia.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">  إصدار تقرير سلامة للمنشآت</a>
+                             <a href="https://nazretelebdaa.com/blog/fire-pump-installation-and-its-importance-in-facilities.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">   تركيب مضخات الحريق في المنشآت </a>
+                             <a href="https://nazretelebdaa.com/blog/fire-pipe-installation-methods-and-their-different-types.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">تركيب مواسير الحريق في المنشآت</a>
+                             <a href="https://nazretelebdaa.com/blog/what-is-the-civil-defense's-evacuation-plan.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">   خطة إخلاء جاهزة للدفاع المدني </a>
+                             <a href="https://nazretelebdaa.com/blog/what-are-fire-suppression-systems-in-buildings.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report"> أنظمة إطفاء الحريق في المباني</a>
+                        <a href="https://nazretelebdaa.com/blog/fire-alarm-system-maintenance-steps.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">  خطوات صيانة أجهزة إنذار الحريق</a>
+                             <a href="https://nazretelebdaa.com/blog/safety-measures-in-buildings-and-public-facilities.html" @click="open = false" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-red-700" role="menuitem" title="Go to Gulf Safety Report" aria-label="Go to Gulf Safety Report">     وسائل السلامة في المباني والمنشآت</a>
+                            </div>
+                    </div>
+                    <a href="https://nazretelebdaa.com/companies/index.html" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Companies" title="Go to Companies">الشركات</a>
+                    <a href="https://nazretelebdaa.com/services/gifts/" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Gifts" title="Go to Gifts">الهدايا</a>
+                    <a href="https://nazretelebdaa.com/services/articles" class="text-gray-700 hover:text-red-600 font-medium" aria-label="Go to Articles" title="Go to Articles">خدمات عامة</a>
+                    <a href="https://api.whatsapp.com/send/?phone=966597212027&text&type=phone_number&app_absent=0" class="bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded-lg transition text-center" aria-label="Go to Contact" title="Go to Contact">
+                        <i class="fas fa-phone-alt ml-1"></i>اتصل بنا
+                    </a>
+                </div>
+            </div>
+        </div>
+    <!-- Alpine.js -->
+    <script src="https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.8.2/dist/alpine.min.js" defer></script>
+    
+    <script src="../js/navbar.js"></script>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-primary to-secondary text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-black mb-6">معدات السلامة في السيارة<br>لمكافحة الحرائق</h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90">حماية حياتك وممتلكاتك تبدأ بخطوة واحدة</p>
+                <a href="#equipment" class="bg-white text-primary px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-colors inline-block">
+                    اكتشف المعدات الأساسية
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <!-- Introduction -->
+        <section class="mb-16">
+            <div class="bg-white rounded-2xl shadow-lg p-8">
+                <h2 class="text-3xl font-black text-center mb-8 text-primary">مقدمة</h2>
+                <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                    تعتبر الحرائق في السيارات من أكثر الحوادث خطورة التي قد يتعرض لها السائقون والركاب. 
+                    يمكن أن تبدأ هذه الحرائق بسبب مشاكل كهربائية، أو تسرب وقود، أو ارتفاع درجة حرارة المحرك، 
+                    أو حتى بسبب ماس كهربائي بسيط. في مثل هذه الحالات، تكون معدات السلامة المناسبة هي الفارق 
+                    بين السيطرة على الحريق والخسائر الكبيرة.
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    في هذا الدليل الشامل، سنستعرض معاً <strong>أهم معدات السلامة</strong> التي يجب توفرها في كل سيارة 
+                    لمكافحة الحرائق، وكيفية استخدامها بشكل صحيح، ولماذا تعتبر هذه المعدات ضرورية لحماية حياتك 
+                    وحياة من معك في الرحلة.
+                </p>
+            </div>
+        </section>
+
+        <!-- Equipment Section -->
+        <section id="equipment" class="mb-16">
+            <h2 class="text-4xl font-black text-center mb-12 text-primary">المعدات الأساسية للسلامة من الحرائق في السيارة</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- طفاية الحريق -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-red-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fas fa-fire-extinguisher text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-black mb-3 text-gray-800">طفاية الحريق</h3>
+                    <p class="text-gray-600 mb-4">
+                        تعتبر طفاية الحريق من أهم معدات السلامة في السيارة. يجب أن تكون من النوع المناسب 
+                        للحرائق الكهربائية والسوائل القابلة للاشتعال.
+                    </p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            اختر النوع ABC المتعدد الأغراض
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            تأكد من صلاحيتها الدورية
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            ضعها في مكان يسهل الوصول إليه
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- حقيبة الإسعافات الأولية -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fas fa-first-aid text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-black mb-3 text-gray-800">حقيبة الإسعافات الأولية</h3>
+                    <p class="text-gray-600 mb-4">
+                        حقيبة متكاملة تحتوي على المستلزمات الطبية الأساسية للتعامل مع الإصابات الناتجة عن الحريق.
+                    </p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            ضمادات حروق ومراهم خاصة
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            مقص وملاقط طبية
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            قفازات طبية معقمة
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- مثلث التحذير -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fas fa-triangle-exclamation text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-black mb-3 text-gray-800">مثلث التحذير</h3>
+                    <p class="text-gray-600 mb-4">
+                        يستخدم لتنبيه السائقين الآخرين في حالة توقف السيارة بسبب حريق أو عطل طارئ.
+                    </p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            ضعه على مسافة آمنة خلف السيارة
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            اختر النوع العاكس للضوء
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            تأكد من نظافته ووضوحه
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- قفازات السلامة -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fas fa-hands text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-black mb-3 text-gray-800">قفازات السلامة</h3>
+                    <p class="text-gray-600 mb-4">
+                        قفازات مقاومة للحرارة للحماية أثناء التعامل مع الحريق أو الأجزاء الساخنة في السيارة.
+                    </p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            مقاومة لدرجات الحرارة العالية
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            مصنوعة من مواد غير قابلة للاشتعال
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            توفر قبضة جيدة على الأدوات
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- أداة كسر الزجاج -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fas fa-hammer text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-black mb-3 text-gray-800">أداة كسر الزجاج</h3>
+                    <p class="text-gray-600 mb-4">
+                        أداة متخصصة لكسر زجاج السيارة في حالات الطوارئ عندما لا يمكن فتح الأبواب.
+                    </p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            صغيرة الحجم وسهلة الاستخدام
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            مصممة خصيصاً لكسر زجاج السيارات
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            غالباً ما تكون مجهزة بقاطع أحزمة الأمان
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- كشاف الطوارئ -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-orange-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i class="fas fa-lightbulb text-orange-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-black mb-3 text-gray-800">كشاف الطوارئ</h3>
+                    <p class="text-gray-600 mb-4">
+                        كشاف قوي للإضاءة في الظلام وإرسال إشارات الاستغاثة في حالات الطوارئ الليلية.
+                    </p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            مضاد للماء والصدمات
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            يعمل بعدة مصادر للطاقة
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-check text-green-500"></i>
+                            مزود بوضعية الوميض للاستغاثة
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Importance Section -->
+        <section id="importance" class="mb-16">
+            <div class="bg-primary text-white rounded-2xl p-8">
+                <h2 class="text-3xl font-black text-center mb-8">لماذا تعتبر هذه المعدات ضرورية؟</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 bg-white text-primary rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-1"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-lg mb-2">الوقت هو الفاصل</h4>
+                                <p class="opacity-90">الحريق يمكن أن ينتشر في السيارة بالكامل خلال 3-5 دقائق فقط. المعدات الصحيحة توفر لك الوقت الذهبي للسيطرة.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 bg-white text-primary rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-2"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-lg mb-2">حماية الأرواح</h4>
+                                <p class="opacity-90">أداة كسر الزجاج وقاطع أحزمة الأمان يمكن أن تنقذ حياة من هم داخل السيارة عند تعذر فتح الأبواب.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 bg-white text-primary rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-3"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-lg mb-2">تقليل الخسائر</h4>
+                                <p class="opacity-90">طفاية الحريق الفعالة يمكنها منع تحول حريق بسيط إلى كارثة تدمر السيارة بالكامل.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 bg-white text-primary rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-4"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-lg mb-2">الاستعداد للطوارئ</h4>
+                                <p class="opacity-90">وجود معدات السلامة يمنحك الثقة والقدرة على التصرف بسرعة وحكمة في المواقف الطارئة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tips Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-black text-center mb-8 text-primary">نصائح للاستخدام الآمن</h2>
+            
+            <div class="bg-white rounded-2xl shadow-lg p-8">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-black mb-4 text-secondary">قبل الحريق</h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                                <span>تأكد من معرفة مكان جميع معدات السلامة في سيارتك</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                                <span>تدرب على استخدام طفاية الحريق وأداة كسر الزجاج</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                                <span>افحص صلاحية طفاية الحريق بشكل دوري</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                                <span>احتفظ بالأرقام الطارئة في متناول يدك</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-black mb-4 text-secondary">أثناء الحريق</h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-exclamation-triangle text-red-500 mt-1"></i>
+                                <span>أوقف السيارة في مكان آمن وأوقف المحرك فوراً</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-exclamation-triangle text-red-500 mt-1"></i>
+                                <span>أخرج جميع الركاب من السيارة بسرعة</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-exclamation-triangle text-red-500 mt-1"></i>
+                                <span>استخدم طفاية الحريق فقط إذا كان الحريق صغيراً وفي بدايته</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-exclamation-triangle text-red-500 mt-1"></i>
+                                <span>اتصل بالطوارئ فوراً (998 للدفاع المدني)</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="mb-16">
+            <div class="bg-secondary text-white rounded-2xl p-8 text-center">
+                <h2 class="text-3xl font-black mb-8">إحصائيات مهمة</h2>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <div class="text-4xl font-black mb-2">٦٠٪</div>
+                        <p>من حرائق السيارات تبدأ في حجرة المحرك</p>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-black mb-2">٣ دقائق</div>
+                        <p>متوسط الوقت لانتشار الحريق في السيارة بالكامل</p>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-black mb-2">٨٠٪</div>
+                        <p>من السائقين لا يحملون طفاية حريق في سياراتهم</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="mb-16">
+            <div class="bg-white rounded-2xl shadow-lg p-8 text-center">
+                <h2 class="text-3xl font-black mb-4 text-primary">هل تحتاج إلى استشارة؟</h2>
+                <p class="text-lg text-gray-600 mb-6">فريقنا من الخبراء جاهز لمساعدتك في اختيار أفضل معدات السلامة لسيارتك</p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="tel:+966501234567" class="bg-primary text-white px-6 py-3 rounded-lg font-bold hover:bg-purple-800 transition-colors inline-flex items-center justify-center gap-2">
+                        <i class="fas fa-phone"></i>
+                        اتصل بنا
+                    </a>
+                    <a href="https://wa.me/966501234567" class="bg-green-500 text-white px-6 py-3 rounded-lg font-bold hover:bg-green-600 transition-colors inline-flex items-center justify-center gap-2">
+                        <i class="fab fa-whatsapp"></i>
+                        واتساب
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex justify-center items-center gap-4 mb-4">
+                <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                    <i class="fas fa-shield-alt text-white"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl font-black">نظرة الإبداع</h3>
+                    <p class="text-sm opacity-80">شركة أمن وسلامة لمكافحة الحرائق</p>
+                </div>
+            </div>
+            
+            <p class="opacity-80 mb-4">جميع الحقوق محفوظة © 2024</p>
+            
+            <div class="flex justify-center gap-4">
+                <a href="#" class="opacity-70 hover:opacity-100 transition-opacity">
+                    <i class="fab fa-twitter text-xl"></i>
+                </a>
+                <a href="#" class="opacity-70 hover:opacity-100 transition-opacity">
+                    <i class="fab fa-instagram text-xl"></i>
+                </a>
+                <a href="#" class="opacity-70 hover:opacity-100 transition-opacity">
+                    <i class="fab fa-linkedin text-xl"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 50
+        });
+    </script>
+            <div id="footer-container"></div>
+        <!-- Include Components Script -->
+        <script src="../components/include-components.js"></script>
+</body>
+</html>
